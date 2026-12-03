@@ -318,7 +318,15 @@ div[style*="minmax(240px"] .pg-cta{font-size:0.65rem!important;padding:9px 6px!i
   header nav a[href="index.html#fabric"],
   header nav a[href="index.html#craftsmanship"]{display:none!important}
   header nav a[href="catalog.html"]{font-size:.82rem!important;white-space:nowrap}
+  header nav a[href="blog/index.html"]{font-size:.82rem!important;white-space:nowrap}
   header nav a[href*="forms.gle"]{padding:7px 11px!important;font-size:.72rem!important;white-space:nowrap}
+}
+@media (max-width:430px){
+  header>div{padding:12px 4%!important}
+  header>div>a:first-child{font-size:1.08rem!important}
+  header nav{gap:9px!important}
+  header nav a[href="catalog.html"],header nav a[href="blog/index.html"]{font-size:.76rem!important}
+  header nav a[href*="forms.gle"]{padding:6px 9px!important;font-size:.66rem!important}
 }
 </style>
 <style id="page-canvas-css">
@@ -350,6 +358,7 @@ div[style*="minmax(240px"] .pg-cta{font-size:0.65rem!important;padding:9px 6px!i
             <a href="index.html#fabric" style="color:#111;text-decoration:none;font-size:0.92rem;font-weight:700;transition:0.3s;" onmouseover="this.style.color='#8A6410'" onmouseout="this.style.color='#111'">Fabrics</a>
             <a href="index.html#craftsmanship" style="color:#111;text-decoration:none;font-size:0.92rem;font-weight:700;transition:0.3s;" onmouseover="this.style.color='#8A6410'" onmouseout="this.style.color='#111'">Crafts</a>
             <a href="catalog.html" style="color:#111;text-decoration:none;font-size:0.92rem;font-weight:700;transition:0.3s;" onmouseover="this.style.color='#8A6410'" onmouseout="this.style.color='#111'">Catalog</a>
+            <a href="blog/index.html" style="color:#111;text-decoration:none;font-size:0.92rem;font-weight:700;transition:0.3s;" onmouseover="this.style.color='#8A6410'" onmouseout="this.style.color='#111'">Blog</a>
             <a href="https://forms.gle/3CfexRc11pb5HynY6" target="_blank" rel="noopener" style="background:#D4A843;color:#000;padding:8px 18px;border-radius:4px;text-decoration:none;font-size:0.88rem;font-weight:800;text-transform:uppercase;">Contact Us</a>
         </nav>
     </div>
@@ -1577,6 +1586,38 @@ window.addEventListener("load", function(){ setTimeout(auditImages, 300); });
 <div style="border-top:1px solid rgba(0,0,0,.07);padding-top:14px;color:#8A6410;font-size:0.88rem;font-weight:700;">Yukkit &mdash; AUS</div>
 </div>
 </div>
+</div>
+</section>
+
+<section id="blog" style="background:#f7f7f7;padding:70px 5% 84px;font-family:var(--font-body);">
+<style>
+#blog .blg-eyebrow{margin:0 0 10px;text-align:center;font-size:.72rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:#8A6410;}
+#blog .blg-title{margin:0 0 38px;text-align:center;font-family:var(--font-heading);font-weight:700;font-size:clamp(1.6rem,3vw,2.2rem);line-height:1.2;color:#111;}
+#blog .blg-title span{color:#D4A843;}
+#blog .blg-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;}
+#blog .blg-card{display:flex;flex-direction:column;background:#fff;border:1px solid rgba(0,0,0,.09);border-radius:10px;padding:26px 24px 24px;text-decoration:none;transition:border-color .3s,transform .3s,box-shadow .3s;}
+#blog .blg-card:hover,#blog .blg-card:focus-visible{border-color:#D4A843;transform:translateY(-3px);box-shadow:0 10px 26px rgba(0,0,0,.07);outline:none;}
+#blog .blg-tag{font-size:.68rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:#8A6410;margin-bottom:14px;}
+#blog .blg-cardtitle{font-family:var(--font-heading);font-weight:700;font-size:1.22rem;line-height:1.35;color:#111;margin:0 0 22px;}
+#blog .blg-cta{margin-top:auto;font-size:.84rem;font-weight:800;color:#8A6410;letter-spacing:.02em;transition:color .3s;}
+#blog .blg-card:hover .blg-cta{color:#D4A843;}
+#blog .blg-more{margin:36px auto 0;text-align:center;}
+#blog .blg-more a{font-size:.88rem;font-weight:800;color:#8A6410;text-decoration:none;border-bottom:1px solid rgba(138,100,16,.35);padding-bottom:2px;transition:color .3s,border-color .3s;}
+#blog .blg-more a:hover{color:#D4A843;border-color:#D4A843;}
+@media (max-width:1024px){#blog .blg-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media (max-width:768px){#blog .blg-grid{grid-template-columns:1fr;}#blog{padding:56px 5% 64px!important}}
+</style>
+<div style="max-width:1200px;margin:0 auto;">
+<p class="blg-eyebrow">SOURCING INTELLIGENCE</p>
+<h2 class="blg-title">From <span>Our Blog</span></h2>
+<div class="blg-grid">
+<a class="blg-card" href="blog/verify-clothing-factory.html">
+<span class="blg-tag">BUYER'S GUIDE</span>
+<h3 class="blg-cardtitle">How to Verify a Clothing Factory Before You Send a Deposit</h3>
+<span class="blg-cta">Read Article &rarr;</span>
+</a>
+</div>
+<div class="blg-more"><a href="blog/index.html">View all articles &rarr;</a></div>
 </div>
 </section>
 

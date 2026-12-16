@@ -76,7 +76,7 @@
         .quote-float {
             position: fixed; bottom: 30px; right: 30px; z-index: 9999;
             background: var(--color-gold); color: #fff; padding: 16px 30px; border-radius: 50px;
-            text-decoration: none; font-size:1.08rem; font-weight:900;
+            text-decoration: none; font-size:1rem; font-weight:900;
             display: flex; align-items: center; gap: 12px;
             animation: quote-float 3s ease-in-out infinite;
             transition: all 0.4s ease; text-transform: uppercase; letter-spacing: 0.5px;
@@ -114,17 +114,17 @@
 html,body{overflow-x:hidden}
 /* Header: logo + 3 nav items were crowding the bar */
 header>div{padding:10px 4%!important}
-header>div>:first-child{font-size:1.08rem!important;letter-spacing:-0.3px!important}
+header>div>:first-child{font-size:1rem!important;letter-spacing:-0.3px!important}
 nav{gap:13px!important}
-nav>a{font-size:0.78rem!important}
-nav>a[style*="border-radius:4px"]{padding:7px 11px!important;font-size:0.7rem!important}
+nav>a{font-size:0.75rem!important}
+nav>a[style*="border-radius:4px"]{padding:7px 11px!important;font-size:0.75rem!important}
 /* Section vertical rhythm: 80px padding was desktop-scale on a phone */
 section[style*="padding:80px 5%"]{padding:46px 5%!important}
 section[style*="padding:60px 0 80px"]{padding:38px 0 50px!important}
 section[style*="padding:110px 5%"]{padding:70px 5%!important}
 /* Hero */
 section[style*="padding:100px 5% 90px"]{padding:96px 5% 58px!important}
-section[style*="padding:100px 5% 90px"] span[style*="border-radius:50px"]{padding:8px 15px!important;font-size:0.78rem!important}
+section[style*="padding:100px 5% 90px"] span[style*="border-radius:50px"]{padding:8px 15px!important;font-size:0.75rem!important}
 /* Marquee rows: 330px-tall images took up most of a phone screen */
 .mq-track img,.ml-track img,.dt-track img,.fab-track img,.pk-track img{height:170px!important;margin-right:8px!important}
 .fab-track img{width:113px!important}
@@ -138,8 +138,8 @@ div[style*="minmax(280px"]{gap:16px!important}
 /* Stats band: 6 items at min-width 120px wrapped unevenly */
 div[style*="gap:20px;justify-content:space-between"]{gap:16px 8px!important;margin-top:32px!important}
 div[style*="flex:1;min-width:120px"]{min-width:0!important;flex:0 0 calc(33.333% - 6px)!important}
-div[style*="flex:1;min-width:120px"]>div:first-child{font-size:1.35rem!important}
-div[style*="flex:1;min-width:120px"]>div:last-child{font-size:0.68rem!important;letter-spacing:0!important}
+div[style*="flex:1;min-width:120px"]>div:first-child{font-size:1.125rem!important}
+div[style*="flex:1;min-width:120px"]>div:last-child{font-size:0.75rem!important;letter-spacing:0!important}
 /* Team blocks */
 div[style*="gap:50px"]{gap:22px!important;margin-top:34px!important}
 div[style*="flex:0 0 320px"]{flex:0 0 100%!important;min-width:0!important}
@@ -153,7 +153,7 @@ div[style*="flex:0 0 auto;min-width:200px"]{min-width:0!important}
 .wa-container{left:14px!important;bottom:16px!important;width:52px!important;height:48px!important}
 .whatsapp-float{width:48px!important;height:48px!important}
 .whatsapp-float svg{width:26px!important;height:26px!important}
-.quote-float{right:14px!important;bottom:16px!important;padding:11px 16px!important;font-size:0.8rem!important;gap:7px!important}
+.quote-float{right:14px!important;bottom:16px!important;padding:11px 16px!important;font-size:0.875rem!important;gap:7px!important}
 .quote-float svg{width:17px!important;height:17px!important}
 /* Live factory section: aspect-ratio:7/5 + min-height:640px sized this box to 934px inside a 375px
    viewport, so its heading/paragraph/stat text ran off the right edge. Neutralise both on phones only. */
@@ -162,14 +162,14 @@ section[style*="aspect-ratio:7/5"]{aspect-ratio:auto!important;min-height:0!impo
 div[style*="minmax(240px"]{grid-template-columns:repeat(2,1fr)!important;gap:12px!important}
 div[style*="minmax(240px"]>div{min-width:0!important}
 div[style*="minmax(240px"]>div>div:last-child{padding:12px!important}
-div[style*="minmax(240px"] h3{font-size:0.92rem!important;margin-bottom:5px!important}
-div[style*="minmax(240px"] p{font-size:0.72rem!important;margin-bottom:10px!important;line-height:1.45!important}
-div[style*="minmax(240px"] .pg-cta{font-size:0.65rem!important;padding:9px 6px!important;width:auto!important;letter-spacing:0!important}
+div[style*="minmax(240px"] h3{font-size:1rem!important;margin-bottom:5px!important}
+div[style*="minmax(240px"] p{font-size:0.75rem!important;margin-bottom:10px!important;line-height:1.4!important}
+div[style*="minmax(240px"] .pg-cta{font-size:0.75rem!important;padding:9px 6px!important;width:auto!important;letter-spacing:0!important}
 /* Manufacturing Process: 5 per row on desktop -> 2 per row on phones */
 #mfg-cards{grid-template-columns:repeat(2,1fr)!important;gap:12px!important}
 #mfg-cards .mfg-body{padding:12px 10px 9px!important}
-#mfg-cards h3{font-size:0.7rem!important;margin-bottom:6px!important}
-#mfg-cards li{font-size:0.62rem!important;line-height:1.4!important}
+#mfg-cards h3{font-size:0.75rem!important;margin-bottom:6px!important}
+#mfg-cards li{font-size:0.75rem!important;line-height:1.4!important}
 }
 /* Touch: tap equivalent for the hover-only marquee pause */
 @media (hover:none){
@@ -315,16 +315,16 @@ div[style*="minmax(240px"] .pg-cta{font-size:0.65rem!important;padding:9px 6px!i
   header nav{gap:12px!important}
   header nav a[href="index.html#fabric"],
   header nav a[href="index.html#craftsmanship"]{display:none!important}
-  header nav a[href="catalog.html"]{font-size:.82rem!important;white-space:nowrap}
-  header nav a[href="blog/index.html"]{font-size:.82rem!important;white-space:nowrap}
-  header nav a[href*="forms.gle"]{padding:7px 11px!important;font-size:.72rem!important;white-space:nowrap}
+  header nav a[href="catalog.html"]{font-size:0.875rem!important;white-space:nowrap}
+  header nav a[href="blog/index.html"]{font-size:0.875rem!important;white-space:nowrap}
+  header nav a[href*="forms.gle"]{padding:7px 11px!important;font-size:0.75rem!important;white-space:nowrap}
 }
 @media (max-width:430px){
   header>div{padding:12px 4%!important}
-  header>div>a:first-child{font-size:1.08rem!important}
+  header>div>a:first-child{font-size:1rem!important}
   header nav{gap:9px!important}
-  header nav a[href="catalog.html"],header nav a[href="blog/index.html"]{font-size:.76rem!important}
-  header nav a[href*="forms.gle"]{padding:6px 9px!important;font-size:.66rem!important}
+  header nav a[href="catalog.html"],header nav a[href="blog/index.html"]{font-size:0.75rem!important}
+  header nav a[href*="forms.gle"]{padding:6px 9px!important;font-size:0.75rem!important}
 }
 </style>
 <style id="page-canvas-css">
@@ -351,13 +351,13 @@ div[style*="minmax(240px"] .pg-cta{font-size:0.65rem!important;padding:9px 6px!i
     
 <header style="position:fixed;top:0;left:0;width:100%;z-index:1000;background:rgba(255,255,255,0.9);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(0,0,0,.07);font-family:var(--font-body);">
     <div style="max-width:1200px;margin:0 auto;padding:15px 5%;display:flex;justify-content:space-between;align-items:center;">
-        <a href="index.html" style="font-size:1.4rem;font-weight:900;color:#111;letter-spacing:-0.5px;text-decoration:none;display:inline-block;">JYG<span style="color:#8A6410;">garment</span></a>
+        <a href="index.html" style="font-size:1.5rem;font-weight:900;color:#111;letter-spacing:-0.5px;text-decoration:none;display:inline-block;">JYG<span style="color:#8A6410;">garment</span></a>
         <nav style="display:flex;gap:26px;align-items:center;">
-            <a href="index.html#fabric" style="color:#111;text-decoration:none;font-size:0.92rem;font-weight:700;transition:0.3s;" onmouseover="this.style.color='#8A6410'" onmouseout="this.style.color='#111'">Fabrics</a>
-            <a href="index.html#craftsmanship" style="color:#111;text-decoration:none;font-size:0.92rem;font-weight:700;transition:0.3s;" onmouseover="this.style.color='#8A6410'" onmouseout="this.style.color='#111'">Crafts</a>
-            <a href="catalog.html" style="color:#111;text-decoration:none;font-size:0.92rem;font-weight:700;transition:0.3s;" onmouseover="this.style.color='#8A6410'" onmouseout="this.style.color='#111'">Catalog</a>
-            <a href="blog/index.html" style="color:#111;text-decoration:none;font-size:0.92rem;font-weight:700;transition:0.3s;" onmouseover="this.style.color='#8A6410'" onmouseout="this.style.color='#111'">Blog</a>
-            <a href="https://forms.gle/3CfexRc11pb5HynY6" target="_blank" rel="noopener" style="background:#D4A843;color:#000;padding:8px 18px;border-radius:4px;text-decoration:none;font-size:0.88rem;font-weight:800;text-transform:uppercase;">Contact Us</a>
+            <a href="index.html#fabric" style="color:#111;text-decoration:none;font-size:1rem;font-weight:700;transition:0.3s;" onmouseover="this.style.color='#8A6410'" onmouseout="this.style.color='#111'">Fabrics</a>
+            <a href="index.html#craftsmanship" style="color:#111;text-decoration:none;font-size:1rem;font-weight:700;transition:0.3s;" onmouseover="this.style.color='#8A6410'" onmouseout="this.style.color='#111'">Crafts</a>
+            <a href="catalog.html" style="color:#111;text-decoration:none;font-size:1rem;font-weight:700;transition:0.3s;" onmouseover="this.style.color='#8A6410'" onmouseout="this.style.color='#111'">Catalog</a>
+            <a href="blog/index.html" style="color:#111;text-decoration:none;font-size:1rem;font-weight:700;transition:0.3s;" onmouseover="this.style.color='#8A6410'" onmouseout="this.style.color='#111'">Blog</a>
+            <a href="https://forms.gle/3CfexRc11pb5HynY6" target="_blank" rel="noopener" style="background:#D4A843;color:#000;padding:8px 18px;border-radius:4px;text-decoration:none;font-size:0.875rem;font-weight:800;text-transform:uppercase;">Contact Us</a>
         </nav>
     </div>
 </header>
@@ -412,15 +412,15 @@ if(!('IntersectionObserver' in window)){go();return}new IntersectionObserver(fun
 </script>
 <div style="position:absolute;top:0;left:0;width:100%;height:100%;background:linear-gradient(135deg,rgba(0,0,0,.65) 0%,rgba(0,0,0,.4) 100%);z-index:1;"></div>
 <div style="position:relative;z-index:2;max-width:1200px;margin:0 auto;width:100%;">
-<h1 style="font-size:clamp(2.2rem,5vw,3.6rem);font-weight:900;color:#fff;line-height:1.15;margin-bottom:20px;max-width:850px;">Custom Apparel Manufacturer<br> <span style="color:#D4A843;">Bring Your Brand Designs to Market</span></h1>
-<p style="color:rgba(255,255,255,.55);font-size:1.08rem;max-width:580px;margin-bottom:35px;line-height:1.6;">From concept to delivery — we turn your designs into premium garments at factory-direct pricing. Low minimums, fast turnaround, 50+ country shipping.</p>
+<h1 style="font-size:clamp(1.9rem,3.6vw,2.7rem);font-weight:900;color:#fff;line-height:1.2;margin-bottom:20px;max-width:850px;">Custom Apparel Manufacturer<br> <span style="color:#D4A843;">Bring Your Brand Designs to Market</span></h1>
+<p style="color:rgba(255,255,255,.55);font-size:1rem;max-width:580px;margin-bottom:35px;line-height:1.6;">From concept to delivery — we turn your designs into premium garments at factory-direct pricing. Low minimums, fast turnaround, 50+ country shipping.</p>
 <div style="display:flex;flex-wrap:wrap;gap:12px;margin-bottom:35px;">
-<span style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);color:#999;padding:10px 22px;font-size:0.88rem;border-radius:50px;">MOQ<span style="color:#D4A843;font-weight:800;"> 100 pcs</span></span>
-<span style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);color:#999;padding:10px 22px;font-size:0.88rem;border-radius:50px;">Lead Time<span style="color:#D4A843;font-weight:800;"> 20 Days</span></span>
-<span style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);color:#999;padding:10px 22px;font-size:0.88rem;border-radius:50px;">Shipping<span style="color:#D4A843;font-weight:800;"> 50+ Countries</span></span>
-<span style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);color:#999;padding:10px 22px;font-size:0.88rem;border-radius:50px;"><span style="color:#D4A843;font-weight:800;">Free</span> Design Service</span>
+<span style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);color:#999;padding:10px 22px;font-size:0.875rem;border-radius:50px;">MOQ<span style="color:#D4A843;font-weight:800;"> 100 pcs</span></span>
+<span style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);color:#999;padding:10px 22px;font-size:0.875rem;border-radius:50px;">Lead Time<span style="color:#D4A843;font-weight:800;"> 20 Days</span></span>
+<span style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);color:#999;padding:10px 22px;font-size:0.875rem;border-radius:50px;">Shipping<span style="color:#D4A843;font-weight:800;"> 50+ Countries</span></span>
+<span style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);color:#999;padding:10px 22px;font-size:0.875rem;border-radius:50px;"><span style="color:#D4A843;font-weight:800;">Free</span> Design Service</span>
 </div>
-<div style="display:flex;flex-wrap:wrap;gap:14px;"><a href="https://forms.gle/3CfexRc11pb5HynY6" target="_blank" rel="noopener" style="display:inline-block;background:#D4A843;color:#000;padding:16px 36px;font-weight:800;text-decoration:none;text-transform:uppercase;font-size:0.92rem;">Start Your Project</a></div>
+<div style="display:flex;flex-wrap:wrap;gap:14px;"><a href="https://forms.gle/3CfexRc11pb5HynY6" target="_blank" rel="noopener" style="display:inline-block;background:#D4A843;color:#000;padding:16px 36px;font-weight:800;text-decoration:none;text-transform:uppercase;font-size:1rem;">Start Your Project</a></div>
 </div>
 </section>
 
@@ -428,16 +428,16 @@ if(!('IntersectionObserver' in window)){go();return}new IntersectionObserver(fun
 
 <section style="background:#f7f7f7;padding:80px 5%;font-family:var(--font-body);">
 <div style="max-width:1200px;margin:0 auto;">
-<h2 style="font-size:clamp(1.6rem,3vw,2.2rem);font-weight:900;color:#111;text-align:center;margin-bottom:8px;">End-to-End Customization</h2>
-<p style="color:rgba(17,17,17,.6);font-size:1.05rem;text-align:center;margin-bottom:40px;max-width:600px;margin-left:auto;margin-right:auto;">From fabric selection to packaging — every element of your garment is customizable to your brand specifications.</p>
+<h2 style="font-size:clamp(1.9rem,3.6vw,2.7rem);font-weight:900;color:#111;text-align:center;margin-bottom:8px;">End-to-End Customization</h2>
+<p style="color:rgba(17,17,17,.6);font-size:1rem;text-align:center;margin-bottom:40px;max-width:600px;margin-left:auto;margin-right:auto;">From fabric selection to packaging — every element of your garment is customizable to your brand specifications.</p>
 <img loading="lazy" src="images/img_008.webp" style="width:100%;display:block;border-radius:6px;aspect-ratio:1920/800;" decoding="async" alt="JYG Garment customization process for customer garment orders" decoding="async">
 </div>
 </section>
 
 <section id="fabric" style="background:#f7f7f7;padding:60px 0 80px;font-family:var(--font-body);overflow:hidden;">
 <div style="max-width:1200px;margin:0 auto 40px;padding:0 5%;">
-<h2 style="font-size:clamp(1.6rem,3vw,2.2rem);font-weight:900;color:#111;text-align:center;margin-bottom:8px;">Selected Your Fabric</h2>
-<p style="font-size:1.05rem;text-align:center;margin:0;"><a href="https://jufengtextile.en.alibaba.com/productlist.html?spm=a2700.shop_index.88.12.15116f994OO7B2" target="_blank" rel="nofollow noopener" style="color:rgba(17,17,17,.6);text-decoration:underline;transition:color .3s;" onmouseover="this.style.color='#8A6410'" onmouseout="this.style.color='rgba(17,17,17,.6)'">Powered by our fabric partner - <span style="color:#8A6410;font-weight:700;">Jufeng Textile</span> (click to check more)</a></p>
+<h2 style="font-size:clamp(1.9rem,3.6vw,2.7rem);font-weight:900;color:#111;text-align:center;margin-bottom:8px;">Selected Your Fabric</h2>
+<p style="font-size:1rem;text-align:center;margin:0;"><a href="https://jufengtextile.en.alibaba.com/productlist.html?spm=a2700.shop_index.88.12.15116f994OO7B2" target="_blank" rel="nofollow noopener" style="color:rgba(17,17,17,.6);text-decoration:underline;transition:color .3s;" onmouseover="this.style.color='#8A6410'" onmouseout="this.style.color='rgba(17,17,17,.6)'">Powered by our fabric partner - <span style="color:#8A6410;font-weight:700;">Jufeng Textile</span> (click to check more)</a></p>
 </div>
 <style>
 @keyframes fabScrollL{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
@@ -454,8 +454,8 @@ if(!('IntersectionObserver' in window)){go();return}new IntersectionObserver(fun
 
 <section id="craftsmanship" style="background:#f7f7f7;padding:60px 0 80px;font-family:var(--font-body);overflow:hidden;scroll-margin-top:80px;">
 <div style="max-width:1200px;margin:0 auto 34px;padding:0 5%;">
-<h2 style="font-size:clamp(1.6rem,3vw,2.2rem);font-weight:900;color:#111;text-align:center;margin-bottom:8px;">Customize Craftsmanship</h2>
-<p style="color:rgba(17,17,17,.6);font-size:1.05rem;text-align:center;">Refine every detail with bespoke garment techniques. Click pictures to check more info.</p>
+<h2 style="font-size:clamp(1.9rem,3.6vw,2.7rem);font-weight:900;color:#111;text-align:center;margin-bottom:8px;">Customize Craftsmanship</h2>
+<p style="color:rgba(17,17,17,.6);font-size:1rem;text-align:center;">Refine every detail with bespoke garment techniques. Click pictures to check more info.</p>
 </div>
 <style>
 @keyframes craftScrollL{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
@@ -555,8 +555,8 @@ if(!('IntersectionObserver' in window)){go();return}new IntersectionObserver(fun
 
 <section style="background:#f7f7f7;padding:60px 0 80px;font-family:var(--font-body);overflow:hidden;">
 <div style="max-width:1200px;margin:0 auto 40px;padding:0 5%;">
-<h2 style="font-size:clamp(1.6rem,3vw,2.2rem);font-weight:900;color:#111;text-align:center;margin-bottom:8px;">Custom Packaging</h2>
-<p style="color:rgba(17,17,17,.6);font-size:1.05rem;text-align:center;">Packaging is an extension of your brand (Don't forget courier bags)</p>
+<h2 style="font-size:clamp(1.9rem,3.6vw,2.7rem);font-weight:900;color:#111;text-align:center;margin-bottom:8px;">Custom Packaging</h2>
+<p style="color:rgba(17,17,17,.6);font-size:1rem;text-align:center;">Packaging is an extension of your brand (Don't forget courier bags)</p>
 </div>
 <style>
 @keyframes pkScrollL{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
@@ -571,38 +571,38 @@ if(!('IntersectionObserver' in window)){go();return}new IntersectionObserver(fun
 
 <section class="mfg-block" style="background:#f7f7f7;padding:80px 5%;font-family:var(--font-body);">
 <div style="max-width:1200px;margin:0 auto;">
-<h2 style="font-size:clamp(1.6rem,3vw,2.2rem);font-weight:900;color:#111;text-align:center;margin-bottom:8px;">Manufacturing Process</h2>
-<p style="color:rgba(17,17,17,.6);font-size:1.05rem;text-align:center;margin-bottom:40px;max-width:600px;margin-left:auto;margin-right:auto;">Weekly progress updates, with additional notes provided at key milestones.</p>
+<h2 style="font-size:clamp(1.9rem,3.6vw,2.7rem);font-weight:900;color:#111;text-align:center;margin-bottom:8px;">Manufacturing Process</h2>
+<p style="color:rgba(17,17,17,.6);font-size:1rem;text-align:center;margin-bottom:40px;max-width:600px;margin-left:auto;margin-right:auto;">Weekly progress updates, with additional notes provided at key milestones.</p>
 <div id="mfg-cards" style="display:grid;grid-template-columns:repeat(5,1fr);gap:18px;">
-<div style="background:#fff;border:1px solid rgba(0,0,0,.07);border-radius:6px;overflow:hidden;display:flex;flex-direction:column;"><div class="mfg-body" style="padding:18px 16px 14px;"><div style="color:#8A6410;font-size:0.78rem;font-weight:900;letter-spacing:2px;margin-bottom:5px;">01</div><h3 style="color:#111;font-size:0.85rem;font-weight:800;margin:0 0 9px;text-transform:uppercase;letter-spacing:0.4px;line-height:1.25;">Consulting</h3><ul style="list-style:none;margin:0;padding:0;"><li style="color:rgba(17,17,17,.65);font-size:0.72rem;line-height:1.5;margin-bottom:3px;display:flex;gap:5px;"><span style="color:#8A6410;">&bull;</span><span>Style</span></li><li style="color:rgba(17,17,17,.65);font-size:0.72rem;line-height:1.5;margin-bottom:3px;display:flex;gap:5px;"><span style="color:#8A6410;">&bull;</span><span>Previous Work Sharing</span></li><li style="color:rgba(17,17,17,.65);font-size:0.72rem;line-height:1.5;margin-bottom:3px;display:flex;gap:5px;"><span style="color:#8A6410;">&bull;</span><span>Tech Pack</span></li><li style="color:rgba(17,17,17,.65);font-size:0.72rem;line-height:1.5;margin-bottom:3px;display:flex;gap:5px;"><span style="color:#8A6410;">&bull;</span><span>Fabric &amp; Techniques</span></li></ul></div></div>
-<div style="background:#fff;border:1px solid rgba(0,0,0,.07);border-radius:6px;overflow:hidden;display:flex;flex-direction:column;"><div class="mfg-body" style="padding:18px 16px 14px;"><div style="color:#8A6410;font-size:0.78rem;font-weight:900;letter-spacing:2px;margin-bottom:5px;">02</div><h3 style="color:#111;font-size:0.85rem;font-weight:800;margin:0 0 9px;text-transform:uppercase;letter-spacing:0.4px;line-height:1.25;">Documentation</h3><ul style="list-style:none;margin:0;padding:0;"><li style="color:rgba(17,17,17,.65);font-size:0.72rem;line-height:1.5;margin-bottom:3px;display:flex;gap:5px;"><span style="color:#8A6410;">&bull;</span><span>Pre-Production File</span></li><li style="color:rgba(17,17,17,.65);font-size:0.72rem;line-height:1.5;margin-bottom:3px;display:flex;gap:5px;"><span style="color:#8A6410;">&bull;</span><span><a href="https://api.whatsapp.com/send/?phone=8613922181466&text=Hi%20JYG%2C%20I%27d%20like%20to%20know%20more%20about%20your%20manufacturing%20process%20%28from%20jyggarment.com%29" target="_blank" rel="noopener" style="color:#8A6410;font-weight:800;text-decoration:underline;text-underline-offset:2px;">Comment &ldquo;Tech Pack&rdquo; to Get Template</a></span></li></ul></div></div>
-<div style="background:#fff;border:1px solid rgba(0,0,0,.07);border-radius:6px;overflow:hidden;display:flex;flex-direction:column;"><div class="mfg-body" style="padding:18px 16px 14px;"><div style="color:#8A6410;font-size:0.78rem;font-weight:900;letter-spacing:2px;margin-bottom:5px;">03</div><h3 style="color:#111;font-size:0.85rem;font-weight:800;margin:0 0 9px;text-transform:uppercase;letter-spacing:0.4px;line-height:1.25;">Sampling Terms</h3><ul style="list-style:none;margin:0;padding:0;"><li style="color:rgba(17,17,17,.65);font-size:0.72rem;line-height:1.5;margin-bottom:3px;display:flex;gap:5px;"><span style="color:#8A6410;">&bull;</span><span>Sample Cost</span></li><li style="color:rgba(17,17,17,.65);font-size:0.72rem;line-height:1.5;margin-bottom:3px;display:flex;gap:5px;"><span style="color:#8A6410;">&bull;</span><span>Estimated Bulk Price</span></li><li style="color:rgba(17,17,17,.65);font-size:0.72rem;line-height:1.5;margin-bottom:3px;display:flex;gap:5px;"><span style="color:#8A6410;">&bull;</span><span>Timeline</span></li><li style="color:rgba(17,17,17,.65);font-size:0.72rem;line-height:1.5;margin-bottom:3px;display:flex;gap:5px;"><span style="color:#8A6410;">&bull;</span><span>Payment Link</span></li></ul></div></div>
-<div style="background:#fff;border:1px solid rgba(0,0,0,.07);border-radius:6px;overflow:hidden;display:flex;flex-direction:column;"><div class="mfg-body" style="padding:18px 16px 14px;"><div style="color:#8A6410;font-size:0.78rem;font-weight:900;letter-spacing:2px;margin-bottom:5px;">04</div><h3 style="color:#111;font-size:0.85rem;font-weight:800;margin:0 0 9px;text-transform:uppercase;letter-spacing:0.4px;line-height:1.25;">Patterning</h3><ul style="list-style:none;margin:0;padding:0;"><li style="color:rgba(17,17,17,.65);font-size:0.72rem;line-height:1.5;margin-bottom:3px;display:flex;gap:5px;"><span style="color:#8A6410;">&bull;</span><span>Size Chart &amp; Pattern Making</span></li></ul></div></div>
-<div style="background:#fff;border:1px solid rgba(0,0,0,.07);border-radius:6px;overflow:hidden;display:flex;flex-direction:column;"><div class="mfg-body" style="padding:18px 16px 14px;"><div style="color:#8A6410;font-size:0.78rem;font-weight:900;letter-spacing:2px;margin-bottom:5px;">05</div><h3 style="color:#111;font-size:0.85rem;font-weight:800;margin:0 0 9px;text-transform:uppercase;letter-spacing:0.4px;line-height:1.25;">Sample Making</h3><ul style="list-style:none;margin:0;padding:0;"><li style="color:rgba(17,17,17,.65);font-size:0.72rem;line-height:1.5;margin-bottom:3px;display:flex;gap:5px;"><span style="color:#8A6410;">&bull;</span><span>Fabric &amp; Trim Sourcing</span></li><li style="color:rgba(17,17,17,.65);font-size:0.72rem;line-height:1.5;margin-bottom:3px;display:flex;gap:5px;"><span style="color:#8A6410;">&bull;</span><span>Secondary Processes</span></li><li style="color:rgba(17,17,17,.65);font-size:0.72rem;line-height:1.5;margin-bottom:3px;display:flex;gap:5px;"><span style="color:#8A6410;">&bull;</span><span>Sewing</span></li><li style="color:rgba(17,17,17,.65);font-size:0.72rem;line-height:1.5;margin-bottom:3px;display:flex;gap:5px;"><span style="color:#8A6410;">&bull;</span><span>Shipping</span></li></ul></div></div>
-<div style="background:#fff;border:1px solid rgba(0,0,0,.07);border-radius:6px;overflow:hidden;display:flex;flex-direction:column;"><div class="mfg-body" style="padding:18px 16px 14px;"><div style="color:#8A6410;font-size:0.78rem;font-weight:900;letter-spacing:2px;margin-bottom:5px;">06</div><h3 style="color:#111;font-size:0.85rem;font-weight:800;margin:0 0 9px;text-transform:uppercase;letter-spacing:0.4px;line-height:1.25;">Sample Evaluation</h3><ul style="list-style:none;margin:0;padding:0;"><li style="color:rgba(17,17,17,.65);font-size:0.72rem;line-height:1.5;margin-bottom:3px;display:flex;gap:5px;"><span style="color:#8A6410;">&bull;</span><span>Buyer Review</span></li><li style="color:rgba(17,17,17,.65);font-size:0.72rem;line-height:1.5;margin-bottom:3px;display:flex;gap:5px;"><span style="color:#8A6410;">&bull;</span><span>Revision &amp; Approval</span></li></ul></div></div>
-<div style="background:#fff;border:1px solid rgba(0,0,0,.07);border-radius:6px;overflow:hidden;display:flex;flex-direction:column;"><div class="mfg-body" style="padding:18px 16px 14px;"><div style="color:#8A6410;font-size:0.78rem;font-weight:900;letter-spacing:2px;margin-bottom:5px;">07</div><h3 style="color:#111;font-size:0.85rem;font-weight:800;margin:0 0 9px;text-transform:uppercase;letter-spacing:0.4px;line-height:1.25;">Quotation</h3><ul style="list-style:none;margin:0;padding:0;"><li style="color:rgba(17,17,17,.65);font-size:0.72rem;line-height:1.5;margin-bottom:3px;display:flex;gap:5px;"><span style="color:#8A6410;">&bull;</span><span>Unit Pricing</span></li><li style="color:rgba(17,17,17,.65);font-size:0.72rem;line-height:1.5;margin-bottom:3px;display:flex;gap:5px;"><span style="color:#8A6410;">&bull;</span><span>Customized Accessories</span></li><li style="color:rgba(17,17,17,.65);font-size:0.72rem;line-height:1.5;margin-bottom:3px;display:flex;gap:5px;"><span style="color:#8A6410;">&bull;</span><span>Deposit</span></li></ul></div></div>
-<div style="background:#fff;border:1px solid rgba(0,0,0,.07);border-radius:6px;overflow:hidden;display:flex;flex-direction:column;"><div class="mfg-body" style="padding:18px 16px 14px;"><div style="color:#8A6410;font-size:0.78rem;font-weight:900;letter-spacing:2px;margin-bottom:5px;">08</div><h3 style="color:#111;font-size:0.85rem;font-weight:800;margin:0 0 9px;text-transform:uppercase;letter-spacing:0.4px;line-height:1.25;">Sourcing</h3><ul style="list-style:none;margin:0;padding:0;"><li style="color:rgba(17,17,17,.65);font-size:0.72rem;line-height:1.5;margin-bottom:3px;display:flex;gap:5px;"><span style="color:#8A6410;">&bull;</span><span>Raw Material Sourcing &amp; Trim Customization</span></li><li style="color:rgba(17,17,17,.65);font-size:0.72rem;line-height:1.5;margin-bottom:3px;display:flex;gap:5px;"><span style="color:#8A6410;">&bull;</span><span>Mold Making</span></li></ul></div></div>
-<div style="background:#fff;border:1px solid rgba(0,0,0,.07);border-radius:6px;overflow:hidden;display:flex;flex-direction:column;"><div class="mfg-body" style="padding:18px 16px 14px;"><div style="color:#8A6410;font-size:0.78rem;font-weight:900;letter-spacing:2px;margin-bottom:5px;">09</div><h3 style="color:#111;font-size:0.85rem;font-weight:800;margin:0 0 9px;text-transform:uppercase;letter-spacing:0.4px;line-height:1.25;">Grading</h3><ul style="list-style:none;margin:0;padding:0;"><li style="color:rgba(17,17,17,.65);font-size:0.72rem;line-height:1.5;margin-bottom:3px;display:flex;gap:5px;"><span style="color:#8A6410;">&bull;</span><span>Size Grading &amp; Final Specs Verification</span></li></ul></div></div>
-<div style="background:#fff;border:1px solid rgba(0,0,0,.07);border-radius:6px;overflow:hidden;display:flex;flex-direction:column;"><div class="mfg-body" style="padding:18px 16px 14px;"><div style="color:#8A6410;font-size:0.78rem;font-weight:900;letter-spacing:2px;margin-bottom:5px;">10</div><h3 style="color:#111;font-size:0.85rem;font-weight:800;margin:0 0 9px;text-transform:uppercase;letter-spacing:0.4px;line-height:1.25;">Fulfillment</h3><ul style="list-style:none;margin:0;padding:0;"><li style="color:rgba(17,17,17,.65);font-size:0.72rem;line-height:1.5;margin-bottom:3px;display:flex;gap:5px;"><span style="color:#8A6410;">&bull;</span><span>Bulk Production</span></li><li style="color:rgba(17,17,17,.65);font-size:0.72rem;line-height:1.5;margin-bottom:3px;display:flex;gap:5px;"><span style="color:#8A6410;">&bull;</span><span>QC Inspection</span></li><li style="color:rgba(17,17,17,.65);font-size:0.72rem;line-height:1.5;margin-bottom:3px;display:flex;gap:5px;"><span style="color:#8A6410;">&bull;</span><span>Packaging</span></li><li style="color:rgba(17,17,17,.65);font-size:0.72rem;line-height:1.5;margin-bottom:3px;display:flex;gap:5px;"><span style="color:#8A6410;">&bull;</span><span>Remaining Payment</span></li><li style="color:rgba(17,17,17,.65);font-size:0.72rem;line-height:1.5;margin-bottom:3px;display:flex;gap:5px;"><span style="color:#8A6410;">&bull;</span><span>Shipping</span></li></ul></div></div>
+<div style="background:#fff;border:1px solid rgba(0,0,0,.07);border-radius:6px;overflow:hidden;display:flex;flex-direction:column;"><div class="mfg-body" style="padding:18px 16px 14px;"><div style="color:#8A6410;font-size:0.75rem;font-weight:900;letter-spacing:2px;margin-bottom:5px;">01</div><h3 style="color:#111;font-size:0.875rem;font-weight:800;margin:0 0 9px;text-transform:uppercase;letter-spacing:0.4px;line-height:1.2;">Consulting</h3><ul style="list-style:none;margin:0;padding:0;"><li style="color:rgba(17,17,17,.65);font-size:0.75rem;line-height:1.6;margin-bottom:3px;display:flex;gap:5px;"><span style="color:#8A6410;">&bull;</span><span>Style</span></li><li style="color:rgba(17,17,17,.65);font-size:0.75rem;line-height:1.6;margin-bottom:3px;display:flex;gap:5px;"><span style="color:#8A6410;">&bull;</span><span>Previous Work Sharing</span></li><li style="color:rgba(17,17,17,.65);font-size:0.75rem;line-height:1.6;margin-bottom:3px;display:flex;gap:5px;"><span style="color:#8A6410;">&bull;</span><span>Tech Pack</span></li><li style="color:rgba(17,17,17,.65);font-size:0.75rem;line-height:1.6;margin-bottom:3px;display:flex;gap:5px;"><span style="color:#8A6410;">&bull;</span><span>Fabric &amp; Techniques</span></li></ul></div></div>
+<div style="background:#fff;border:1px solid rgba(0,0,0,.07);border-radius:6px;overflow:hidden;display:flex;flex-direction:column;"><div class="mfg-body" style="padding:18px 16px 14px;"><div style="color:#8A6410;font-size:0.75rem;font-weight:900;letter-spacing:2px;margin-bottom:5px;">02</div><h3 style="color:#111;font-size:0.875rem;font-weight:800;margin:0 0 9px;text-transform:uppercase;letter-spacing:0.4px;line-height:1.2;">Documentation</h3><ul style="list-style:none;margin:0;padding:0;"><li style="color:rgba(17,17,17,.65);font-size:0.75rem;line-height:1.6;margin-bottom:3px;display:flex;gap:5px;"><span style="color:#8A6410;">&bull;</span><span>Pre-Production File</span></li><li style="color:rgba(17,17,17,.65);font-size:0.75rem;line-height:1.6;margin-bottom:3px;display:flex;gap:5px;"><span style="color:#8A6410;">&bull;</span><span><a href="https://api.whatsapp.com/send/?phone=8613922181466&text=Hi%20JYG%2C%20I%27d%20like%20to%20know%20more%20about%20your%20manufacturing%20process%20%28from%20jyggarment.com%29" target="_blank" rel="noopener" style="color:#8A6410;font-weight:800;text-decoration:underline;text-underline-offset:2px;">Comment &ldquo;Tech Pack&rdquo; to Get Template</a></span></li></ul></div></div>
+<div style="background:#fff;border:1px solid rgba(0,0,0,.07);border-radius:6px;overflow:hidden;display:flex;flex-direction:column;"><div class="mfg-body" style="padding:18px 16px 14px;"><div style="color:#8A6410;font-size:0.75rem;font-weight:900;letter-spacing:2px;margin-bottom:5px;">03</div><h3 style="color:#111;font-size:0.875rem;font-weight:800;margin:0 0 9px;text-transform:uppercase;letter-spacing:0.4px;line-height:1.2;">Sampling Terms</h3><ul style="list-style:none;margin:0;padding:0;"><li style="color:rgba(17,17,17,.65);font-size:0.75rem;line-height:1.6;margin-bottom:3px;display:flex;gap:5px;"><span style="color:#8A6410;">&bull;</span><span>Sample Cost</span></li><li style="color:rgba(17,17,17,.65);font-size:0.75rem;line-height:1.6;margin-bottom:3px;display:flex;gap:5px;"><span style="color:#8A6410;">&bull;</span><span>Estimated Bulk Price</span></li><li style="color:rgba(17,17,17,.65);font-size:0.75rem;line-height:1.6;margin-bottom:3px;display:flex;gap:5px;"><span style="color:#8A6410;">&bull;</span><span>Timeline</span></li><li style="color:rgba(17,17,17,.65);font-size:0.75rem;line-height:1.6;margin-bottom:3px;display:flex;gap:5px;"><span style="color:#8A6410;">&bull;</span><span>Payment Link</span></li></ul></div></div>
+<div style="background:#fff;border:1px solid rgba(0,0,0,.07);border-radius:6px;overflow:hidden;display:flex;flex-direction:column;"><div class="mfg-body" style="padding:18px 16px 14px;"><div style="color:#8A6410;font-size:0.75rem;font-weight:900;letter-spacing:2px;margin-bottom:5px;">04</div><h3 style="color:#111;font-size:0.875rem;font-weight:800;margin:0 0 9px;text-transform:uppercase;letter-spacing:0.4px;line-height:1.2;">Patterning</h3><ul style="list-style:none;margin:0;padding:0;"><li style="color:rgba(17,17,17,.65);font-size:0.75rem;line-height:1.6;margin-bottom:3px;display:flex;gap:5px;"><span style="color:#8A6410;">&bull;</span><span>Size Chart &amp; Pattern Making</span></li></ul></div></div>
+<div style="background:#fff;border:1px solid rgba(0,0,0,.07);border-radius:6px;overflow:hidden;display:flex;flex-direction:column;"><div class="mfg-body" style="padding:18px 16px 14px;"><div style="color:#8A6410;font-size:0.75rem;font-weight:900;letter-spacing:2px;margin-bottom:5px;">05</div><h3 style="color:#111;font-size:0.875rem;font-weight:800;margin:0 0 9px;text-transform:uppercase;letter-spacing:0.4px;line-height:1.2;">Sample Making</h3><ul style="list-style:none;margin:0;padding:0;"><li style="color:rgba(17,17,17,.65);font-size:0.75rem;line-height:1.6;margin-bottom:3px;display:flex;gap:5px;"><span style="color:#8A6410;">&bull;</span><span>Fabric &amp; Trim Sourcing</span></li><li style="color:rgba(17,17,17,.65);font-size:0.75rem;line-height:1.6;margin-bottom:3px;display:flex;gap:5px;"><span style="color:#8A6410;">&bull;</span><span>Secondary Processes</span></li><li style="color:rgba(17,17,17,.65);font-size:0.75rem;line-height:1.6;margin-bottom:3px;display:flex;gap:5px;"><span style="color:#8A6410;">&bull;</span><span>Sewing</span></li><li style="color:rgba(17,17,17,.65);font-size:0.75rem;line-height:1.6;margin-bottom:3px;display:flex;gap:5px;"><span style="color:#8A6410;">&bull;</span><span>Shipping</span></li></ul></div></div>
+<div style="background:#fff;border:1px solid rgba(0,0,0,.07);border-radius:6px;overflow:hidden;display:flex;flex-direction:column;"><div class="mfg-body" style="padding:18px 16px 14px;"><div style="color:#8A6410;font-size:0.75rem;font-weight:900;letter-spacing:2px;margin-bottom:5px;">06</div><h3 style="color:#111;font-size:0.875rem;font-weight:800;margin:0 0 9px;text-transform:uppercase;letter-spacing:0.4px;line-height:1.2;">Sample Evaluation</h3><ul style="list-style:none;margin:0;padding:0;"><li style="color:rgba(17,17,17,.65);font-size:0.75rem;line-height:1.6;margin-bottom:3px;display:flex;gap:5px;"><span style="color:#8A6410;">&bull;</span><span>Buyer Review</span></li><li style="color:rgba(17,17,17,.65);font-size:0.75rem;line-height:1.6;margin-bottom:3px;display:flex;gap:5px;"><span style="color:#8A6410;">&bull;</span><span>Revision &amp; Approval</span></li></ul></div></div>
+<div style="background:#fff;border:1px solid rgba(0,0,0,.07);border-radius:6px;overflow:hidden;display:flex;flex-direction:column;"><div class="mfg-body" style="padding:18px 16px 14px;"><div style="color:#8A6410;font-size:0.75rem;font-weight:900;letter-spacing:2px;margin-bottom:5px;">07</div><h3 style="color:#111;font-size:0.875rem;font-weight:800;margin:0 0 9px;text-transform:uppercase;letter-spacing:0.4px;line-height:1.2;">Quotation</h3><ul style="list-style:none;margin:0;padding:0;"><li style="color:rgba(17,17,17,.65);font-size:0.75rem;line-height:1.6;margin-bottom:3px;display:flex;gap:5px;"><span style="color:#8A6410;">&bull;</span><span>Unit Pricing</span></li><li style="color:rgba(17,17,17,.65);font-size:0.75rem;line-height:1.6;margin-bottom:3px;display:flex;gap:5px;"><span style="color:#8A6410;">&bull;</span><span>Customized Accessories</span></li><li style="color:rgba(17,17,17,.65);font-size:0.75rem;line-height:1.6;margin-bottom:3px;display:flex;gap:5px;"><span style="color:#8A6410;">&bull;</span><span>Deposit</span></li></ul></div></div>
+<div style="background:#fff;border:1px solid rgba(0,0,0,.07);border-radius:6px;overflow:hidden;display:flex;flex-direction:column;"><div class="mfg-body" style="padding:18px 16px 14px;"><div style="color:#8A6410;font-size:0.75rem;font-weight:900;letter-spacing:2px;margin-bottom:5px;">08</div><h3 style="color:#111;font-size:0.875rem;font-weight:800;margin:0 0 9px;text-transform:uppercase;letter-spacing:0.4px;line-height:1.2;">Sourcing</h3><ul style="list-style:none;margin:0;padding:0;"><li style="color:rgba(17,17,17,.65);font-size:0.75rem;line-height:1.6;margin-bottom:3px;display:flex;gap:5px;"><span style="color:#8A6410;">&bull;</span><span>Raw Material Sourcing &amp; Trim Customization</span></li><li style="color:rgba(17,17,17,.65);font-size:0.75rem;line-height:1.6;margin-bottom:3px;display:flex;gap:5px;"><span style="color:#8A6410;">&bull;</span><span>Mold Making</span></li></ul></div></div>
+<div style="background:#fff;border:1px solid rgba(0,0,0,.07);border-radius:6px;overflow:hidden;display:flex;flex-direction:column;"><div class="mfg-body" style="padding:18px 16px 14px;"><div style="color:#8A6410;font-size:0.75rem;font-weight:900;letter-spacing:2px;margin-bottom:5px;">09</div><h3 style="color:#111;font-size:0.875rem;font-weight:800;margin:0 0 9px;text-transform:uppercase;letter-spacing:0.4px;line-height:1.2;">Grading</h3><ul style="list-style:none;margin:0;padding:0;"><li style="color:rgba(17,17,17,.65);font-size:0.75rem;line-height:1.6;margin-bottom:3px;display:flex;gap:5px;"><span style="color:#8A6410;">&bull;</span><span>Size Grading &amp; Final Specs Verification</span></li></ul></div></div>
+<div style="background:#fff;border:1px solid rgba(0,0,0,.07);border-radius:6px;overflow:hidden;display:flex;flex-direction:column;"><div class="mfg-body" style="padding:18px 16px 14px;"><div style="color:#8A6410;font-size:0.75rem;font-weight:900;letter-spacing:2px;margin-bottom:5px;">10</div><h3 style="color:#111;font-size:0.875rem;font-weight:800;margin:0 0 9px;text-transform:uppercase;letter-spacing:0.4px;line-height:1.2;">Fulfillment</h3><ul style="list-style:none;margin:0;padding:0;"><li style="color:rgba(17,17,17,.65);font-size:0.75rem;line-height:1.6;margin-bottom:3px;display:flex;gap:5px;"><span style="color:#8A6410;">&bull;</span><span>Bulk Production</span></li><li style="color:rgba(17,17,17,.65);font-size:0.75rem;line-height:1.6;margin-bottom:3px;display:flex;gap:5px;"><span style="color:#8A6410;">&bull;</span><span>QC Inspection</span></li><li style="color:rgba(17,17,17,.65);font-size:0.75rem;line-height:1.6;margin-bottom:3px;display:flex;gap:5px;"><span style="color:#8A6410;">&bull;</span><span>Packaging</span></li><li style="color:rgba(17,17,17,.65);font-size:0.75rem;line-height:1.6;margin-bottom:3px;display:flex;gap:5px;"><span style="color:#8A6410;">&bull;</span><span>Remaining Payment</span></li><li style="color:rgba(17,17,17,.65);font-size:0.75rem;line-height:1.6;margin-bottom:3px;display:flex;gap:5px;"><span style="color:#8A6410;">&bull;</span><span>Shipping</span></li></ul></div></div>
 </div>
 <style>
 .tl-wrap{margin-top:34px}
 .tl-head{display:flex;align-items:center;gap:14px;margin-bottom:14px}
-.tl-head>span:first-child{font-size:0.78rem;font-weight:900;letter-spacing:2px;color:#8A6410;text-transform:uppercase;white-space:nowrap}
+.tl-head>span:first-child{font-size:0.75rem;font-weight:900;letter-spacing:2px;color:#8A6410;text-transform:uppercase;white-space:nowrap}
 .tl-head>i{flex:1;height:1px;background:rgba(0,0,0,.12);display:block}
-.tl-head>span:last-child{font-size:0.78rem;color:rgba(17,17,17,.55);text-align:right}
+.tl-head>span:last-child{font-size:0.75rem;color:rgba(17,17,17,.55);text-align:right}
 .tl-row{display:flex;align-items:center;gap:20px;flex-wrap:wrap;background:#fff;border:1px solid rgba(0,0,0,.07);border-radius:6px;padding:18px 22px;margin-bottom:12px}
 .tl-label{min-width:112px}
-.tl-label>b{display:block;font-size:0.78rem;font-weight:900;letter-spacing:2px;color:#8A6410;line-height:1}
-.tl-label>span{display:block;font-size:0.95rem;font-weight:800;color:#111;text-transform:uppercase;letter-spacing:0.4px;margin-top:4px}
+.tl-label>b{display:block;font-size:0.75rem;font-weight:900;letter-spacing:2px;color:#8A6410;line-height:1}
+.tl-label>span{display:block;font-size:1rem;font-weight:800;color:#111;text-transform:uppercase;letter-spacing:0.4px;margin-top:4px}
 .tl-steps{display:flex;align-items:center;flex-wrap:wrap;gap:8px;flex:1;min-width:0;justify-content:space-between}
 .tl-step{display:flex;flex-direction:column;gap:2px;padding:7px 13px;border-radius:4px;background:rgba(0,0,0,.03);border:1px solid rgba(0,0,0,.06);flex:1}
-.tl-step>b{font-size:0.8rem;font-weight:800;color:#111;white-space:nowrap}
-.tl-step>span{font-size:0.72rem;font-weight:800;color:#8A6410;white-space:nowrap}
-.tl-arrow{color:rgba(17,17,17,.3);font-weight:900;font-size:0.9rem;line-height:1}
+.tl-step>b{font-size:0.875rem;font-weight:800;color:#111;white-space:nowrap}
+.tl-step>span{font-size:0.75rem;font-weight:800;color:#8A6410;white-space:nowrap}
+.tl-arrow{color:rgba(17,17,17,.3);font-weight:900;font-size:0.875rem;line-height:1}
 .tl-total{margin-left:auto;text-align:right;padding-left:8px}
 .tl-total>b{display:block;font-size:1.5rem;font-weight:900;color:#8A6410;line-height:1;white-space:nowrap}
-.tl-total>span{display:block;font-size:0.68rem;font-weight:700;letter-spacing:1px;color:rgba(17,17,17,.5);text-transform:uppercase;margin-top:4px}
+.tl-total>span{display:block;font-size:0.75rem;font-weight:700;letter-spacing:1px;color:rgba(17,17,17,.5);text-transform:uppercase;margin-top:4px}
 @media (max-width:768px){
 .tl-head{flex-wrap:wrap;gap:5px}
 .tl-head>i{display:none}
@@ -612,7 +612,7 @@ if(!('IntersectionObserver' in window)){go();return}new IntersectionObserver(fun
 .tl-arrow{display:none}
 .tl-total{margin-left:0;text-align:left;border-top:1px solid rgba(0,0,0,.07);padding:10px 0 0}
 .tl-step>b,.tl-step>span{white-space:normal}
-.tl-head>span:last-child{font-size:0.72rem}
+.tl-head>span:last-child{font-size:0.75rem}
 }
 </style>
 <div class="tl-wrap">
@@ -651,13 +651,13 @@ if(!('IntersectionObserver' in window)){go();return}new IntersectionObserver(fun
 #garment-builder *{box-sizing:border-box}
 #garment-builder [hidden]{display:none!important}
 #garment-builder .gb-wrap{max-width:1120px;margin:0 auto}
-#garment-builder h2.gb-h{font-size:clamp(1.6rem,3vw,2.2rem);font-weight:900;color:#111;text-align:center;margin:0 0 10px;font-family:var(--font-heading);letter-spacing:-.01em}
-#garment-builder .gb-sub{max-width:640px;margin:0 auto 34px;text-align:center;color:rgba(17,17,17,.6);font-size:1rem;line-height:1.65}
+#garment-builder h2.gb-h{font-size:clamp(1.9rem,3.6vw,2.7rem);font-weight:900;color:#111;text-align:center;margin:0 0 10px;font-family:var(--font-heading);letter-spacing:-.01em}
+#garment-builder .gb-sub{max-width:640px;margin:0 auto 34px;text-align:center;color:rgba(17,17,17,.6);font-size:1rem;line-height:1.6}
 
 /* ---------- progress ---------- */
 #garment-builder .gb-prog{display:flex;max-width:860px;margin:0 auto 12px;gap:4px}
-#garment-builder .gb-pstep{flex:1;text-align:center;font-size:.66rem;letter-spacing:.07em;text-transform:uppercase;font-weight:800;color:rgba(17,17,17,.32)}
-#garment-builder .gb-pstep .n{display:block;width:26px;height:26px;margin:0 auto 7px;border-radius:50%;border:1.5px solid rgba(17,17,17,.16);background:#fff;color:rgba(17,17,17,.4);font-size:.72rem;line-height:23px;font-weight:800;transition:.25s}
+#garment-builder .gb-pstep{flex:1;text-align:center;font-size:0.75rem;letter-spacing:.07em;text-transform:uppercase;font-weight:800;color:rgba(17,17,17,.32)}
+#garment-builder .gb-pstep .n{display:block;width:26px;height:26px;margin:0 auto 7px;border-radius:50%;border:1.5px solid rgba(17,17,17,.16);background:#fff;color:rgba(17,17,17,.4);font-size:0.75rem;line-height:1.4;font-weight:800;transition:.25s}
 #garment-builder .gb-pstep.done .n{border-color:#8A6410;color:#8A6410}
 #garment-builder .gb-pstep.on{color:#111}
 #garment-builder .gb-pstep.on .n{background:#8A6410;border-color:#8A6410;color:#fff}
@@ -668,9 +668,9 @@ if(!('IntersectionObserver' in window)){go();return}new IntersectionObserver(fun
 #garment-builder .gb-pane{display:none}
 #garment-builder .gb-pane.on{display:block;animation:gbIn .3s ease both}
 @keyframes gbIn{from{transform:translateY(8px)}to{transform:none}}
-#garment-builder .gb-stitle{font-size:1.05rem;font-weight:900;margin:0 0 5px}
-#garment-builder .gb-ssub{margin:0 0 22px;font-size:.86rem;line-height:1.6;color:rgba(17,17,17,.58)}
-#garment-builder .gb-grouph{font-size:.74rem;font-weight:900;letter-spacing:.1em;text-transform:uppercase;color:#8A6410;margin:26px 0 12px}
+#garment-builder .gb-stitle{font-size:1rem;font-weight:900;margin:0 0 5px}
+#garment-builder .gb-ssub{margin:0 0 22px;font-size:0.875rem;line-height:1.6;color:rgba(17,17,17,.58)}
+#garment-builder .gb-grouph{font-size:0.75rem;font-weight:900;letter-spacing:.1em;text-transform:uppercase;color:#8A6410;margin:26px 0 12px}
 #garment-builder .gb-grouph:first-of-type{margin-top:0}
 
 /* ---------- cards ---------- */
@@ -682,7 +682,7 @@ if(!('IntersectionObserver' in window)){go();return}new IntersectionObserver(fun
 #garment-builder .gb-card:hover{border-color:rgba(138,100,16,.55);box-shadow:0 8px 20px rgba(0,0,0,.07)}
 #garment-builder .gb-card:focus-visible{outline:2px solid #8A6410;outline-offset:2px}
 #garment-builder .gb-card[aria-pressed="true"]{border-color:#8A6410;box-shadow:inset 0 0 0 1px #8A6410,0 8px 20px rgba(138,100,16,.12)}
-#garment-builder .gb-card .ck{position:absolute;top:9px;right:9px;width:21px;height:21px;border-radius:50%;background:#8A6410;color:#fff;font-size:12px;line-height:21px;text-align:center;opacity:0;transform:scale(.6);transition:.18s}
+#garment-builder .gb-card .ck{position:absolute;top:9px;right:9px;width:21px;height:21px;border-radius:50%;background:#8A6410;color:#fff;font-size:0.75rem;line-height:1.4;text-align:center;opacity:0;transform:scale(.6);transition:.18s}
 #garment-builder .gb-card[aria-pressed="true"] .ck{opacity:1;transform:scale(1)}
  /* Ratio box built from padding-top, NOT aspect-ratio: some in-app / older
     engines silently drop `aspect-ratio`, which collapsed this box to 0px and
@@ -698,54 +698,54 @@ if(!('IntersectionObserver' in window)){go();return}new IntersectionObserver(fun
  #garment-builder .gb-thumb{position:relative;display:block;width:100%;overflow:hidden;
    background-color:#f1f0ee;border-bottom:1px solid rgba(17,17,17,.06);line-height:0}
  #garment-builder .gb-thumb img{display:block;width:100%;height:auto;margin:0;padding:0;border:0}
- #garment-builder .gb-thumb[data-imgfail]:after{content:"Preview unavailable";position:absolute;left:0;right:0;bottom:10px;text-align:center;font-size:.68rem;letter-spacing:.06em;text-transform:uppercase;color:rgba(17,17,17,.45)}
+ #garment-builder .gb-thumb[data-imgfail]:after{content:"Preview unavailable";position:absolute;left:0;right:0;bottom:10px;text-align:center;font-size:0.75rem;letter-spacing:.06em;text-transform:uppercase;color:rgba(17,17,17,.45)}
 #garment-builder .gb-meta{display:block;padding:13px 14px 15px}
-#garment-builder .gb-meta h3{margin:0 0 4px;font-size:.92rem;font-weight:800;color:#111}
-#garment-builder .gb-meta p{margin:0;font-size:.78rem;line-height:1.5;color:rgba(17,17,17,.58)}
+#garment-builder .gb-meta h3{margin:0 0 4px;font-size:1rem;font-weight:800;color:#111}
+#garment-builder .gb-meta p{margin:0;font-size:0.75rem;line-height:1.6;color:rgba(17,17,17,.58)}
 
 /* ---------- gsm cards ---------- */
-#garment-builder .gb-comp{display:inline-block;margin:0 0 16px;padding:5px 12px;border-radius:14px;background:rgba(138,100,16,.09);color:#8A6410;font-size:.72rem;font-weight:900;letter-spacing:.08em;text-transform:uppercase}
+#garment-builder .gb-comp{display:inline-block;margin:0 0 16px;padding:5px 12px;border-radius:14px;background:rgba(138,100,16,.09);color:#8A6410;font-size:0.75rem;font-weight:900;letter-spacing:.08em;text-transform:uppercase}
 #garment-builder .gb-card.gsm{padding:18px 16px 20px}
-#garment-builder .gb-card.gsm .num{font-family:var(--font-heading);font-size:2.6rem;font-weight:800;line-height:1;color:#111;display:flex;align-items:baseline;gap:5px}
-#garment-builder .gb-card.gsm .num em{font-style:normal;font-size:.68rem;letter-spacing:.14em;font-weight:900;color:#8A6410;text-transform:uppercase}
-#garment-builder .gb-card.gsm .lbl{font-size:.9rem;font-weight:900;margin:8px 0 12px}
-#garment-builder .gb-card.gsm .temp{display:inline-block;font-size:.72rem;font-weight:800;color:#111;background:rgba(17,17,17,.05);border-radius:20px;padding:4px 11px;margin-bottom:11px}
-#garment-builder .gb-card.gsm .best{margin:0;font-size:.78rem;line-height:1.55;color:rgba(17,17,17,.6)}
-#garment-builder .gb-note{margin:16px 0 0;font-size:.74rem;line-height:1.6;color:rgba(17,17,17,.45)}
+#garment-builder .gb-card.gsm .num{font-family:var(--font-heading);font-size:2.25rem;font-weight:800;line-height:1;color:#111;display:flex;align-items:baseline;gap:5px}
+#garment-builder .gb-card.gsm .num em{font-style:normal;font-size:0.75rem;letter-spacing:.14em;font-weight:900;color:#8A6410;text-transform:uppercase}
+#garment-builder .gb-card.gsm .lbl{font-size:0.875rem;font-weight:900;margin:8px 0 12px}
+#garment-builder .gb-card.gsm .temp{display:inline-block;font-size:0.75rem;font-weight:800;color:#111;background:rgba(17,17,17,.05);border-radius:20px;padding:4px 11px;margin-bottom:11px}
+#garment-builder .gb-card.gsm .best{margin:0;font-size:0.75rem;line-height:1.6;color:rgba(17,17,17,.6)}
+#garment-builder .gb-note{margin:16px 0 0;font-size:0.75rem;line-height:1.6;color:rgba(17,17,17,.45)}
 
 /* ---------- review ---------- */
 #garment-builder .gb-rev{border:1.5px solid rgba(17,17,17,.1);border-radius:8px;overflow:hidden}
 #garment-builder .gb-rev .row{display:flex;align-items:center;gap:14px;padding:14px 16px;border-bottom:1px solid rgba(17,17,17,.07)}
 #garment-builder .gb-rev .row:last-child{border-bottom:none}
-#garment-builder .gb-rev .k{flex:0 0 180px;font-size:.72rem;font-weight:900;letter-spacing:.08em;text-transform:uppercase;color:rgba(17,17,17,.42)}
-#garment-builder .gb-rev .v{flex:1;font-size:.92rem;font-weight:700}
-#garment-builder .gb-rev button.e{flex:0 0 auto;padding:0;border:none;background:none;font-family:inherit;font-size:.72rem;font-weight:900;color:#8A6410;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+#garment-builder .gb-rev .k{flex:0 0 180px;font-size:0.75rem;font-weight:900;letter-spacing:.08em;text-transform:uppercase;color:rgba(17,17,17,.42)}
+#garment-builder .gb-rev .v{flex:1;font-size:1rem;font-weight:700}
+#garment-builder .gb-rev button.e{flex:0 0 auto;padding:0;border:none;background:none;font-family:inherit;font-size:0.75rem;font-weight:900;color:#8A6410;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
 
 /* ---------- step 6 fields ---------- */
 #garment-builder .gb-fgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
 #garment-builder .gb-field{display:flex;flex-direction:column}
 #garment-builder .gb-field.full{grid-column:1/-1}
-#garment-builder .gb-field label{font-size:.72rem;font-weight:900;letter-spacing:.08em;text-transform:uppercase;color:rgba(17,17,17,.5);margin-bottom:7px}
-#garment-builder .gb-field input{width:100%;padding:13px 14px;border:1.5px solid rgba(17,17,17,.14);border-radius:6px;background:#fff;font-family:inherit;font-size:.95rem;color:#111;transition:.18s}
+#garment-builder .gb-field label{font-size:0.75rem;font-weight:900;letter-spacing:.08em;text-transform:uppercase;color:rgba(17,17,17,.5);margin-bottom:7px}
+#garment-builder .gb-field input{width:100%;padding:13px 14px;border:1.5px solid rgba(17,17,17,.14);border-radius:6px;background:#fff;font-family:inherit;font-size:1rem;color:#111;transition:.18s}
 #garment-builder .gb-field input:focus{outline:none;border-color:#8A6410;box-shadow:0 0 0 3px rgba(138,100,16,.1)}
 #garment-builder .gb-field.bad input{border-color:#b3261e;box-shadow:0 0 0 3px rgba(179,38,30,.08)}
-#garment-builder .gb-err{display:none;margin-top:6px;font-size:.73rem;font-weight:700;color:#b3261e}
+#garment-builder .gb-err{display:none;margin-top:6px;font-size:0.75rem;font-weight:700;color:#b3261e}
 #garment-builder .gb-field.bad .gb-err{display:block}
 #garment-builder .gb-drop{margin-top:4px;border:1.5px dashed rgba(17,17,17,.2);border-radius:8px;background:#fcfcfb;padding:26px 18px;text-align:center;cursor:pointer;transition:.2s}
 #garment-builder .gb-drop.over{border-color:#8A6410;background:rgba(138,100,16,.05)}
-#garment-builder .gb-drop h4{margin:0 0 6px;font-size:.94rem;font-weight:900}
-#garment-builder .gb-drop p{margin:0 0 14px;font-size:.78rem;line-height:1.55;color:rgba(17,17,17,.55)}
-#garment-builder .gb-drop .browse{display:inline-block;padding:10px 20px;border-radius:5px;background:#111;color:#fff;font-size:.76rem;font-weight:900;letter-spacing:.04em}
+#garment-builder .gb-drop h4{margin:0 0 6px;font-size:1rem;font-weight:900}
+#garment-builder .gb-drop p{margin:0 0 14px;font-size:0.75rem;line-height:1.6;color:rgba(17,17,17,.55)}
+#garment-builder .gb-drop .browse{display:inline-block;padding:10px 20px;border-radius:5px;background:#111;color:#fff;font-size:0.75rem;font-weight:900;letter-spacing:.04em}
 #garment-builder .gb-flist{list-style:none;margin:12px 0 0;padding:0;display:flex;flex-direction:column;gap:8px}
-#garment-builder .gb-flist li{display:flex;align-items:center;gap:10px;padding:9px 12px;border:1px solid rgba(17,17,17,.1);border-radius:6px;background:#fff;font-size:.8rem}
+#garment-builder .gb-flist li{display:flex;align-items:center;gap:10px;padding:9px 12px;border:1px solid rgba(17,17,17,.1);border-radius:6px;background:#fff;font-size:0.875rem}
 #garment-builder .gb-flist .nm{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:700}
-#garment-builder .gb-flist .sz{flex:0 0 auto;color:rgba(17,17,17,.45);font-size:.74rem;font-weight:700}
-#garment-builder .gb-flist button{flex:0 0 auto;width:22px;height:22px;border:none;border-radius:50%;background:rgba(17,17,17,.06);color:#111;font-size:13px;line-height:1;cursor:pointer}
+#garment-builder .gb-flist .sz{flex:0 0 auto;color:rgba(17,17,17,.45);font-size:0.75rem;font-weight:700}
+#garment-builder .gb-flist button{flex:0 0 auto;width:22px;height:22px;border:none;border-radius:50%;background:rgba(17,17,17,.06);color:#111;font-size:0.875rem;line-height:1;cursor:pointer}
 #garment-builder .gb-flist button:hover{background:rgba(179,38,30,.12);color:#b3261e}
 
 /* ---------- nav ---------- */
 #garment-builder .gb-nav{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:32px}
-#garment-builder .gb-btn{font-family:inherit;font-size:.78rem;font-weight:900;letter-spacing:.07em;text-transform:uppercase;padding:14px 28px;border-radius:5px;border:1.5px solid transparent;cursor:pointer;transition:.2s}
+#garment-builder .gb-btn{font-family:inherit;font-size:0.75rem;font-weight:900;letter-spacing:.07em;text-transform:uppercase;padding:14px 28px;border-radius:5px;border:1.5px solid transparent;cursor:pointer;transition:.2s}
 #garment-builder .gb-btn.prev{background:#fff;border-color:rgba(17,17,17,.18);color:#111}
 #garment-builder .gb-btn.prev:hover:not(:disabled){border-color:#111}
 #garment-builder .gb-btn.next{background:#8A6410;color:#fff;border-color:#8A6410}
@@ -756,11 +756,11 @@ if(!('IntersectionObserver' in window)){go();return}new IntersectionObserver(fun
 /* ---------- result ---------- */
 #garment-builder .gb-result{display:none;margin-top:26px;border:1.5px solid rgba(138,100,16,.35);border-radius:8px;background:rgba(138,100,16,.04);padding:24px}
 #garment-builder .gb-result.on{display:block}
-#garment-builder .gb-result h3{margin:0 0 10px;font-size:1.05rem;font-weight:900}
-#garment-builder .gb-result p{margin:0 0 14px;font-size:.86rem;line-height:1.65;color:rgba(17,17,17,.7)}
+#garment-builder .gb-result h3{margin:0 0 10px;font-size:1rem;font-weight:900}
+#garment-builder .gb-result p{margin:0 0 14px;font-size:0.875rem;line-height:1.6;color:rgba(17,17,17,.7)}
 #garment-builder .gb-result .acts{display:flex;flex-wrap:wrap;gap:10px}
 #garment-builder .gb-result a.gb-btn,#garment-builder .gb-result button.gb-btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
-#garment-builder .gb-warn{margin:16px 0 0;padding:12px 14px;border-left:3px solid #8A6410;background:rgba(138,100,16,.06);font-size:.76rem;line-height:1.6;color:rgba(17,17,17,.7)}
+#garment-builder .gb-warn{margin:16px 0 0;padding:12px 14px;border-left:3px solid #8A6410;background:rgba(138,100,16,.06);font-size:0.75rem;line-height:1.6;color:rgba(17,17,17,.7)}
 
 /* ---------- responsive ---------- */
 @media(max-width:860px){
@@ -771,7 +771,7 @@ if(!('IntersectionObserver' in window)){go();return}new IntersectionObserver(fun
   #garment-builder{padding:60px 5%}
   #garment-builder .gb-prog{margin-bottom:10px}
   #garment-builder .gb-pstep{font-size:0}
-  #garment-builder .gb-pstep .n{font-size:.7rem;width:24px;height:24px;line-height:21px;margin-bottom:0}
+  #garment-builder .gb-pstep .n{font-size:0.75rem;width:24px;height:24px;line-height:1.4;margin-bottom:0}
   #garment-builder .gb-grid.c3{grid-template-columns:repeat(2,1fr)}
   #garment-builder .gb-fgrid{grid-template-columns:1fr}
   #garment-builder .gb-nav{position:sticky;bottom:0;margin-top:24px;padding:12px 0;background:rgba(255,255,255,.97);border-top:1px solid rgba(17,17,17,.07)}
@@ -782,8 +782,8 @@ if(!('IntersectionObserver' in window)){go();return}new IntersectionObserver(fun
 @media(max-width:420px){
   #garment-builder .gb-grid.c2{gap:10px}
   #garment-builder .gb-meta{padding:10px 10px 12px}
-  #garment-builder .gb-meta h3{font-size:.84rem}
-  #garment-builder .gb-meta p{font-size:.72rem;line-height:1.45}
+  #garment-builder .gb-meta h3{font-size:0.875rem}
+  #garment-builder .gb-meta p{font-size:0.75rem;line-height:1.4}
 }
 </style>
 
@@ -1296,7 +1296,7 @@ function showThreadPanel(p, text, url, why){
     + '</div>'
     + '<p class="gb-note" style="margin-top:16px">WhatsApp number: <strong>+' + esc(CFG.whatsapp) + '</strong> &middot; or email <strong>' + esc(CFG.salesEmail) + '</strong></p>'
     + '<p class="gb-note">Your message:</p>'
-    + '<textarea readonly rows="10" style="width:100%;padding:12px;border:1px solid rgba(17,17,17,.14);border-radius:6px;font:inherit;font-size:.8rem;line-height:1.6;resize:vertical" id="gbSummary">' + esc(text) + '</textarea>');
+    + '<textarea readonly rows="10" style="width:100%;padding:12px;border:1px solid rgba(17,17,17,.14);border-radius:6px;font:inherit;font-size:0.875rem;line-height:1.6;resize:vertical" id="gbSummary">' + esc(text) + '</textarea>');
 
   var copyBtn = $("#gbCopy");
   if(copyBtn){
@@ -1388,18 +1388,18 @@ window.addEventListener("load", function(){ setTimeout(auditImages, 300); });
 <div style="position:absolute;top:0;left:0;width:100%;height:100%;background:linear-gradient(135deg,rgba(0,0,0,.72) 0%,rgba(0,0,0,.55) 100%);z-index:1;"></div>
 
 <div style="position:relative;z-index:2;max-width:900px;margin:0 auto;text-align:center;">
-<div style="color:#D4A843;font-size:0.8rem;font-weight:800;text-transform:uppercase;letter-spacing:2px;margin-bottom:18px;">BUILT FOR SCALE</div>
-<h2 style="font-size:clamp(1.8rem,3.5vw,2.6rem);font-weight:900;color:#fff;line-height:1.25;margin-bottom:22px;">See Your Apparel Being Made <span style="color:#D4A843;">Live</span></h2>
-<p style="color:rgba(255,255,255,.55);font-size:1.05rem;line-height:1.7;max-width:650px;margin:0 auto 30px;">A 5,000 sqm facility with 10+ production lines and 100+ skilled garment workers. We will send photo and video updates throughout your production — you'll never wonder what's happening to your order.</p>
-<div style="display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-bottom:40px;"><a href="https://forms.gle/3CfexRc11pb5HynY6" target="_blank" rel="noopener" style="display:inline-block;background:#D4A843;color:#000;padding:14px 32px;font-weight:800;text-decoration:none;text-transform:uppercase;font-size:0.9rem;">Schedule Factory Tour</a></div>
+<div style="color:#D4A843;font-size:0.875rem;font-weight:800;text-transform:uppercase;letter-spacing:2px;margin-bottom:18px;">BUILT FOR SCALE</div>
+<h2 style="font-size:clamp(1.9rem,3.6vw,2.7rem);font-weight:900;color:#fff;line-height:1.2;margin-bottom:22px;">See Your Apparel Being Made <span style="color:#D4A843;">Live</span></h2>
+<p style="color:rgba(255,255,255,.55);font-size:1rem;line-height:1.6;max-width:650px;margin:0 auto 30px;">A 5,000 sqm facility with 10+ production lines and 100+ skilled garment workers. We will send photo and video updates throughout your production — you'll never wonder what's happening to your order.</p>
+<div style="display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-bottom:40px;"><a href="https://forms.gle/3CfexRc11pb5HynY6" target="_blank" rel="noopener" style="display:inline-block;background:#D4A843;color:#000;padding:14px 32px;font-weight:800;text-decoration:none;text-transform:uppercase;font-size:0.875rem;">Schedule Factory Tour</a></div>
 </div>
 <div style="position:relative;z-index:2;max-width:900px;margin:50px auto 0;display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;">
-<div style="text-align:center;flex:1;min-width:120px;"><div style="font-size:1.8rem;font-weight:900;color:#D4A843;">15+</div><div style="color:rgba(255,255,255,.5);font-size:0.8rem;text-transform:uppercase;margin-top:4px;">Years Experience</div></div>
-<div style="text-align:center;flex:1;min-width:120px;"><div style="font-size:1.8rem;font-weight:900;color:#D4A843;">2,000+</div><div style="color:rgba(255,255,255,.5);font-size:0.8rem;text-transform:uppercase;margin-top:4px;">Global Brands</div></div>
-<div style="text-align:center;flex:1;min-width:120px;"><div style="font-size:1.8rem;font-weight:900;color:#D4A843;">100 pcs</div><div style="color:rgba(255,255,255,.5);font-size:0.8rem;text-transform:uppercase;margin-top:4px;">Low MOQ</div></div>
-<div style="text-align:center;flex:1;min-width:120px;"><div style="font-size:1.8rem;font-weight:900;color:#D4A843;">100+</div><div style="color:rgba(255,255,255,.5);font-size:0.8rem;text-transform:uppercase;margin-top:4px;">Expert Staff</div></div>
-<div style="text-align:center;flex:1;min-width:120px;"><div style="font-size:1.8rem;font-weight:900;color:#D4A843;">5k</div><div style="color:rgba(255,255,255,.5);font-size:0.8rem;text-transform:uppercase;margin-top:4px;">SQM Facility</div></div>
-<div style="text-align:center;flex:1;min-width:120px;"><div style="font-size:1.8rem;font-weight:900;color:#D4A843;">200K</div><div style="color:rgba(255,255,255,.5);font-size:0.8rem;text-transform:uppercase;margin-top:4px;">Units Annually</div></div>
+<div style="text-align:center;flex:1;min-width:120px;"><div style="font-size:1.5rem;font-weight:900;color:#D4A843;">15+</div><div style="color:rgba(255,255,255,.5);font-size:0.875rem;text-transform:uppercase;margin-top:4px;">Years Experience</div></div>
+<div style="text-align:center;flex:1;min-width:120px;"><div style="font-size:1.5rem;font-weight:900;color:#D4A843;">2,000+</div><div style="color:rgba(255,255,255,.5);font-size:0.875rem;text-transform:uppercase;margin-top:4px;">Global Brands</div></div>
+<div style="text-align:center;flex:1;min-width:120px;"><div style="font-size:1.5rem;font-weight:900;color:#D4A843;">100 pcs</div><div style="color:rgba(255,255,255,.5);font-size:0.875rem;text-transform:uppercase;margin-top:4px;">Low MOQ</div></div>
+<div style="text-align:center;flex:1;min-width:120px;"><div style="font-size:1.5rem;font-weight:900;color:#D4A843;">100+</div><div style="color:rgba(255,255,255,.5);font-size:0.875rem;text-transform:uppercase;margin-top:4px;">Expert Staff</div></div>
+<div style="text-align:center;flex:1;min-width:120px;"><div style="font-size:1.5rem;font-weight:900;color:#D4A843;">5k</div><div style="color:rgba(255,255,255,.5);font-size:0.875rem;text-transform:uppercase;margin-top:4px;">SQM Facility</div></div>
+<div style="text-align:center;flex:1;min-width:120px;"><div style="font-size:1.5rem;font-weight:900;color:#D4A843;">200K</div><div style="color:rgba(255,255,255,.5);font-size:0.875rem;text-transform:uppercase;margin-top:4px;">Units Annually</div></div>
 </div>
 </section>
 
@@ -1427,26 +1427,26 @@ window.addEventListener("load", function(){ setTimeout(auditImages, 300); });
 .pg-card:hover .pg-img-2{opacity:1}
 </style>
 <div style="max-width:1200px;margin:0 auto;">
-<h2 style="font-size:clamp(1.6rem,3vw,2.2rem);font-weight:900;color:#111;text-align:center;margin-bottom:8px;">What We Manufacture</h2>
-<p style="color:rgba(17,17,17,.6);font-size:1.05rem;text-align:center;margin-bottom:45px;">Every garment shown is a custom order we have fulfilled — your design, our craftsmanship.</p>
-<p style="color:rgba(17,17,17,.68);font-size:.95rem;text-align:center;margin:-30px 0 40px;">Browse <a href="custom-hoodies.html" style="color:#8A6410;font-weight:800;text-decoration:none;">custom hoodie manufacturing</a> across five styles, or read <a href="low-moq-clothing-manufacturer.html" style="color:#8A6410;font-weight:800;text-decoration:none;">our 100-piece MOQ</a> policy.</p>
+<h2 style="font-size:clamp(1.9rem,3.6vw,2.7rem);font-weight:900;color:#111;text-align:center;margin-bottom:8px;">What We Manufacture</h2>
+<p style="color:rgba(17,17,17,.6);font-size:1rem;text-align:center;margin-bottom:45px;">Every garment shown is a custom order we have fulfilled — your design, our craftsmanship.</p>
+<p style="color:rgba(17,17,17,.68);font-size:1rem;text-align:center;margin:-30px 0 40px;">Browse <a href="custom-hoodies.html" style="color:#8A6410;font-weight:800;text-decoration:none;">custom hoodie manufacturing</a> across five styles, or read <a href="low-moq-clothing-manufacturer.html" style="color:#8A6410;font-weight:800;text-decoration:none;">our 100-piece MOQ</a> policy.</p>
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px;">
-<a class="pg-card" href="product-boxy-tee.html" style="background:rgba(0,0,0,.03);border:1px solid rgba(0,0,0,.07);border-radius:8px;overflow:hidden;;display:block;text-decoration:none;color:inherit;"><div style="position:relative;overflow:hidden;aspect-ratio:3/4;"><img loading="lazy" class="pg-img-1" src="images/p01b.webp" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;" alt="JYG Garment custom Boxy Tee - front view"><img loading="lazy" class="pg-img-2" src="images/p01f.webp" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;" alt="JYG Garment custom Boxy Tee - back view"></div><div style="padding:18px;"><h3 style="font-size:1.05rem;font-weight:800;color:#111;margin-bottom:6px;text-align:center;">Boxy Tee</h3><p style="font-size:0.85rem;color:rgba(17,17,17,.68);margin-bottom:14px;text-align:center;">MOQ 100 / Lead Time: 20 Days</p><span class="pg-cta" style="display:block;margin:0 auto;width:fit-content;text-align:center;border:1.5px solid #D4A843;color:#8A6410;padding:8px 20px;font-size:0.8rem;font-weight:800;text-decoration:none;text-transform:uppercase;border-radius:4px;">Quote This Product</span></div></a>
-<a class="pg-card" href="product-cropped-boxy-tee.html" style="background:rgba(0,0,0,.03);border:1px solid rgba(0,0,0,.07);border-radius:8px;overflow:hidden;;display:block;text-decoration:none;color:inherit;"><div style="position:relative;overflow:hidden;aspect-ratio:3/4;"><img loading="lazy" class="pg-img-1" src="images/p02b.webp" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;" alt="JYG Garment custom Cropped Boxy Tee - front view"><img loading="lazy" class="pg-img-2" src="images/p02f.webp" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;" alt="JYG Garment custom Cropped Boxy Tee - back view"></div><div style="padding:18px;"><h3 style="font-size:1.05rem;font-weight:800;color:#111;margin-bottom:6px;text-align:center;">Cropped Boxy Tee</h3><p style="font-size:0.85rem;color:rgba(17,17,17,.68);margin-bottom:14px;text-align:center;">MOQ 100 / Lead Time: 20 Days</p><span class="pg-cta" style="display:block;margin:0 auto;width:fit-content;text-align:center;border:1.5px solid #D4A843;color:#8A6410;padding:8px 20px;font-size:0.8rem;font-weight:800;text-decoration:none;text-transform:uppercase;border-radius:4px;">Quote This Product</span></div></a>
-<a class="pg-card" href="product-oversized-boxy-tee.html" style="background:rgba(0,0,0,.03);border:1px solid rgba(0,0,0,.07);border-radius:8px;overflow:hidden;;display:block;text-decoration:none;color:inherit;"><div style="position:relative;overflow:hidden;aspect-ratio:3/4;"><img loading="lazy" class="pg-img-1" src="images/p03b.webp" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;" alt="JYG Garment custom Oversized Boxy Tee - front view"><img loading="lazy" class="pg-img-2" src="images/p03f.webp" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;" alt="JYG Garment custom Oversized Boxy Tee - back view"></div><div style="padding:18px;"><h3 style="font-size:1.05rem;font-weight:800;color:#111;margin-bottom:6px;text-align:center;">Oversized Boxy Tee</h3><p style="font-size:0.85rem;color:rgba(17,17,17,.68);margin-bottom:14px;text-align:center;">MOQ 100 / Lead Time: 20 Days</p><span class="pg-cta" style="display:block;margin:0 auto;width:fit-content;text-align:center;border:1.5px solid #D4A843;color:#8A6410;padding:8px 20px;font-size:0.8rem;font-weight:800;text-decoration:none;text-transform:uppercase;border-radius:4px;">Quote This Product</span></div></a>
-<a class="pg-card" href="product-slim-fit-boxy-tee.html" style="background:rgba(0,0,0,.03);border:1px solid rgba(0,0,0,.07);border-radius:8px;overflow:hidden;;display:block;text-decoration:none;color:inherit;"><div style="position:relative;overflow:hidden;aspect-ratio:3/4;"><img loading="lazy" class="pg-img-1" src="images/p04f.webp" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;" alt="JYG Garment custom Slim-fit Boxy Tee - front view"><img loading="lazy" class="pg-img-2" src="images/p04b.webp" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;" alt="JYG Garment custom Slim-fit Boxy Tee - back view"></div><div style="padding:18px;"><h3 style="font-size:1.05rem;font-weight:800;color:#111;margin-bottom:6px;text-align:center;">Slim-fit Boxy Tee</h3><p style="font-size:0.85rem;color:rgba(17,17,17,.68);margin-bottom:14px;text-align:center;">MOQ 100 / Lead Time: 20 Days</p><span class="pg-cta" style="display:block;margin:0 auto;width:fit-content;text-align:center;border:1.5px solid #D4A843;color:#8A6410;padding:8px 20px;font-size:0.8rem;font-weight:800;text-decoration:none;text-transform:uppercase;border-radius:4px;">Quote This Product</span></div></a>
-<a class="pg-card" href="product-drop-shoulder-ss-tee.html" style="background:rgba(0,0,0,.03);border:1px solid rgba(0,0,0,.07);border-radius:8px;overflow:hidden;;display:block;text-decoration:none;color:inherit;"><div style="position:relative;overflow:hidden;aspect-ratio:3/4;"><img loading="lazy" class="pg-img-1" src="images/p05b.webp" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;" alt="JYG Garment custom Drop-Shoulder SS Tee - front view"><img loading="lazy" class="pg-img-2" src="images/p05f.webp" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;" alt="JYG Garment custom Drop-Shoulder SS Tee - back view"></div><div style="padding:18px;"><h3 style="font-size:1.05rem;font-weight:800;color:#111;margin-bottom:6px;text-align:center;">Drop-Shoulder SS Tee</h3><p style="font-size:0.85rem;color:rgba(17,17,17,.68);margin-bottom:14px;text-align:center;">MOQ 100 / Lead Time: 20 Days</p><span class="pg-cta" style="display:block;margin:0 auto;width:fit-content;text-align:center;border:1.5px solid #D4A843;color:#8A6410;padding:8px 20px;font-size:0.8rem;font-weight:800;text-decoration:none;text-transform:uppercase;border-radius:4px;">Quote This Product</span></div></a>
-<a class="pg-card" href="product-layered-sleeve-tee.html" style="background:rgba(0,0,0,.03);border:1px solid rgba(0,0,0,.07);border-radius:8px;overflow:hidden;;display:block;text-decoration:none;color:inherit;"><div style="position:relative;overflow:hidden;aspect-ratio:3/4;"><img loading="lazy" class="pg-img-1" src="images/p06b.webp" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;" alt="JYG Garment custom Layered Sleeve Tee - front view"><img loading="lazy" class="pg-img-2" src="images/p06f.webp" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;" alt="JYG Garment custom Layered Sleeve Tee - back view"></div><div style="padding:18px;"><h3 style="font-size:1.05rem;font-weight:800;color:#111;margin-bottom:6px;text-align:center;">Layered Sleeve Tee</h3><p style="font-size:0.85rem;color:rgba(17,17,17,.68);margin-bottom:14px;text-align:center;">MOQ 100 / Lead Time: 20 Days</p><span class="pg-cta" style="display:block;margin:0 auto;width:fit-content;text-align:center;border:1.5px solid #D4A843;color:#8A6410;padding:8px 20px;font-size:0.8rem;font-weight:800;text-decoration:none;text-transform:uppercase;border-radius:4px;">Quote This Product</span></div></a>
-<a class="pg-card" href="product-oversized-long-sleeve-tee.html" style="background:rgba(0,0,0,.03);border:1px solid rgba(0,0,0,.07);border-radius:8px;overflow:hidden;;display:block;text-decoration:none;color:inherit;"><div style="position:relative;overflow:hidden;aspect-ratio:3/4;"><img loading="lazy" class="pg-img-1" src="images/p07f.webp" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;" alt="JYG Garment custom Oversized Long-Sleeve Tee - front view"><img loading="lazy" class="pg-img-2" src="images/p07b.webp" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;" alt="JYG Garment custom Oversized Long-Sleeve Tee - back view"></div><div style="padding:18px;"><h3 style="font-size:1.05rem;font-weight:800;color:#111;margin-bottom:6px;text-align:center;">Oversized Long-Sleeve Tee</h3><p style="font-size:0.85rem;color:rgba(17,17,17,.68);margin-bottom:14px;text-align:center;">MOQ 100 / Lead Time: 20 Days</p><span class="pg-cta" style="display:block;margin:0 auto;width:fit-content;text-align:center;border:1.5px solid #D4A843;color:#8A6410;padding:8px 20px;font-size:0.8rem;font-weight:800;text-decoration:none;text-transform:uppercase;border-radius:4px;">Quote This Product</span></div></a>
-<a class="pg-card" href="product-sleeveless-boxy-tee.html" style="background:rgba(0,0,0,.03);border:1px solid rgba(0,0,0,.07);border-radius:8px;overflow:hidden;;display:block;text-decoration:none;color:inherit;"><div style="position:relative;overflow:hidden;aspect-ratio:3/4;"><img loading="lazy" class="pg-img-1" src="images/p08f.webp" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;" alt="JYG Garment custom Sleeveless Boxy Tee - front view"><img loading="lazy" class="pg-img-2" src="images/p08b.webp" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;" alt="JYG Garment custom Sleeveless Boxy Tee - back view"></div><div style="padding:18px;"><h3 style="font-size:1.05rem;font-weight:800;color:#111;margin-bottom:6px;text-align:center;">Sleeveless Boxy Tee</h3><p style="font-size:0.85rem;color:rgba(17,17,17,.68);margin-bottom:14px;text-align:center;">MOQ 100 / Lead Time: 20 Days</p><span class="pg-cta" style="display:block;margin:0 auto;width:fit-content;text-align:center;border:1.5px solid #D4A843;color:#8A6410;padding:8px 20px;font-size:0.8rem;font-weight:800;text-decoration:none;text-transform:uppercase;border-radius:4px;">Quote This Product</span></div></a>
-<a class="pg-card" href="product-basic-full-zip-hoodie.html" style="background:rgba(0,0,0,.03);border:1px solid rgba(0,0,0,.07);border-radius:8px;overflow:hidden;;display:block;text-decoration:none;color:inherit;"><div style="position:relative;overflow:hidden;aspect-ratio:3/4;"><img loading="lazy" class="pg-img-1" src="images/p09f.webp" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;" alt="JYG Garment custom Basic Full-Zip Hoodie - front view"><img loading="lazy" class="pg-img-2" src="images/p09b.webp" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;" alt="JYG Garment custom Basic Full-Zip Hoodie - back view"></div><div style="padding:18px;"><h3 style="font-size:1.05rem;font-weight:800;color:#111;margin-bottom:6px;text-align:center;">Basic Full-Zip Hoodie</h3><p style="font-size:0.85rem;color:rgba(17,17,17,.68);margin-bottom:14px;text-align:center;">MOQ 100 / Lead Time: 20 Days</p><span class="pg-cta" style="display:block;margin:0 auto;width:fit-content;text-align:center;border:1.5px solid #D4A843;color:#8A6410;padding:8px 20px;font-size:0.8rem;font-weight:800;text-decoration:none;text-transform:uppercase;border-radius:4px;">Quote This Product</span></div></a>
-<a class="pg-card" href="product-minimalist-full-zip-hoodie.html" style="background:rgba(0,0,0,.03);border:1px solid rgba(0,0,0,.07);border-radius:8px;overflow:hidden;;display:block;text-decoration:none;color:inherit;"><div style="position:relative;overflow:hidden;aspect-ratio:3/4;"><img loading="lazy" class="pg-img-1" src="images/p10f.webp" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;" alt="JYG Garment custom Minimalist Full-Zip Hoodie - front view"><img loading="lazy" class="pg-img-2" src="images/p10b.webp" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;" alt="JYG Garment custom Minimalist Full-Zip Hoodie - back view"></div><div style="padding:18px;"><h3 style="font-size:1.05rem;font-weight:800;color:#111;margin-bottom:6px;text-align:center;">Minimalist Full-Zip Hoodie</h3><p style="font-size:0.85rem;color:rgba(17,17,17,.68);margin-bottom:14px;text-align:center;">MOQ 100 / Lead Time: 20 Days</p><span class="pg-cta" style="display:block;margin:0 auto;width:fit-content;text-align:center;border:1.5px solid #D4A843;color:#8A6410;padding:8px 20px;font-size:0.8rem;font-weight:800;text-decoration:none;text-transform:uppercase;border-radius:4px;">Quote This Product</span></div></a>
-<a class="pg-card" href="product-curved-seam-panel-zip-hoodie.html" style="background:rgba(0,0,0,.03);border:1px solid rgba(0,0,0,.07);border-radius:8px;overflow:hidden;;display:block;text-decoration:none;color:inherit;"><div style="position:relative;overflow:hidden;aspect-ratio:3/4;"><img loading="lazy" class="pg-img-1" src="images/p11f.webp" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;" alt="JYG Garment custom Curved Seam Panel Zip Hoodie - front view"><img loading="lazy" class="pg-img-2" src="images/p11b.webp" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;" alt="JYG Garment custom Curved Seam Panel Zip Hoodie - back view"></div><div style="padding:18px;"><h3 style="font-size:1.05rem;font-weight:800;color:#111;margin-bottom:6px;text-align:center;">Curved Seam Panel Zip Hoodie</h3><p style="font-size:0.85rem;color:rgba(17,17,17,.68);margin-bottom:14px;text-align:center;">MOQ 100 / Lead Time: 20 Days</p><span class="pg-cta" style="display:block;margin:0 auto;width:fit-content;text-align:center;border:1.5px solid #D4A843;color:#8A6410;padding:8px 20px;font-size:0.8rem;font-weight:800;text-decoration:none;text-transform:uppercase;border-radius:4px;">Quote This Product</span></div></a>
-<a class="pg-card" href="product-pullover-hoodie.html" style="background:rgba(0,0,0,.03);border:1px solid rgba(0,0,0,.07);border-radius:8px;overflow:hidden;;display:block;text-decoration:none;color:inherit;"><div style="position:relative;overflow:hidden;aspect-ratio:3/4;"><img loading="lazy" class="pg-img-1" src="images/p12f.webp" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;" alt="JYG Garment custom Pullover Hoodie - front view"><img loading="lazy" class="pg-img-2" src="images/p12b.webp" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;" alt="JYG Garment custom Pullover Hoodie - back view"></div><div style="padding:18px;"><h3 style="font-size:1.05rem;font-weight:800;color:#111;margin-bottom:6px;text-align:center;">Pullover Hoodie</h3><p style="font-size:0.85rem;color:rgba(17,17,17,.68);margin-bottom:14px;text-align:center;">MOQ 100 / Lead Time: 20 Days</p><span class="pg-cta" style="display:block;margin:0 auto;width:fit-content;text-align:center;border:1.5px solid #D4A843;color:#8A6410;padding:8px 20px;font-size:0.8rem;font-weight:800;text-decoration:none;text-transform:uppercase;border-radius:4px;">Quote This Product</span></div></a>
-<a class="pg-card" href="product-cropped-hoodie.html" style="background:rgba(0,0,0,.03);border:1px solid rgba(0,0,0,.07);border-radius:8px;overflow:hidden;;display:block;text-decoration:none;color:inherit;"><div style="position:relative;overflow:hidden;aspect-ratio:3/4;"><img loading="lazy" class="pg-img-1" src="images/p13f.webp" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;" alt="JYG Garment custom Cropped Hoodie - front view"><img loading="lazy" class="pg-img-2" src="images/p13b.webp" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;" alt="JYG Garment custom Cropped Hoodie - back view"></div><div style="padding:18px;"><h3 style="font-size:1.05rem;font-weight:800;color:#111;margin-bottom:6px;text-align:center;">Cropped Hoodie</h3><p style="font-size:0.85rem;color:rgba(17,17,17,.68);margin-bottom:14px;text-align:center;">MOQ 100 / Lead Time: 20 Days</p><span class="pg-cta" style="display:block;margin:0 auto;width:fit-content;text-align:center;border:1.5px solid #D4A843;color:#8A6410;padding:8px 20px;font-size:0.8rem;font-weight:800;text-decoration:none;text-transform:uppercase;border-radius:4px;">Quote This Product</span></div></a>
-<a class="pg-card" href="product-contrast-piping-mock-neck-jacket.html" style="background:rgba(0,0,0,.03);border:1px solid rgba(0,0,0,.07);border-radius:8px;overflow:hidden;;display:block;text-decoration:none;color:inherit;"><div style="position:relative;overflow:hidden;aspect-ratio:3/4;"><img loading="lazy" class="pg-img-1" src="images/p14f.webp" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;" alt="JYG Garment custom Contrast Piping Mock Neck Jacket - front view"><img loading="lazy" class="pg-img-2" src="images/p14b.webp" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;" alt="JYG Garment custom Contrast Piping Mock Neck Jacket - back view"></div><div style="padding:18px;"><h3 style="font-size:1.05rem;font-weight:800;color:#111;margin-bottom:6px;text-align:center;">Contrast Piping Mock Neck Jacket</h3><p style="font-size:0.85rem;color:rgba(17,17,17,.68);margin-bottom:14px;text-align:center;">MOQ 100 / Lead Time: 20 Days</p><span class="pg-cta" style="display:block;margin:0 auto;width:fit-content;text-align:center;border:1.5px solid #D4A843;color:#8A6410;padding:8px 20px;font-size:0.8rem;font-weight:800;text-decoration:none;text-transform:uppercase;border-radius:4px;">Quote This Product</span></div></a>
-<a class="pg-card" href="product-retro-track-jacket.html" style="background:rgba(0,0,0,.03);border:1px solid rgba(0,0,0,.07);border-radius:8px;overflow:hidden;;display:block;text-decoration:none;color:inherit;"><div style="position:relative;overflow:hidden;aspect-ratio:3/4;"><img loading="lazy" class="pg-img-1" src="images/p15f.webp" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;" alt="JYG Garment custom Retro Track Jacket - front view"><img loading="lazy" class="pg-img-2" src="images/p15b.webp" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;" alt="JYG Garment custom Retro Track Jacket - back view"></div><div style="padding:18px;"><h3 style="font-size:1.05rem;font-weight:800;color:#111;margin-bottom:6px;text-align:center;">Retro Track Jacket</h3><p style="font-size:0.85rem;color:rgba(17,17,17,.68);margin-bottom:14px;text-align:center;">MOQ 100 / Lead Time: 20 Days</p><span class="pg-cta" style="display:block;margin:0 auto;width:fit-content;text-align:center;border:1.5px solid #D4A843;color:#8A6410;padding:8px 20px;font-size:0.8rem;font-weight:800;text-decoration:none;text-transform:uppercase;border-radius:4px;">Quote This Product</span></div></a>
-<a class="pg-card" href="product-baseball-snap-shirt.html" style="background:rgba(0,0,0,.03);border:1px solid rgba(0,0,0,.07);border-radius:8px;overflow:hidden;;display:block;text-decoration:none;color:inherit;"><div style="position:relative;overflow:hidden;aspect-ratio:3/4;"><img loading="lazy" class="pg-img-1" src="images/p16f.webp" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;" alt="JYG Garment custom Baseball Snap Shirt - front view"><img loading="lazy" class="pg-img-2" src="images/p16b.webp" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;" alt="JYG Garment custom Baseball Snap Shirt - back view"></div><div style="padding:18px;"><h3 style="font-size:1.05rem;font-weight:800;color:#111;margin-bottom:6px;text-align:center;">Baseball Snap Shirt</h3><p style="font-size:0.85rem;color:rgba(17,17,17,.68);margin-bottom:14px;text-align:center;">MOQ 100 / Lead Time: 20 Days</p><span class="pg-cta" style="display:block;margin:0 auto;width:fit-content;text-align:center;border:1.5px solid #D4A843;color:#8A6410;padding:8px 20px;font-size:0.8rem;font-weight:800;text-decoration:none;text-transform:uppercase;border-radius:4px;">Quote This Product</span></div></a>
+<a class="pg-card" href="product-boxy-tee.html" style="background:rgba(0,0,0,.03);border:1px solid rgba(0,0,0,.07);border-radius:8px;overflow:hidden;;display:block;text-decoration:none;color:inherit;"><div style="position:relative;overflow:hidden;aspect-ratio:3/4;"><img loading="lazy" class="pg-img-1" src="images/p01b.webp" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;" alt="JYG Garment custom Boxy Tee - front view"><img loading="lazy" class="pg-img-2" src="images/p01f.webp" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;" alt="JYG Garment custom Boxy Tee - back view"></div><div style="padding:18px;"><h3 style="font-size:1rem;font-weight:800;color:#111;margin-bottom:6px;text-align:center;">Boxy Tee</h3><p style="font-size:0.875rem;color:rgba(17,17,17,.68);margin-bottom:14px;text-align:center;">MOQ 100 / Lead Time: 20 Days</p><span class="pg-cta" style="display:block;margin:0 auto;width:fit-content;text-align:center;border:1.5px solid #D4A843;color:#8A6410;padding:8px 20px;font-size:0.875rem;font-weight:800;text-decoration:none;text-transform:uppercase;border-radius:4px;">Quote This Product</span></div></a>
+<a class="pg-card" href="product-cropped-boxy-tee.html" style="background:rgba(0,0,0,.03);border:1px solid rgba(0,0,0,.07);border-radius:8px;overflow:hidden;;display:block;text-decoration:none;color:inherit;"><div style="position:relative;overflow:hidden;aspect-ratio:3/4;"><img loading="lazy" class="pg-img-1" src="images/p02b.webp" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;" alt="JYG Garment custom Cropped Boxy Tee - front view"><img loading="lazy" class="pg-img-2" src="images/p02f.webp" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;" alt="JYG Garment custom Cropped Boxy Tee - back view"></div><div style="padding:18px;"><h3 style="font-size:1rem;font-weight:800;color:#111;margin-bottom:6px;text-align:center;">Cropped Boxy Tee</h3><p style="font-size:0.875rem;color:rgba(17,17,17,.68);margin-bottom:14px;text-align:center;">MOQ 100 / Lead Time: 20 Days</p><span class="pg-cta" style="display:block;margin:0 auto;width:fit-content;text-align:center;border:1.5px solid #D4A843;color:#8A6410;padding:8px 20px;font-size:0.875rem;font-weight:800;text-decoration:none;text-transform:uppercase;border-radius:4px;">Quote This Product</span></div></a>
+<a class="pg-card" href="product-oversized-boxy-tee.html" style="background:rgba(0,0,0,.03);border:1px solid rgba(0,0,0,.07);border-radius:8px;overflow:hidden;;display:block;text-decoration:none;color:inherit;"><div style="position:relative;overflow:hidden;aspect-ratio:3/4;"><img loading="lazy" class="pg-img-1" src="images/p03b.webp" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;" alt="JYG Garment custom Oversized Boxy Tee - front view"><img loading="lazy" class="pg-img-2" src="images/p03f.webp" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;" alt="JYG Garment custom Oversized Boxy Tee - back view"></div><div style="padding:18px;"><h3 style="font-size:1rem;font-weight:800;color:#111;margin-bottom:6px;text-align:center;">Oversized Boxy Tee</h3><p style="font-size:0.875rem;color:rgba(17,17,17,.68);margin-bottom:14px;text-align:center;">MOQ 100 / Lead Time: 20 Days</p><span class="pg-cta" style="display:block;margin:0 auto;width:fit-content;text-align:center;border:1.5px solid #D4A843;color:#8A6410;padding:8px 20px;font-size:0.875rem;font-weight:800;text-decoration:none;text-transform:uppercase;border-radius:4px;">Quote This Product</span></div></a>
+<a class="pg-card" href="product-slim-fit-boxy-tee.html" style="background:rgba(0,0,0,.03);border:1px solid rgba(0,0,0,.07);border-radius:8px;overflow:hidden;;display:block;text-decoration:none;color:inherit;"><div style="position:relative;overflow:hidden;aspect-ratio:3/4;"><img loading="lazy" class="pg-img-1" src="images/p04f.webp" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;" alt="JYG Garment custom Slim-fit Boxy Tee - front view"><img loading="lazy" class="pg-img-2" src="images/p04b.webp" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;" alt="JYG Garment custom Slim-fit Boxy Tee - back view"></div><div style="padding:18px;"><h3 style="font-size:1rem;font-weight:800;color:#111;margin-bottom:6px;text-align:center;">Slim-fit Boxy Tee</h3><p style="font-size:0.875rem;color:rgba(17,17,17,.68);margin-bottom:14px;text-align:center;">MOQ 100 / Lead Time: 20 Days</p><span class="pg-cta" style="display:block;margin:0 auto;width:fit-content;text-align:center;border:1.5px solid #D4A843;color:#8A6410;padding:8px 20px;font-size:0.875rem;font-weight:800;text-decoration:none;text-transform:uppercase;border-radius:4px;">Quote This Product</span></div></a>
+<a class="pg-card" href="product-drop-shoulder-ss-tee.html" style="background:rgba(0,0,0,.03);border:1px solid rgba(0,0,0,.07);border-radius:8px;overflow:hidden;;display:block;text-decoration:none;color:inherit;"><div style="position:relative;overflow:hidden;aspect-ratio:3/4;"><img loading="lazy" class="pg-img-1" src="images/p05b.webp" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;" alt="JYG Garment custom Drop-Shoulder SS Tee - front view"><img loading="lazy" class="pg-img-2" src="images/p05f.webp" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;" alt="JYG Garment custom Drop-Shoulder SS Tee - back view"></div><div style="padding:18px;"><h3 style="font-size:1rem;font-weight:800;color:#111;margin-bottom:6px;text-align:center;">Drop-Shoulder SS Tee</h3><p style="font-size:0.875rem;color:rgba(17,17,17,.68);margin-bottom:14px;text-align:center;">MOQ 100 / Lead Time: 20 Days</p><span class="pg-cta" style="display:block;margin:0 auto;width:fit-content;text-align:center;border:1.5px solid #D4A843;color:#8A6410;padding:8px 20px;font-size:0.875rem;font-weight:800;text-decoration:none;text-transform:uppercase;border-radius:4px;">Quote This Product</span></div></a>
+<a class="pg-card" href="product-layered-sleeve-tee.html" style="background:rgba(0,0,0,.03);border:1px solid rgba(0,0,0,.07);border-radius:8px;overflow:hidden;;display:block;text-decoration:none;color:inherit;"><div style="position:relative;overflow:hidden;aspect-ratio:3/4;"><img loading="lazy" class="pg-img-1" src="images/p06b.webp" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;" alt="JYG Garment custom Layered Sleeve Tee - front view"><img loading="lazy" class="pg-img-2" src="images/p06f.webp" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;" alt="JYG Garment custom Layered Sleeve Tee - back view"></div><div style="padding:18px;"><h3 style="font-size:1rem;font-weight:800;color:#111;margin-bottom:6px;text-align:center;">Layered Sleeve Tee</h3><p style="font-size:0.875rem;color:rgba(17,17,17,.68);margin-bottom:14px;text-align:center;">MOQ 100 / Lead Time: 20 Days</p><span class="pg-cta" style="display:block;margin:0 auto;width:fit-content;text-align:center;border:1.5px solid #D4A843;color:#8A6410;padding:8px 20px;font-size:0.875rem;font-weight:800;text-decoration:none;text-transform:uppercase;border-radius:4px;">Quote This Product</span></div></a>
+<a class="pg-card" href="product-oversized-long-sleeve-tee.html" style="background:rgba(0,0,0,.03);border:1px solid rgba(0,0,0,.07);border-radius:8px;overflow:hidden;;display:block;text-decoration:none;color:inherit;"><div style="position:relative;overflow:hidden;aspect-ratio:3/4;"><img loading="lazy" class="pg-img-1" src="images/p07f.webp" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;" alt="JYG Garment custom Oversized Long-Sleeve Tee - front view"><img loading="lazy" class="pg-img-2" src="images/p07b.webp" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;" alt="JYG Garment custom Oversized Long-Sleeve Tee - back view"></div><div style="padding:18px;"><h3 style="font-size:1rem;font-weight:800;color:#111;margin-bottom:6px;text-align:center;">Oversized Long-Sleeve Tee</h3><p style="font-size:0.875rem;color:rgba(17,17,17,.68);margin-bottom:14px;text-align:center;">MOQ 100 / Lead Time: 20 Days</p><span class="pg-cta" style="display:block;margin:0 auto;width:fit-content;text-align:center;border:1.5px solid #D4A843;color:#8A6410;padding:8px 20px;font-size:0.875rem;font-weight:800;text-decoration:none;text-transform:uppercase;border-radius:4px;">Quote This Product</span></div></a>
+<a class="pg-card" href="product-sleeveless-boxy-tee.html" style="background:rgba(0,0,0,.03);border:1px solid rgba(0,0,0,.07);border-radius:8px;overflow:hidden;;display:block;text-decoration:none;color:inherit;"><div style="position:relative;overflow:hidden;aspect-ratio:3/4;"><img loading="lazy" class="pg-img-1" src="images/p08f.webp" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;" alt="JYG Garment custom Sleeveless Boxy Tee - front view"><img loading="lazy" class="pg-img-2" src="images/p08b.webp" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;" alt="JYG Garment custom Sleeveless Boxy Tee - back view"></div><div style="padding:18px;"><h3 style="font-size:1rem;font-weight:800;color:#111;margin-bottom:6px;text-align:center;">Sleeveless Boxy Tee</h3><p style="font-size:0.875rem;color:rgba(17,17,17,.68);margin-bottom:14px;text-align:center;">MOQ 100 / Lead Time: 20 Days</p><span class="pg-cta" style="display:block;margin:0 auto;width:fit-content;text-align:center;border:1.5px solid #D4A843;color:#8A6410;padding:8px 20px;font-size:0.875rem;font-weight:800;text-decoration:none;text-transform:uppercase;border-radius:4px;">Quote This Product</span></div></a>
+<a class="pg-card" href="product-basic-full-zip-hoodie.html" style="background:rgba(0,0,0,.03);border:1px solid rgba(0,0,0,.07);border-radius:8px;overflow:hidden;;display:block;text-decoration:none;color:inherit;"><div style="position:relative;overflow:hidden;aspect-ratio:3/4;"><img loading="lazy" class="pg-img-1" src="images/p09f.webp" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;" alt="JYG Garment custom Basic Full-Zip Hoodie - front view"><img loading="lazy" class="pg-img-2" src="images/p09b.webp" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;" alt="JYG Garment custom Basic Full-Zip Hoodie - back view"></div><div style="padding:18px;"><h3 style="font-size:1rem;font-weight:800;color:#111;margin-bottom:6px;text-align:center;">Basic Full-Zip Hoodie</h3><p style="font-size:0.875rem;color:rgba(17,17,17,.68);margin-bottom:14px;text-align:center;">MOQ 100 / Lead Time: 20 Days</p><span class="pg-cta" style="display:block;margin:0 auto;width:fit-content;text-align:center;border:1.5px solid #D4A843;color:#8A6410;padding:8px 20px;font-size:0.875rem;font-weight:800;text-decoration:none;text-transform:uppercase;border-radius:4px;">Quote This Product</span></div></a>
+<a class="pg-card" href="product-minimalist-full-zip-hoodie.html" style="background:rgba(0,0,0,.03);border:1px solid rgba(0,0,0,.07);border-radius:8px;overflow:hidden;;display:block;text-decoration:none;color:inherit;"><div style="position:relative;overflow:hidden;aspect-ratio:3/4;"><img loading="lazy" class="pg-img-1" src="images/p10f.webp" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;" alt="JYG Garment custom Minimalist Full-Zip Hoodie - front view"><img loading="lazy" class="pg-img-2" src="images/p10b.webp" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;" alt="JYG Garment custom Minimalist Full-Zip Hoodie - back view"></div><div style="padding:18px;"><h3 style="font-size:1rem;font-weight:800;color:#111;margin-bottom:6px;text-align:center;">Minimalist Full-Zip Hoodie</h3><p style="font-size:0.875rem;color:rgba(17,17,17,.68);margin-bottom:14px;text-align:center;">MOQ 100 / Lead Time: 20 Days</p><span class="pg-cta" style="display:block;margin:0 auto;width:fit-content;text-align:center;border:1.5px solid #D4A843;color:#8A6410;padding:8px 20px;font-size:0.875rem;font-weight:800;text-decoration:none;text-transform:uppercase;border-radius:4px;">Quote This Product</span></div></a>
+<a class="pg-card" href="product-curved-seam-panel-zip-hoodie.html" style="background:rgba(0,0,0,.03);border:1px solid rgba(0,0,0,.07);border-radius:8px;overflow:hidden;;display:block;text-decoration:none;color:inherit;"><div style="position:relative;overflow:hidden;aspect-ratio:3/4;"><img loading="lazy" class="pg-img-1" src="images/p11f.webp" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;" alt="JYG Garment custom Curved Seam Panel Zip Hoodie - front view"><img loading="lazy" class="pg-img-2" src="images/p11b.webp" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;" alt="JYG Garment custom Curved Seam Panel Zip Hoodie - back view"></div><div style="padding:18px;"><h3 style="font-size:1rem;font-weight:800;color:#111;margin-bottom:6px;text-align:center;">Curved Seam Panel Zip Hoodie</h3><p style="font-size:0.875rem;color:rgba(17,17,17,.68);margin-bottom:14px;text-align:center;">MOQ 100 / Lead Time: 20 Days</p><span class="pg-cta" style="display:block;margin:0 auto;width:fit-content;text-align:center;border:1.5px solid #D4A843;color:#8A6410;padding:8px 20px;font-size:0.875rem;font-weight:800;text-decoration:none;text-transform:uppercase;border-radius:4px;">Quote This Product</span></div></a>
+<a class="pg-card" href="product-pullover-hoodie.html" style="background:rgba(0,0,0,.03);border:1px solid rgba(0,0,0,.07);border-radius:8px;overflow:hidden;;display:block;text-decoration:none;color:inherit;"><div style="position:relative;overflow:hidden;aspect-ratio:3/4;"><img loading="lazy" class="pg-img-1" src="images/p12f.webp" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;" alt="JYG Garment custom Pullover Hoodie - front view"><img loading="lazy" class="pg-img-2" src="images/p12b.webp" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;" alt="JYG Garment custom Pullover Hoodie - back view"></div><div style="padding:18px;"><h3 style="font-size:1rem;font-weight:800;color:#111;margin-bottom:6px;text-align:center;">Pullover Hoodie</h3><p style="font-size:0.875rem;color:rgba(17,17,17,.68);margin-bottom:14px;text-align:center;">MOQ 100 / Lead Time: 20 Days</p><span class="pg-cta" style="display:block;margin:0 auto;width:fit-content;text-align:center;border:1.5px solid #D4A843;color:#8A6410;padding:8px 20px;font-size:0.875rem;font-weight:800;text-decoration:none;text-transform:uppercase;border-radius:4px;">Quote This Product</span></div></a>
+<a class="pg-card" href="product-cropped-hoodie.html" style="background:rgba(0,0,0,.03);border:1px solid rgba(0,0,0,.07);border-radius:8px;overflow:hidden;;display:block;text-decoration:none;color:inherit;"><div style="position:relative;overflow:hidden;aspect-ratio:3/4;"><img loading="lazy" class="pg-img-1" src="images/p13f.webp" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;" alt="JYG Garment custom Cropped Hoodie - front view"><img loading="lazy" class="pg-img-2" src="images/p13b.webp" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;" alt="JYG Garment custom Cropped Hoodie - back view"></div><div style="padding:18px;"><h3 style="font-size:1rem;font-weight:800;color:#111;margin-bottom:6px;text-align:center;">Cropped Hoodie</h3><p style="font-size:0.875rem;color:rgba(17,17,17,.68);margin-bottom:14px;text-align:center;">MOQ 100 / Lead Time: 20 Days</p><span class="pg-cta" style="display:block;margin:0 auto;width:fit-content;text-align:center;border:1.5px solid #D4A843;color:#8A6410;padding:8px 20px;font-size:0.875rem;font-weight:800;text-decoration:none;text-transform:uppercase;border-radius:4px;">Quote This Product</span></div></a>
+<a class="pg-card" href="product-contrast-piping-mock-neck-jacket.html" style="background:rgba(0,0,0,.03);border:1px solid rgba(0,0,0,.07);border-radius:8px;overflow:hidden;;display:block;text-decoration:none;color:inherit;"><div style="position:relative;overflow:hidden;aspect-ratio:3/4;"><img loading="lazy" class="pg-img-1" src="images/p14f.webp" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;" alt="JYG Garment custom Contrast Piping Mock Neck Jacket - front view"><img loading="lazy" class="pg-img-2" src="images/p14b.webp" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;" alt="JYG Garment custom Contrast Piping Mock Neck Jacket - back view"></div><div style="padding:18px;"><h3 style="font-size:1rem;font-weight:800;color:#111;margin-bottom:6px;text-align:center;">Contrast Piping Mock Neck Jacket</h3><p style="font-size:0.875rem;color:rgba(17,17,17,.68);margin-bottom:14px;text-align:center;">MOQ 100 / Lead Time: 20 Days</p><span class="pg-cta" style="display:block;margin:0 auto;width:fit-content;text-align:center;border:1.5px solid #D4A843;color:#8A6410;padding:8px 20px;font-size:0.875rem;font-weight:800;text-decoration:none;text-transform:uppercase;border-radius:4px;">Quote This Product</span></div></a>
+<a class="pg-card" href="product-retro-track-jacket.html" style="background:rgba(0,0,0,.03);border:1px solid rgba(0,0,0,.07);border-radius:8px;overflow:hidden;;display:block;text-decoration:none;color:inherit;"><div style="position:relative;overflow:hidden;aspect-ratio:3/4;"><img loading="lazy" class="pg-img-1" src="images/p15f.webp" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;" alt="JYG Garment custom Retro Track Jacket - front view"><img loading="lazy" class="pg-img-2" src="images/p15b.webp" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;" alt="JYG Garment custom Retro Track Jacket - back view"></div><div style="padding:18px;"><h3 style="font-size:1rem;font-weight:800;color:#111;margin-bottom:6px;text-align:center;">Retro Track Jacket</h3><p style="font-size:0.875rem;color:rgba(17,17,17,.68);margin-bottom:14px;text-align:center;">MOQ 100 / Lead Time: 20 Days</p><span class="pg-cta" style="display:block;margin:0 auto;width:fit-content;text-align:center;border:1.5px solid #D4A843;color:#8A6410;padding:8px 20px;font-size:0.875rem;font-weight:800;text-decoration:none;text-transform:uppercase;border-radius:4px;">Quote This Product</span></div></a>
+<a class="pg-card" href="product-baseball-snap-shirt.html" style="background:rgba(0,0,0,.03);border:1px solid rgba(0,0,0,.07);border-radius:8px;overflow:hidden;;display:block;text-decoration:none;color:inherit;"><div style="position:relative;overflow:hidden;aspect-ratio:3/4;"><img loading="lazy" class="pg-img-1" src="images/p16f.webp" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;" alt="JYG Garment custom Baseball Snap Shirt - front view"><img loading="lazy" class="pg-img-2" src="images/p16b.webp" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;" alt="JYG Garment custom Baseball Snap Shirt - back view"></div><div style="padding:18px;"><h3 style="font-size:1rem;font-weight:800;color:#111;margin-bottom:6px;text-align:center;">Baseball Snap Shirt</h3><p style="font-size:0.875rem;color:rgba(17,17,17,.68);margin-bottom:14px;text-align:center;">MOQ 100 / Lead Time: 20 Days</p><span class="pg-cta" style="display:block;margin:0 auto;width:fit-content;text-align:center;border:1.5px solid #D4A843;color:#8A6410;padding:8px 20px;font-size:0.875rem;font-weight:800;text-decoration:none;text-transform:uppercase;border-radius:4px;">Quote This Product</span></div></a>
 </div>
 <style>
 @keyframes mqScrollL{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
@@ -1492,24 +1492,24 @@ window.addEventListener("load", function(){ setTimeout(auditImages, 300); });
 
 <section style="background:#f7f7f7;padding:80px 5%;font-family:var(--font-body);">
 <div style="max-width:1100px;margin:0 auto;">
-<h2 style="font-size:clamp(1.6rem,3vw,2.2rem);font-weight:900;color:#111;text-align:center;margin-bottom:40px;">Meet Our Team</h2>
+<h2 style="font-size:clamp(1.9rem,3.6vw,2.7rem);font-weight:900;color:#111;text-align:center;margin-bottom:40px;">Meet Our Team</h2>
 <div style="display:flex;flex-wrap:wrap;gap:50px;align-items:flex-start;">
 <div style="flex:0 0 320px;min-width:260px;">
 <img loading="lazy" src="images/img_007.webp" style="width:100%;border-radius:8px;display:block;" alt="Darron, Director of Supply Chain at JYG Garment, Guangzhou, China">
 </div>
-<div style="flex:1;min-width:300px;color:rgba(17,17,17,.85);font-size:1.05rem;line-height:1.75;">
-<h3 style="color:#8A6410;font-size:1.25rem;font-weight:800;margin:0 0 4px;">Meet Darron</h3>
-<p style="color:rgba(17,17,17,.6);font-size:0.88rem;margin:0 0 24px;">Director of Supply Chain at JYG | Guangzhou, China</p>
+<div style="flex:1;min-width:300px;color:rgba(17,17,17,.85);font-size:1rem;line-height:1.6;">
+<h3 style="color:#8A6410;font-size:1.125rem;font-weight:800;margin:0 0 4px;">Meet Darron</h3>
+<p style="color:rgba(17,17,17,.6);font-size:0.875rem;margin:0 0 24px;">Director of Supply Chain at JYG | Guangzhou, China</p>
 <p style="margin:0 0 14px;">"As a Supply Chain Partner in the fashion industry, I've built my work around one truth: great brands live or die by their supply chain's ability to deliver on promises. That's why my daily focus is on the small, critical details — from confirming garment craftsmanship to optimizing delivery routes that prevent missteps and ensure commitments.</p>
 <p style="margin:0 0 14px;">Our core mission: the <span style="color:#8A6410;">7 Rights of Supply Chain</span>.<br>Get the right product, in the right condition, with the right quantity, at the right time, to the right place, for the right cost, to the right customer."</p>
-<p style="color:rgba(17,17,17,.66);font-size:0.88rem;margin:0 0 28px;">Living in USA for 6 years and now basing in Guangzhou, China</p>
+<p style="color:rgba(17,17,17,.66);font-size:0.875rem;margin:0 0 28px;">Living in USA for 6 years and now basing in Guangzhou, China</p>
 <div style="border-top:1px solid rgba(0,0,0,.1);padding-top:24px;">
-<h4 style="color:#8A6410;font-size:0.85rem;text-transform:uppercase;letter-spacing:1px;margin:0 0 12px;">Connect with Us</h4>
+<h4 style="color:#8A6410;font-size:0.875rem;text-transform:uppercase;letter-spacing:1px;margin:0 0 12px;">Connect with Us</h4>
 <div style="display:flex;flex-wrap:wrap;gap:20px;">
-<a href="https://www.instagram.com/jyggarment" target="_blank" rel="noopener" style="color:rgba(17,17,17,.6);text-decoration:none;font-size:0.88rem;">Instagram: @jyggarment</a>
-<a href="https://www.facebook.com/profile.php?id=61595474335173" target="_blank" rel="noopener" style="color:rgba(17,17,17,.6);text-decoration:none;font-size:0.88rem;">Facebook: JYG Garment</a>
-<a href="https://www.tiktok.com/@jyggarment" target="_blank" rel="noopener" style="color:rgba(17,17,17,.6);text-decoration:none;font-size:0.88rem;">TikTok: @jyggarment</a>
-<a href="https://www.linkedin.com/in/jiarun-chen" target="_blank" rel="noopener" style="color:rgba(17,17,17,.6);text-decoration:none;font-size:0.88rem;">LinkedIn: jiarun-chen</a>
+<a href="https://www.instagram.com/jyggarment" target="_blank" rel="noopener" style="color:rgba(17,17,17,.6);text-decoration:none;font-size:0.875rem;">Instagram: @jyggarment</a>
+<a href="https://www.facebook.com/profile.php?id=61595474335173" target="_blank" rel="noopener" style="color:rgba(17,17,17,.6);text-decoration:none;font-size:0.875rem;">Facebook: JYG Garment</a>
+<a href="https://www.tiktok.com/@jyggarment" target="_blank" rel="noopener" style="color:rgba(17,17,17,.6);text-decoration:none;font-size:0.875rem;">TikTok: @jyggarment</a>
+<a href="https://www.linkedin.com/in/jiarun-chen" target="_blank" rel="noopener" style="color:rgba(17,17,17,.6);text-decoration:none;font-size:0.875rem;">LinkedIn: jiarun-chen</a>
 </div>
 </div>
 </div>
@@ -1518,12 +1518,12 @@ window.addEventListener("load", function(){ setTimeout(auditImages, 300); });
 <div style="flex:0 0 320px;min-width:260px;">
 <img loading="lazy" src="images/img_017.webp" style="width:100%;border-radius:8px;display:block;" alt="Heidy, Sales at JYG Garment, Guangzhou, China">
 </div>
-<div style="flex:1;min-width:300px;color:rgba(17,17,17,.85);font-size:1.05rem;line-height:1.75;">
-<h3 style="color:#8A6410;font-size:1.25rem;font-weight:800;margin:0 0 4px;">Meet Heidy</h3>
-<p style="color:rgba(17,17,17,.6);font-size:0.88rem;margin:0 0 24px;">Sales at JYG | Guangzhou, China</p>
+<div style="flex:1;min-width:300px;color:rgba(17,17,17,.85);font-size:1rem;line-height:1.6;">
+<h3 style="color:#8A6410;font-size:1.125rem;font-weight:800;margin:0 0 4px;">Meet Heidy</h3>
+<p style="color:rgba(17,17,17,.6);font-size:0.875rem;margin:0 0 24px;">Sales at JYG | Guangzhou, China</p>
 <p style="margin:0 0 14px;">"Working with global, diverse clients across the world's fashion hubs is more than a business advantage — it's the foundation of how we serve and grow alongside entrepreneurs.</p>
 <p style="margin:0 0 14px;">These global partnerships keep us hyper-responsive to market shifts: we absorb regional trends firsthand, refine our assortments to fit local demands, and ensure our solutions stay ahead of the curve. But our true differentiator? We don't just deliver services — we act as a dedicated partner to founders, providing tailored support that evolves with their businesses. From launch to scaling, we're right there with them, turning global insights into tangible growth."</p>
-<p style="color:rgba(17,17,17,.66);font-size:0.88rem;margin:0 0 28px;">Living in UK for 1 year and now basing at Guangzhou, China</p>
+<p style="color:rgba(17,17,17,.66);font-size:0.875rem;margin:0 0 28px;">Living in UK for 1 year and now basing at Guangzhou, China</p>
 </div>
 </div>
 </div>
@@ -1546,7 +1546,7 @@ window.addEventListener("load", function(){ setTimeout(auditImages, 300); });
   background:radial-gradient(ellipse 64% 60% at 50% 50%,rgba(0,0,0,var(--rg)) 0%,rgba(0,0,0,0) 100%);
  }
  .our-story .story-ink{position:relative;z-index:1;width:100%;padding:64px 72px;}
- .our-story .story-ink .story-title{color:#fff !important;font-size:clamp(1.9rem,3.4vw,2.8rem) !important;letter-spacing:.01em;}
+ .our-story .story-ink .story-title{color:#fff !important;font-size:clamp(1.9rem,3.6vw,2.7rem)!important;letter-spacing:.01em;}
  .our-story .story-ink .story-body{max-width:min(760px,70%);margin:0 auto;color:rgba(255,255,255,.93) !important;text-shadow:0 1px 3px rgba(0,0,0,.55);}
  .our-story .story-ink .story-body strong{color:#D9AE54 !important;text-shadow:none;}
 }
@@ -1554,8 +1554,8 @@ window.addEventListener("load", function(){ setTimeout(auditImages, 300); });
 <section class="our-story" style="background:#f7f7f7;padding:80px 5%;font-family:var(--font-body);">
 <div class="story-stage" style="max-width:880px;margin:0 auto;text-align:center;">
 <div class="story-ink">
-<h2 class="story-title" style="font-size:clamp(1.6rem,3vw,2.2rem);font-weight:900;color:#111;text-align:center;margin-bottom:40px;">Our Story</h2>
-<div class="story-body" style="color:rgba(17,17,17,.85);font-size:1.05rem;line-height:1.85;">
+<h2 class="story-title" style="font-size:clamp(1.9rem,3.6vw,2.7rem);font-weight:900;color:#111;text-align:center;margin-bottom:40px;">Our Story</h2>
+<div class="story-body" style="color:rgba(17,17,17,.85);font-size:1rem;line-height:1.6;">
 <p style="margin:0 0 20px;">As a 3rd-gen merchant family, we know what it takes to build a brand that lasts — just like my grandpa did when he opened his shop in 1973. Ming Lang Ge (MLG) was established in 1998 by my father. We have been around the garment industry for about 30 yrs.</p>
 <p style="margin:0 0 20px;"><strong style="color:#8A6410;font-weight:900;font-size:1.5rem;letter-spacing:3px;">JYG</strong></p>
 <p style="margin:0;">The year was 2025. We had a bold thought: What if we keep luxury-level quality for that premium vibe, but price is something all entrepreneurs with passion and bold ideas can afford? So they can easily build their own shops with their brand, no more dealing with unclear pricing and professional photography? That's how our international branch <strong style="color:#8A6410;">JYG</strong> began.</p>
@@ -1566,23 +1566,23 @@ window.addEventListener("load", function(){ setTimeout(auditImages, 300); });
 
 <section style="background:#f7f7f7;padding:80px 5%;font-family:var(--font-body);">
 <div style="max-width:1100px;margin:0 auto;">
-<h2 style="font-size:clamp(1.6rem,3vw,2.2rem);font-weight:900;color:#111;text-align:center;margin-bottom:8px;">What Our Clients Say</h2>
-<p style="color:rgba(17,17,17,.6);font-size:1.05rem;text-align:center;margin-bottom:45px;max-width:550px;margin-left:auto;margin-right:auto;">Trusted by over 2,000 brands across 50 plus countries. Here is what they have to say about working with us.</p>
+<h2 style="font-size:clamp(1.9rem,3.6vw,2.7rem);font-weight:900;color:#111;text-align:center;margin-bottom:8px;">What Our Clients Say</h2>
+<p style="color:rgba(17,17,17,.6);font-size:1rem;text-align:center;margin-bottom:45px;max-width:550px;margin-left:auto;margin-right:auto;">Trusted by over 2,000 brands across 50 plus countries. Here is what they have to say about working with us.</p>
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;">
 <div style="background:rgba(0,0,0,.03);border:1px solid rgba(0,0,0,.07);border-radius:10px;padding:28px 24px 24px;display:flex;flex-direction:column;justify-content:space-between;">
-<div style="color:#8A6410;font-size:2.2rem;line-height:1;margin-bottom:14px;font-family:Georgia,serif;">"</div>
-<p style="color:rgba(17,17,17,.8);font-size:0.92rem;line-height:1.7;margin:0 0 20px;">One of the main reasons I chose to work with you, Jia, is honestly your personality. Your communication, your willingness to listen, your honesty, and the fact that you aren't afraid to give your own recommendations have made this process enjoyable and productive. It feels like we're working together toward the same goal rather than simply placing an order, and I really value that!!</p>
-<div style="border-top:1px solid rgba(0,0,0,.07);padding-top:14px;color:#8A6410;font-size:0.88rem;font-weight:700;">Kian &mdash; UK</div>
+<div style="color:#8A6410;font-size:2.25rem;line-height:1;margin-bottom:14px;font-family:Georgia,serif;">"</div>
+<p style="color:rgba(17,17,17,.8);font-size:1rem;line-height:1.6;margin:0 0 20px;">One of the main reasons I chose to work with you, Jia, is honestly your personality. Your communication, your willingness to listen, your honesty, and the fact that you aren't afraid to give your own recommendations have made this process enjoyable and productive. It feels like we're working together toward the same goal rather than simply placing an order, and I really value that!!</p>
+<div style="border-top:1px solid rgba(0,0,0,.07);padding-top:14px;color:#8A6410;font-size:0.875rem;font-weight:700;">Kian &mdash; UK</div>
 </div>
 <div style="background:rgba(0,0,0,.03);border:1px solid rgba(0,0,0,.07);border-radius:10px;padding:28px 24px 24px;display:flex;flex-direction:column;justify-content:space-between;">
-<div style="color:#8A6410;font-size:2.2rem;line-height:1;margin-bottom:14px;font-family:Georgia,serif;">"</div>
-<p style="color:rgba(17,17,17,.8);font-size:0.92rem;line-height:1.7;margin:0 0 20px;">The price needs to be reasonable and MOQs and lead times are fair. It is highly important the quality produced for me because I want to be known as high quality and nothing else. It is important to see you have done similar things in the past but for me most importantly is the response speed and professional communication is very very good here and much appreciated and makes it very easy and enjoyable to work with you Darron I appreciate it.</p>
-<div style="border-top:1px solid rgba(0,0,0,.07);padding-top:14px;color:#8A6410;font-size:0.88rem;font-weight:700;">Murphy &mdash; US</div>
+<div style="color:#8A6410;font-size:2.25rem;line-height:1;margin-bottom:14px;font-family:Georgia,serif;">"</div>
+<p style="color:rgba(17,17,17,.8);font-size:1rem;line-height:1.6;margin:0 0 20px;">The price needs to be reasonable and MOQs and lead times are fair. It is highly important the quality produced for me because I want to be known as high quality and nothing else. It is important to see you have done similar things in the past but for me most importantly is the response speed and professional communication is very very good here and much appreciated and makes it very easy and enjoyable to work with you Darron I appreciate it.</p>
+<div style="border-top:1px solid rgba(0,0,0,.07);padding-top:14px;color:#8A6410;font-size:0.875rem;font-weight:700;">Murphy &mdash; US</div>
 </div>
 <div style="background:rgba(0,0,0,.03);border:1px solid rgba(0,0,0,.07);border-radius:10px;padding:28px 24px 24px;display:flex;flex-direction:column;justify-content:space-between;">
-<div style="color:#8A6410;font-size:2.2rem;line-height:1;margin-bottom:14px;font-family:Georgia,serif;">"</div>
-<p style="color:rgba(17,17,17,.8);font-size:0.92rem;line-height:1.7;margin:0 0 20px;">Hey! I received the clothes and I'm really impressed. The quality is amazing — soft fabric, great fit, and everything looks just like the pictures. Thank you so much, I'm very happy with the purchase!</p>
-<div style="border-top:1px solid rgba(0,0,0,.07);padding-top:14px;color:#8A6410;font-size:0.88rem;font-weight:700;">Yukkit &mdash; AUS</div>
+<div style="color:#8A6410;font-size:2.25rem;line-height:1;margin-bottom:14px;font-family:Georgia,serif;">"</div>
+<p style="color:rgba(17,17,17,.8);font-size:1rem;line-height:1.6;margin:0 0 20px;">Hey! I received the clothes and I'm really impressed. The quality is amazing — soft fabric, great fit, and everything looks just like the pictures. Thank you so much, I'm very happy with the purchase!</p>
+<div style="border-top:1px solid rgba(0,0,0,.07);padding-top:14px;color:#8A6410;font-size:0.875rem;font-weight:700;">Yukkit &mdash; AUS</div>
 </div>
 </div>
 </div>
@@ -1590,18 +1590,18 @@ window.addEventListener("load", function(){ setTimeout(auditImages, 300); });
 
 <section id="blog" style="background:#f7f7f7;padding:70px 5% 84px;font-family:var(--font-body);">
 <style>
-#blog .blg-eyebrow{margin:0 0 10px;text-align:center;font-size:.72rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:#8A6410;}
-#blog .blg-title{margin:0 0 38px;text-align:center;font-family:var(--font-heading);font-weight:700;font-size:clamp(1.6rem,3vw,2.2rem);line-height:1.2;color:#111;}
+#blog .blg-eyebrow{margin:0 0 10px;text-align:center;font-size:0.75rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:#8A6410;}
+#blog .blg-title{margin:0 0 38px;text-align:center;font-family:var(--font-heading);font-weight:700;font-size:clamp(1.9rem,3.6vw,2.7rem);line-height:1.2;color:#111;}
 #blog .blg-title span{color:#8A6410;}
 #blog .blg-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;}
 #blog .blg-card{display:flex;flex-direction:column;background:#fff;border:1px solid rgba(0,0,0,.09);border-radius:10px;padding:26px 24px 24px;text-decoration:none;transition:border-color .3s,transform .3s,box-shadow .3s;}
 #blog .blg-card:hover,#blog .blg-card:focus-visible{border-color:#D4A843;transform:translateY(-3px);box-shadow:0 10px 26px rgba(0,0,0,.07);outline:none;}
-#blog .blg-tag{font-size:.68rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:#8A6410;margin-bottom:14px;}
-#blog .blg-cardtitle{font-family:var(--font-heading);font-weight:700;font-size:1.22rem;line-height:1.35;color:#111;margin:0 0 22px;}
-#blog .blg-cta{margin-top:auto;font-size:.84rem;font-weight:800;color:#8A6410;letter-spacing:.02em;transition:color .3s;}
+#blog .blg-tag{font-size:0.75rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:#8A6410;margin-bottom:14px;}
+#blog .blg-cardtitle{font-family:var(--font-heading);font-weight:700;font-size:1.125rem;line-height:1.2;color:#111;margin:0 0 22px;}
+#blog .blg-cta{margin-top:auto;font-size:0.875rem;font-weight:800;color:#8A6410;letter-spacing:.02em;transition:color .3s;}
 #blog .blg-card:hover .blg-cta{color:#8A6410;}
 #blog .blg-more{margin:36px auto 0;text-align:center;}
-#blog .blg-more a{font-size:.88rem;font-weight:800;color:#8A6410;text-decoration:none;border-bottom:1px solid rgba(138,100,16,.35);padding-bottom:2px;transition:color .3s,border-color .3s;}
+#blog .blg-more a{font-size:0.875rem;font-weight:800;color:#8A6410;text-decoration:none;border-bottom:1px solid rgba(138,100,16,.35);padding-bottom:2px;transition:color .3s,border-color .3s;}
 #blog .blg-more a:hover{color:#8A6410;border-color:#D4A843;}
 @media (max-width:1024px){#blog .blg-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
 @media (max-width:768px){#blog .blg-grid{grid-template-columns:1fr;}#blog{padding:56px 5% 64px!important}}
@@ -1640,13 +1640,13 @@ window.addEventListener("load", function(){ setTimeout(auditImages, 300); });
 <footer style="background:#ffffff;padding:60px 5% 30px;font-family:var(--font-body);border-top:1px solid rgba(0,0,0,.07);">
 <div style="max-width:1100px;margin:0 auto;display:flex;flex-wrap:wrap;gap:40px;justify-content:space-between;">
 <div style="flex:1;min-width:240px;">
-<h3 style="color:#111;font-size:1.05rem;font-weight:800;margin:0 0 16px;">Join The Community</h3>
-<p style="color:rgba(17,17,17,.66);font-size:0.88rem;line-height:1.7;margin:0 0 10px;">Address: Deli Originality Park Build A 1st Floor, Hebian street, Baiyun District, Guangzhou, Guangdong, China</p>
-<p style="color:rgba(17,17,17,.66);font-size:0.88rem;margin:0 0 6px;"><a href="mailto:jyggarment@foxmail.com" style="color:rgba(17,17,17,.66);text-decoration:underline;">jyggarment@foxmail.com</a></p>
-<p style="color:rgba(17,17,17,.66);font-size:0.88rem;margin:0;">+86 13922181466</p>
+<h3 style="color:#111;font-size:1rem;font-weight:800;margin:0 0 16px;">Join The Community</h3>
+<p style="color:rgba(17,17,17,.66);font-size:0.875rem;line-height:1.6;margin:0 0 10px;">Address: Deli Originality Park Build A 1st Floor, Hebian street, Baiyun District, Guangzhou, Guangdong, China</p>
+<p style="color:rgba(17,17,17,.66);font-size:0.875rem;margin:0 0 6px;"><a href="mailto:jyggarment@foxmail.com" style="color:rgba(17,17,17,.66);text-decoration:underline;">jyggarment@foxmail.com</a></p>
+<p style="color:rgba(17,17,17,.66);font-size:0.875rem;margin:0;">+86 13922181466</p>
 </div>
 <div style="flex:0 0 auto;min-width:200px;">
-<h4 style="color:#111;font-size:1.05rem;font-weight:800;margin:0 0 16px;">Follow Us</h4>
+<h4 style="color:#111;font-size:1rem;font-weight:800;margin:0 0 16px;">Follow Us</h4>
 <div style="display:flex;gap:16px;align-items:center;">
 <a href="https://www.instagram.com/jyggarment/" target="_blank" rel="noopener" aria-label="JYG Garment on Instagram" style="display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;background:rgba(0,0,0,.07);transition:all .3s;" onmouseover="this.style.background='#D4A843';this.style.color='#000'" onmouseout="this.style.background='rgba(0,0,0,.07)';this.style.color='#111'">
 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color:#111;"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
@@ -1660,7 +1660,7 @@ window.addEventListener("load", function(){ setTimeout(auditImages, 300); });
 </div>
 </div>
 </div>
-<div style="max-width:1100px;margin:30px auto 0;padding-top:20px;border-top:1px solid rgba(0,0,0,.07);text-align:center;color:rgba(17,17,17,.6);font-size:0.8rem;">JYG Garment &copy; 2026. All Rights Reserved. &middot; <a href="privacy.html" style="color:rgba(17,17,17,.64);text-decoration:underline;">Privacy Policy</a> &middot; <a href="verify.html" style="color:rgba(17,17,17,.64);text-decoration:underline;">Verify Us</a></div>
+<div style="max-width:1100px;margin:30px auto 0;padding-top:20px;border-top:1px solid rgba(0,0,0,.07);text-align:center;color:rgba(17,17,17,.6);font-size:0.875rem;">JYG Garment &copy; 2026. All Rights Reserved. &middot; <a href="privacy.html" style="color:rgba(17,17,17,.64);text-decoration:underline;">Privacy Policy</a> &middot; <a href="verify.html" style="color:rgba(17,17,17,.64);text-decoration:underline;">Verify Us</a></div>
 </footer>
 
 

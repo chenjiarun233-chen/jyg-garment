@@ -158,6 +158,16 @@ img{max-width:100%}
 .fcard__rows dt{flex:0 0 108px;margin:0;font-family:var(--ff-m);font-size:.6875rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 .fcard__rows dd{margin:0;font-size:.9375rem;line-height:1.45}
 
+/* ---------- clickable spec card / B6 ---------- */
+.fcard{position:relative}
+.fcard__hit{position:absolute;inset:0;z-index:1}
+.fcard__hit:focus-visible{outline:2px solid var(--gold);outline-offset:-2px}
+.fcard .copy{position:relative;z-index:2}
+.fcard__more{display:flex;align-items:center;gap:9px;margin-top:18px;padding-top:14px;border-top:1px solid var(--line);font-family:var(--ff-m);font-size:.6875rem;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
+.fcard__more i{font-style:normal;transition:transform var(--t)}
+.fcard:hover .fcard__more i{transform:translateX(4px)}
+.cta .cta__links{margin:22px 0 0}
+
 /* ---------- how to read ---------- */
 .how{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(28px,4vw,72px)}
 .how h2{margin:14px 0 0;font-family:var(--ff-d);font-weight:900;font-size:clamp(1.75rem,3vw,2.5rem);line-height:1.06;letter-spacing:-.02em}
@@ -255,7 +265,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offse
   header nav{gap:12px!important}
   header nav a[href="fabrics.html"],header nav a[href="index.html#craftsmanship"]{display:none!important}
   header nav a[href="catalog.html"]{font-size:0.875rem!important;white-space:nowrap}
-  header nav a[href*="forms.gle"]{padding:7px 11px!important;font-size:0.75rem!important;white-space:nowrap}
+  header nav a[href*="wa.me"]{padding:7px 11px!important;font-size:0.75rem!important;white-space:nowrap}
   .wa-container{left:14px!important;bottom:16px!important;width:52px!important;height:48px!important}
   .whatsapp-float{width:48px!important;height:48px!important}
   .whatsapp-float svg{width:26px!important;height:26px!important}
@@ -348,7 +358,6 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offse
 </script>
 </head>
 <body>
-<body>
 <header style="position:fixed;top:0;left:0;width:100%;z-index:1000;background:rgba(255,255,255,0.9);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(0,0,0,.07);font-family:var(--font-body);">
     <div style="max-width:1200px;margin:0 auto;padding:15px 5%;display:flex;justify-content:space-between;align-items:center;">
         <a href="index.html" style="font-size:1.5rem;font-weight:900;color:#111;letter-spacing:-0.5px;text-decoration:none;display:inline-block;">JYG<span style="color:#8A6410;">garment</span></a>
@@ -356,7 +365,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offse
             <a href="fabrics.html" style="color:#8A6410;text-decoration:none;font-size:1rem;font-weight:700;transition:0.3s;" onmouseover="this.style.color='#8A6410'" onmouseout="this.style.color='#8A6410'">Fabrics</a>
             <a href="index.html#craftsmanship" style="color:#111;text-decoration:none;font-size:1rem;font-weight:700;transition:0.3s;" onmouseover="this.style.color='#8A6410'" onmouseout="this.style.color='#111'">Crafts</a>
             <a href="catalog.html" style="color:#111;text-decoration:none;font-size:1rem;font-weight:700;transition:0.3s;" onmouseover="this.style.color='#8A6410'" onmouseout="this.style.color='#111'">Catalog</a>
-            <a href="https://forms.gle/3CfexRc11pb5HynY6" target="_blank" rel="noopener" style="background:#D4A843;color:#000;padding:8px 18px;border-radius:4px;text-decoration:none;font-size:0.875rem;font-weight:800;text-transform:uppercase;">Contact Us</a>
+            <a href="https://wa.me/8613922181466?text=Hi%20JYG%2C%20I%27d%20like%20to%20ask%20about%20Fleece%20fabric.%20If%20WhatsApp%20isn%27t%20convenient%2C%20our%20quote%20form%3A%20https%3A%2F%2Fforms.gle%2F3CfexRc11pb5HynY6" target="_blank" rel="noopener" style="background:#D4A843;color:#000;padding:8px 18px;border-radius:4px;text-decoration:none;font-size:0.875rem;font-weight:800;text-transform:uppercase;">Contact Us</a>
         </nav>
     </div>
 </header>
@@ -376,7 +385,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offse
      <div><dt>Composition</dt><dd>Cotton / polyester blends</dd></div>
     </dl>
    </div>
-   <div class="fhero__media"><img src="images/swatches/family-fleece.webp" width="812" height="1016" alt="Fleece fabric shade mosaic" fetchpriority="high" decoding="async"></div>
+   <div class="fhero__media"><img src="images/swatches/family-fleece.webp" width="812" height="1016" alt="Grey-green brushed fleece, close-up" fetchpriority="high" decoding="async"></div>
   </div>
  </div>
 </div>
@@ -385,10 +394,11 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offse
  <div class="wrap">
   <div class="cards-head">
    <p class="label">Specification</p>
-   <p class="sec-note">Weight is greige weight before wash. Colour bands are cut from the mill's own shade card.</p>
+   <p class="sec-note">Weight is greige weight before wash. Open any card for its full shade card and complete specification.</p>
   </div>
   <div class="fgrid">
 <article class="fcard" id="jyg1959">
+  <a class="fcard__hit" href="fabric-jyg1959.html"><span class="sr">Open the JYG1959 shade card and full specification</span></a>
   <div class="fcard__band"><img src="images/swatches/JYG1959.webp" width="1218" height="150" alt="Colour band for JYG1959 — shades cut from the mill shade card" loading="lazy" decoding="async"></div>
   <div class="fcard__body">
    <div class="fcard__top">
@@ -403,9 +413,11 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offse
     <div><dt>Shrinkage</dt><dd>−5% hang dry</dd></div>
     <div><dt>Season</dt><dd>Winter</dd></div>
    </dl>
-  </div>
- </article>
+   <span class="fcard__more">Full shade card <i aria-hidden="true">&rarr;</i></span>
+   </div>
+  </article>
 <article class="fcard" id="jyg1721">
+  <a class="fcard__hit" href="fabric-jyg1721.html"><span class="sr">Open the JYG1721 shade card and full specification</span></a>
   <div class="fcard__band"><img src="images/swatches/JYG1721.webp" width="1218" height="150" alt="Colour band for JYG1721 — shades cut from the mill shade card" loading="lazy" decoding="async"></div>
   <div class="fcard__body">
    <div class="fcard__top">
@@ -420,9 +432,11 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offse
     <div><dt>Shrinkage</dt><dd>−5% hang dry</dd></div>
     <div><dt>Season</dt><dd>Winter</dd></div>
    </dl>
-  </div>
- </article>
+   <span class="fcard__more">Full shade card <i aria-hidden="true">&rarr;</i></span>
+   </div>
+  </article>
 <article class="fcard" id="jyg1703">
+  <a class="fcard__hit" href="fabric-jyg1703.html"><span class="sr">Open the JYG1703 shade card and full specification</span></a>
   <div class="fcard__band"><img src="images/swatches/JYG1703.webp" width="1218" height="150" alt="Colour band for JYG1703 — shades cut from the mill shade card" loading="lazy" decoding="async"></div>
   <div class="fcard__body">
    <div class="fcard__top">
@@ -437,9 +451,11 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offse
     <div><dt>Shrinkage</dt><dd>−5% hang dry</dd></div>
     <div><dt>Season</dt><dd>Winter</dd></div>
    </dl>
-  </div>
- </article>
+   <span class="fcard__more">Full shade card <i aria-hidden="true">&rarr;</i></span>
+   </div>
+  </article>
 <article class="fcard" id="jyg1828">
+  <a class="fcard__hit" href="fabric-jyg1828.html"><span class="sr">Open the JYG1828 shade card and full specification</span></a>
   <div class="fcard__band"><img src="images/swatches/JYG1828.webp" width="1218" height="150" alt="Colour band for JYG1828 — shades cut from the mill shade card" loading="lazy" decoding="async"></div>
   <div class="fcard__body">
    <div class="fcard__top">
@@ -454,8 +470,9 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offse
     <div><dt>Shrinkage</dt><dd>−6.5% hang dry</dd></div>
     <div><dt>Season</dt><dd>Winter</dd></div>
    </dl>
-  </div>
- </article>
+   <span class="fcard__more">Full shade card <i aria-hidden="true">&rarr;</i></span>
+   </div>
+  </article>
   </div>
  </div>
 </section>
@@ -493,7 +510,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offse
  <div class="wrap">
   <h2>Send us the code</h2>
   <p>Put the JYG code in your tech pack, or send the code and the quantity and we will come back with a costed quote on the weight you picked.</p>
-  <a class="btn" href="https://forms.gle/3CfexRc11pb5HynY6" target="_blank" rel="noopener">Start your project</a>
+  <a class="btn" href="https://wa.me/8613922181466?text=Hi%20JYG%2C%20I%27d%20like%20to%20ask%20about%20Fleece%20fabric.%20If%20WhatsApp%20isn%27t%20convenient%2C%20our%20quote%20form%3A%20https%3A%2F%2Fforms.gle%2F3CfexRc11pb5HynY6" target="_blank" rel="noopener">Start your project</a>
   <p class="cta__links">Read next: <a href="blog/what-does-gsm-mean-fabric.html">What GSM means in fabric</a> &middot; <a href="blog/why-cotton-fleece-pills.html">Why cotton fleece pills</a></p>
  </div>
 </section>

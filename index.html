@@ -126,11 +126,9 @@ section[style*="padding:110px 5%"]{padding:70px 5%!important}
 section[style*="padding:100px 5% 90px"]{padding:96px 5% 58px!important}
 section[style*="padding:100px 5% 90px"] span[style*="border-radius:50px"]{padding:8px 15px!important;font-size:0.75rem!important}
 /* Marquee rows: 330px-tall images took up most of a phone screen */
-.mq-track img,.ml-track img,.dt-track img,.fab-track img,.pk-track img{height:170px!important;margin-right:8px!important}
+.fab-track img,.pk-track img{height:170px!important;margin-right:8px!important}
 .fab-track img{width:113px!important}
 .craft-track img{height:118px!important}
-.mq-row{margin-top:30px!important}
-.ml-row,.dt-row{margin-top:8px!important}
 .fab-row,.craft-row{margin-bottom:8px!important}
 /* Grids */
 div[style*="minmax(240px"]{gap:16px!important}
@@ -173,7 +171,7 @@ div[style*="minmax(240px"] .pg-cta{font-size:0.75rem!important;padding:9px 6px!i
 }
 /* Touch: tap equivalent for the hover-only marquee pause */
 @media (hover:none){
-.mq-row:active .mq-track,.ml-row:active .ml-track,.dt-row:active .dt-track,.fab-row:active .fab-track,.craft-row:active .craft-track,.pk-row:active .pk-track{animation-play-state:paused!important}
+.fab-row:active .fab-track,.craft-row:active .craft-track,.pk-row:active .pk-track{animation-play-state:paused!important}
 }
 </style>
     <script type="application/ld+json">
@@ -191,7 +189,7 @@ div[style*="minmax(240px"] .pg-cta{font-size:0.75rem!important;padding:9px 6px!i
    "image": "https://jyggarment.com/images/img_010.webp",
    "description": "JYG Garment is a custom apparel manufacturer in Guangzhou, China. Low MOQ from 100 pieces, 20-day lead time and free design service for emerging brands. OEM and ODM custom garment production.",
    "foundingDate": "2025",
-   "email": "jyggarment@foxmail.com",
+   "email": "darron.chen@jyggarment.com",
    "telephone": "+86-13922181466",
    "address": {
     "@type": "PostalAddress",
@@ -205,7 +203,7 @@ div[style*="minmax(240px"] .pg-cta{font-size:0.75rem!important;padding:9px 6px!i
     "@type": "ContactPoint",
     "contactType": "sales",
     "telephone": "+86-13922181466",
-    "email": "jyggarment@foxmail.com",
+    "email": "darron.chen@jyggarment.com",
     "availableLanguage": [
      "English",
      "Chinese"
@@ -317,14 +315,14 @@ div[style*="minmax(240px"] .pg-cta{font-size:0.75rem!important;padding:9px 6px!i
   header nav a[href="index.html#craftsmanship"]{display:none!important}
   header nav a[href="catalog.html"]{font-size:0.875rem!important;white-space:nowrap}
   header nav a[href="blog/index.html"]{font-size:0.875rem!important;white-space:nowrap}
-  header nav a[href*="forms.gle"]{padding:7px 11px!important;font-size:0.75rem!important;white-space:nowrap}
+  header nav a[href*="wa.me"]{padding:7px 11px!important;font-size:0.75rem!important;white-space:nowrap}
 }
 @media (max-width:430px){
   header>div{padding:12px 4%!important}
   header>div>a:first-child{font-size:1rem!important}
   header nav{gap:9px!important}
   header nav a[href="catalog.html"],header nav a[href="blog/index.html"]{font-size:0.75rem!important}
-  header nav a[href*="forms.gle"]{padding:6px 9px!important;font-size:0.75rem!important}
+  header nav a[href*="wa.me"]{padding:6px 9px!important;font-size:0.75rem!important}
 }
 </style>
 <style id="page-canvas-css">
@@ -357,7 +355,7 @@ div[style*="minmax(240px"] .pg-cta{font-size:0.75rem!important;padding:9px 6px!i
             <a href="index.html#craftsmanship" style="color:#111;text-decoration:none;font-size:1rem;font-weight:700;transition:0.3s;" onmouseover="this.style.color='#8A6410'" onmouseout="this.style.color='#111'">Crafts</a>
             <a href="catalog.html" style="color:#111;text-decoration:none;font-size:1rem;font-weight:700;transition:0.3s;" onmouseover="this.style.color='#8A6410'" onmouseout="this.style.color='#111'">Catalog</a>
             <a href="blog/index.html" style="color:#111;text-decoration:none;font-size:1rem;font-weight:700;transition:0.3s;" onmouseover="this.style.color='#8A6410'" onmouseout="this.style.color='#111'">Blog</a>
-            <a href="https://forms.gle/3CfexRc11pb5HynY6" target="_blank" rel="noopener" style="background:#D4A843;color:#000;padding:8px 18px;border-radius:4px;text-decoration:none;font-size:0.875rem;font-weight:800;text-transform:uppercase;">Contact Us</a>
+            <a href="https://wa.me/8613922181466?text=Hi%20JYG%2C%20I%27d%20like%20a%20quote%20for%20custom%20apparel.%20Quantity%3A%20___%20pcs.%20If%20WhatsApp%20isn%27t%20convenient%2C%20our%20quote%20form%3A%20https%3A%2F%2Fforms.gle%2F3CfexRc11pb5HynY6" target="_blank" rel="noopener" style="background:#D4A843;color:#000;padding:8px 18px;border-radius:4px;text-decoration:none;font-size:0.875rem;font-weight:800;text-transform:uppercase;">Contact Us</a>
         </nav>
     </div>
 </header>
@@ -387,8 +385,6 @@ div[style*="minmax(240px"] .pg-cta{font-size:0.75rem!important;padding:9px 6px!i
          and the lead-time block (desktop only). */
    .mfg-block{display:none!important}
 
-   /* small breathing gap above and below the street marquee */
-   #street-marquee{padding:18px 0!important}
  }
  </style>
  <section id="hero" style="position:relative;padding:100px 5% 90px;font-family:var(--font-body);overflow:hidden;min-height:85vh;display:flex;align-items:center;background:#0a0a0a url(images/img_000_poster.webp) center/cover no-repeat;">
@@ -420,7 +416,7 @@ if(!('IntersectionObserver' in window)){go();return}new IntersectionObserver(fun
 <span style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);color:#999;padding:10px 22px;font-size:0.875rem;border-radius:50px;">Shipping<span style="color:#D4A843;font-weight:800;"> 50+ Countries</span></span>
 <span style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);color:#999;padding:10px 22px;font-size:0.875rem;border-radius:50px;"><span style="color:#D4A843;font-weight:800;">Free</span> Design Service</span>
 </div>
-<div style="display:flex;flex-wrap:wrap;gap:14px;"><a href="https://forms.gle/3CfexRc11pb5HynY6" target="_blank" rel="noopener" style="display:inline-block;background:#D4A843;color:#000;padding:16px 36px;font-weight:800;text-decoration:none;text-transform:uppercase;font-size:1rem;">Start Your Project</a></div>
+<div style="display:flex;flex-wrap:wrap;gap:14px;"><a href="https://wa.me/8613922181466?text=Hi%20JYG%2C%20I%27d%20like%20a%20quote%20for%20custom%20apparel.%20Quantity%3A%20___%20pcs.%20If%20WhatsApp%20isn%27t%20convenient%2C%20our%20quote%20form%3A%20https%3A%2F%2Fforms.gle%2F3CfexRc11pb5HynY6" target="_blank" rel="noopener" style="display:inline-block;background:#D4A843;color:#000;padding:16px 36px;font-weight:800;text-decoration:none;text-transform:uppercase;font-size:1rem;">Start Your Project</a></div>
 </div>
 </section>
 
@@ -469,7 +465,7 @@ if(!('IntersectionObserver' in window)){go();return}new IntersectionObserver(fun
 .craft-row{overflow:hidden;padding:4px 0;margin-bottom:8px}
 .craft-row:hover .craft-track{animation-play-state:paused}
 /* Craft rows: each row has its own width, so each gets its own duration to
-   hold the same 78.17 px/s as the street marquee. */
+   hold the same 78.17 px/s as the other rows. */
 #craftsmanship>.craft-row:nth-child(3) .craft-track{animation-duration:35.44s}
 #craftsmanship>.craft-row:nth-child(4) .craft-track{animation-duration:34.92s}
 #craftsmanship>.craft-row:nth-child(5) .craft-track{animation-duration:34.67s}
@@ -958,7 +954,7 @@ if(!('IntersectionObserver' in window)){go();return}new IntersectionObserver(fun
       pre-filled text. Nothing to host, nothing to authorise, nothing that can
       silently fail. Change the number here if sales moves lines. */
    whatsapp: "8613922181466",
-   salesEmail: "jyggarment@foxmail.com",
+   salesEmail: "darron.chen@jyggarment.com",
    inquiryForm: "https://forms.gle/3CfexRc11pb5HynY6",
 
    /* ---------- conditional rules ---------- */
@@ -1391,7 +1387,7 @@ window.addEventListener("load", function(){ setTimeout(auditImages, 300); });
 <div style="color:#D4A843;font-size:0.875rem;font-weight:800;text-transform:uppercase;letter-spacing:2px;margin-bottom:18px;">BUILT FOR SCALE</div>
 <h2 style="font-size:clamp(1.9rem,3.6vw,2.7rem);font-weight:900;color:#fff;line-height:1.2;margin-bottom:22px;">See Your Apparel Being Made <span style="color:#D4A843;">Live</span></h2>
 <p style="color:rgba(255,255,255,.55);font-size:1rem;line-height:1.6;max-width:650px;margin:0 auto 30px;">A 5,000 sqm facility with 10+ production lines and 100+ skilled garment workers. We will send photo and video updates throughout your production — you'll never wonder what's happening to your order.</p>
-<div style="display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-bottom:40px;"><a href="https://forms.gle/3CfexRc11pb5HynY6" target="_blank" rel="noopener" style="display:inline-block;background:#D4A843;color:#000;padding:14px 32px;font-weight:800;text-decoration:none;text-transform:uppercase;font-size:0.875rem;">Schedule Factory Tour</a></div>
+<div style="display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-bottom:40px;"><a href="https://wa.me/8613922181466?text=Hi%20JYG%2C%20I%27d%20like%20a%20quote%20for%20custom%20apparel.%20Quantity%3A%20___%20pcs.%20If%20WhatsApp%20isn%27t%20convenient%2C%20our%20quote%20form%3A%20https%3A%2F%2Fforms.gle%2F3CfexRc11pb5HynY6" target="_blank" rel="noopener" style="display:inline-block;background:#D4A843;color:#000;padding:14px 32px;font-weight:800;text-decoration:none;text-transform:uppercase;font-size:0.875rem;">Schedule Factory Tour</a></div>
 </div>
 <div style="position:relative;z-index:2;max-width:900px;margin:50px auto 0;display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;">
 <div style="text-align:center;flex:1;min-width:120px;"><div style="font-size:1.5rem;font-weight:900;color:#D4A843;">15+</div><div style="color:rgba(255,255,255,.5);font-size:0.875rem;text-transform:uppercase;margin-top:4px;">Years Experience</div></div>
@@ -1402,23 +1398,6 @@ window.addEventListener("load", function(){ setTimeout(auditImages, 300); });
 <div style="text-align:center;flex:1;min-width:120px;"><div style="font-size:1.5rem;font-weight:900;color:#D4A843;">200K</div><div style="color:rgba(255,255,255,.5);font-size:0.875rem;text-transform:uppercase;margin-top:4px;">Units Annually</div></div>
 </div>
 </section>
-
-<section id="street-marquee" style="background:#f7f7f7;padding:0;font-family:var(--font-body);overflow:hidden;">
-<style>
-@keyframes streetScrollL{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
-.street-track{display:flex;width:max-content}
-.street-track-l{animation:streetScrollL 70s linear infinite}
-.street-track img{height:330px;width:auto;border-radius:4px;flex-shrink:0;margin-right:12px}
-.street-row{overflow:hidden;margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw)}
-.street-row:hover .street-track{animation-play-state:paused}
-@media (max-width:768px){.street-track img{height:170px!important;margin-right:8px!important}}
-</style>
-<div class="street-row"><div class="street-track street-track-l"><img loading="lazy" src="images/street-01.webp" alt="Custom streetwear garment" width="660" height="660" decoding="async"><img loading="lazy" src="images/street-02.webp" alt="Custom streetwear garment" width="660" height="660" decoding="async"><img loading="lazy" src="images/street-03.webp" alt="Custom streetwear garment" width="660" height="660" decoding="async"><img loading="lazy" src="images/street-04.webp" alt="Custom streetwear garment" width="660" height="660" decoding="async"><img loading="lazy" src="images/street-05.webp" alt="Custom streetwear garment" width="660" height="660" decoding="async"><img loading="lazy" src="images/street-06.webp" alt="Custom streetwear garment" width="660" height="660" decoding="async"><img loading="lazy" src="images/street-07.webp" alt="Custom streetwear garment" width="660" height="660" decoding="async"><img loading="lazy" src="images/street-08.webp" alt="Custom streetwear garment" width="660" height="660" decoding="async"><img loading="lazy" src="images/street-09.webp" alt="Custom streetwear garment" width="660" height="660" decoding="async"><img loading="lazy" src="images/street-10.webp" alt="Custom streetwear garment" width="660" height="660" decoding="async"><img loading="lazy" src="images/street-11.webp" alt="Custom streetwear garment" width="660" height="660" decoding="async"><img loading="lazy" src="images/street-12.webp" alt="Custom streetwear garment" width="660" height="660" decoding="async"><img loading="lazy" src="images/street-13.webp" alt="Custom streetwear garment" width="660" height="660" decoding="async"><img loading="lazy" src="images/street-14.webp" alt="Custom streetwear garment" width="660" height="660" decoding="async"><img loading="lazy" src="images/street-15.webp" alt="Custom streetwear garment" width="660" height="660" decoding="async"><img loading="lazy" src="images/street-16.webp" alt="Custom streetwear garment" width="660" height="660" decoding="async"><img loading="lazy" src="images/street-01.webp" alt="Custom streetwear garment" width="660" height="660" decoding="async"><img loading="lazy" src="images/street-02.webp" alt="Custom streetwear garment" width="660" height="660" decoding="async"><img loading="lazy" src="images/street-03.webp" alt="Custom streetwear garment" width="660" height="660" decoding="async"><img loading="lazy" src="images/street-04.webp" alt="Custom streetwear garment" width="660" height="660" decoding="async"><img loading="lazy" src="images/street-05.webp" alt="Custom streetwear garment" width="660" height="660" decoding="async"><img loading="lazy" src="images/street-06.webp" alt="Custom streetwear garment" width="660" height="660" decoding="async"><img loading="lazy" src="images/street-07.webp" alt="Custom streetwear garment" width="660" height="660" decoding="async"><img loading="lazy" src="images/street-08.webp" alt="Custom streetwear garment" width="660" height="660" decoding="async"><img loading="lazy" src="images/street-09.webp" alt="Custom streetwear garment" width="660" height="660" decoding="async"><img loading="lazy" src="images/street-10.webp" alt="Custom streetwear garment" width="660" height="660" decoding="async"><img loading="lazy" src="images/street-11.webp" alt="Custom streetwear garment" width="660" height="660" decoding="async"><img loading="lazy" src="images/street-12.webp" alt="Custom streetwear garment" width="660" height="660" decoding="async"><img loading="lazy" src="images/street-13.webp" alt="Custom streetwear garment" width="660" height="660" decoding="async"><img loading="lazy" src="images/street-14.webp" alt="Custom streetwear garment" width="660" height="660" decoding="async"><img loading="lazy" src="images/street-15.webp" alt="Custom streetwear garment" width="660" height="660" decoding="async"><img loading="lazy" src="images/street-16.webp" alt="Custom streetwear garment" width="660" height="660" decoding="async"></div></div>
-</section>
-
-
-
-
 
 <section id="products" style="background:#f7f7f7;padding:80px 5%;font-family:var(--font-body);overflow:hidden;scroll-margin-top:80px;"><style>
 .pg-card .pg-img-1{transition:opacity .4s ease}
@@ -1449,36 +1428,11 @@ window.addEventListener("load", function(){ setTimeout(auditImages, 300); });
 <a class="pg-card" href="product-baseball-snap-shirt.html" style="background:rgba(0,0,0,.03);border:1px solid rgba(0,0,0,.07);border-radius:8px;overflow:hidden;;display:block;text-decoration:none;color:inherit;"><div style="position:relative;overflow:hidden;aspect-ratio:3/4;"><img loading="lazy" class="pg-img-1" src="images/p16f.webp" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;" alt="JYG Garment custom Baseball Snap Shirt - front view"><img loading="lazy" class="pg-img-2" src="images/p16b.webp" style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;" alt="JYG Garment custom Baseball Snap Shirt - back view"></div><div style="padding:18px;"><h3 style="font-size:1rem;font-weight:800;color:#111;margin-bottom:6px;text-align:center;">Baseball Snap Shirt</h3><p style="font-size:0.875rem;color:rgba(17,17,17,.68);margin-bottom:14px;text-align:center;">MOQ 100 / Lead Time: 20 Days</p><span class="pg-cta" style="display:block;margin:0 auto;width:fit-content;text-align:center;border:1.5px solid #D4A843;color:#8A6410;padding:8px 20px;font-size:0.875rem;font-weight:800;text-decoration:none;text-transform:uppercase;border-radius:4px;">Quote This Product</span></div></a>
 </div>
 <style>
-@keyframes mqScrollL{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
-.mq-track{display:flex;width:max-content}
-.mq-track-l{animation:mqScrollL 80s linear infinite}
-.mq-track img{height:330px;width:auto;border-radius:4px;flex-shrink:0;margin-right:12px}
-.mq-row{overflow:hidden;margin-top:50px;margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw)}
-.mq-row:hover .mq-track{animation-play-state:paused}
-</style>
-
-<style>
-@keyframes mlScrollL{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
-.ml-track{display:flex;width:max-content}
-.ml-track-l{animation:mlScrollL 117s linear infinite}
-.ml-track img{height:330px;width:auto;border-radius:4px;flex-shrink:0;margin-right:12px}
-.ml-row{overflow:hidden;margin-top:12px;margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw)}
-.ml-row:hover .ml-track{animation-play-state:paused}
-</style>
-
-<style>
-@keyframes dtScrollL{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
-.dt-track{display:flex;width:max-content}
-.dt-track-l{animation:dtScrollL 96.26s linear infinite}
-.dt-track img{height:330px;width:auto;border-radius:4px;flex-shrink:0;margin-right:12px}
-.dt-row{overflow:hidden;margin-top:12px;margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw)}
-.dt-row:hover .dt-track{animation-play-state:paused}
 /* Marquee speeds on phones: the strips shrink at <=768px, so durations are
-   restated here to hold the same px/s as the street marquee (40.69 px/s). */
+   restated here to hold the same px/s as the other rows (40.69 px/s). */
 @media (max-width:768px){
  .fab-track-l{animation-duration:35.69s}
  .pk-track-l{animation-duration:50.93s}
- .dt-track-l{animation-duration:96.58s}
  /* Craft rows on phones: same per-row treatment at 40.69 px/s. */
  #craftsmanship>.craft-row:nth-child(3) .craft-track{animation-duration:37.11s}
  #craftsmanship>.craft-row:nth-child(4) .craft-track{animation-duration:36.58s}
@@ -1486,7 +1440,6 @@ window.addEventListener("load", function(){ setTimeout(auditImages, 300); });
 }
 
 </style>
-<div class="dt-row"><div class="dt-track dt-track-l"><img loading="lazy" src="images/dt01.webp" alt="Garment detail" decoding="async"><img loading="lazy" src="images/dt02.webp" alt="Garment detail" decoding="async"><img loading="lazy" src="images/dt03.webp" alt="Garment detail" decoding="async"><img loading="lazy" src="images/dt04.webp" alt="Garment detail" decoding="async"><img loading="lazy" src="images/dt05.webp" alt="Garment detail" decoding="async"><img loading="lazy" src="images/dt06.webp" alt="Garment detail" decoding="async"><img loading="lazy" src="images/dt07.webp" alt="Garment detail" decoding="async"><img loading="lazy" src="images/dt08.webp" alt="Garment detail" decoding="async"><img loading="lazy" src="images/dt09.webp" alt="Garment detail" decoding="async"><img loading="lazy" src="images/dt10.webp" alt="Garment detail" decoding="async"><img loading="lazy" src="images/dt11.webp" alt="Garment detail" decoding="async"><img loading="lazy" src="images/dt12.webp" alt="Garment detail" decoding="async"><img loading="lazy" src="images/dt13.webp" alt="Garment detail" decoding="async"><img loading="lazy" src="images/dt14.webp" alt="Garment detail" decoding="async"><img loading="lazy" src="images/dt15.webp" alt="Garment detail" decoding="async"><img loading="lazy" src="images/dt16.webp" alt="Garment detail" decoding="async"><img loading="lazy" src="images/dt17.webp" alt="Garment detail" decoding="async"><img loading="lazy" src="images/dt18.webp" alt="Garment detail" decoding="async"><img loading="lazy" src="images/dt19.webp" alt="Garment detail" decoding="async"><img loading="lazy" src="images/dt20.webp" alt="Garment detail" decoding="async"><img loading="lazy" src="images/dt21.webp" alt="Garment detail" decoding="async"><img loading="lazy" src="images/dt22.webp" alt="Garment detail" decoding="async"><img loading="lazy" src="images/dt23.webp" alt="Garment detail" decoding="async"><img loading="lazy" src="images/dt24.webp" alt="Garment detail" decoding="async"><img loading="lazy" src="images/dt25.webp" alt="Garment detail" decoding="async"><img loading="lazy" src="images/dt26.webp" alt="Garment detail" decoding="async"><img loading="lazy" src="images/dt27.webp" alt="Garment detail" decoding="async"><img loading="lazy" src="images/dt28.webp" alt="Garment detail" decoding="async"><img loading="lazy" src="images/dt29.webp" alt="Garment detail" decoding="async"><img loading="lazy" src="images/dt01.webp" alt="Garment detail" decoding="async"><img loading="lazy" src="images/dt02.webp" alt="Garment detail" decoding="async"><img loading="lazy" src="images/dt03.webp" alt="Garment detail" decoding="async"><img loading="lazy" src="images/dt04.webp" alt="Garment detail" decoding="async"><img loading="lazy" src="images/dt05.webp" alt="Garment detail" decoding="async"><img loading="lazy" src="images/dt06.webp" alt="Garment detail" decoding="async"><img loading="lazy" src="images/dt07.webp" alt="Garment detail" decoding="async"><img loading="lazy" src="images/dt08.webp" alt="Garment detail" decoding="async"><img loading="lazy" src="images/dt09.webp" alt="Garment detail" decoding="async"><img loading="lazy" src="images/dt10.webp" alt="Garment detail" decoding="async"><img loading="lazy" src="images/dt11.webp" alt="Garment detail" decoding="async"><img loading="lazy" src="images/dt12.webp" alt="Garment detail" decoding="async"><img loading="lazy" src="images/dt13.webp" alt="Garment detail" decoding="async"><img loading="lazy" src="images/dt14.webp" alt="Garment detail" decoding="async"><img loading="lazy" src="images/dt15.webp" alt="Garment detail" decoding="async"><img loading="lazy" src="images/dt16.webp" alt="Garment detail" decoding="async"><img loading="lazy" src="images/dt17.webp" alt="Garment detail" decoding="async"><img loading="lazy" src="images/dt18.webp" alt="Garment detail" decoding="async"><img loading="lazy" src="images/dt19.webp" alt="Garment detail" decoding="async"><img loading="lazy" src="images/dt20.webp" alt="Garment detail" decoding="async"><img loading="lazy" src="images/dt21.webp" alt="Garment detail" decoding="async"><img loading="lazy" src="images/dt22.webp" alt="Garment detail" decoding="async"><img loading="lazy" src="images/dt23.webp" alt="Garment detail" decoding="async"><img loading="lazy" src="images/dt24.webp" alt="Garment detail" decoding="async"><img loading="lazy" src="images/dt25.webp" alt="Garment detail" decoding="async"><img loading="lazy" src="images/dt26.webp" alt="Garment detail" decoding="async"><img loading="lazy" src="images/dt27.webp" alt="Garment detail" decoding="async"><img loading="lazy" src="images/dt28.webp" alt="Garment detail" decoding="async"><img loading="lazy" src="images/dt29.webp" alt="Garment detail" decoding="async"></div></div>
 </div>
 </section>
 
@@ -1652,7 +1605,7 @@ window.addEventListener("load", function(){ setTimeout(auditImages, 300); });
 <div style="flex:1;min-width:240px;">
 <h3 style="color:#111;font-size:1rem;font-weight:800;margin:0 0 16px;">Join The Community</h3>
 <p style="color:rgba(17,17,17,.66);font-size:0.875rem;line-height:1.6;margin:0 0 10px;">Address: Deli Originality Park Build A 1st Floor, Hebian street, Baiyun District, Guangzhou, Guangdong, China</p>
-<p style="color:rgba(17,17,17,.66);font-size:0.875rem;margin:0 0 6px;"><a href="mailto:jyggarment@foxmail.com" style="color:rgba(17,17,17,.66);text-decoration:underline;">jyggarment@foxmail.com</a></p>
+<p style="color:rgba(17,17,17,.66);font-size:0.875rem;margin:0 0 6px;"><a href="mailto:darron.chen@jyggarment.com" style="color:rgba(17,17,17,.66);text-decoration:underline;">darron.chen@jyggarment.com</a></p>
 <p style="color:rgba(17,17,17,.66);font-size:0.875rem;margin:0;">+86 13922181466</p>
 </div>
 <div style="flex:0 0 auto;min-width:200px;">
@@ -1742,27 +1695,23 @@ window.addEventListener("load", function(){ setTimeout(auditImages, 300); });
 <style id="drag-scroll-css">
 /* Drag / swipe every marquee. The marquees used to be CSS-keyframe translate loops;
    JS now drives scrollLeft instead, so a visitor can grab any row and move it. */
-.street-row,.fab-row,.craft-row,.pk-row,.mq-row,.ml-row,.dt-row{
+.fab-row,.craft-row,.pk-row{
   overflow-x:auto!important;overflow-y:hidden!important;
   scrollbar-width:none;-ms-overflow-style:none;-webkit-overflow-scrolling:touch;
   cursor:grab;scroll-behavior:auto!important;touch-action:pan-x pan-y;
   outline-offset:-3px;
 }
-.street-row::-webkit-scrollbar,.fab-row::-webkit-scrollbar,.craft-row::-webkit-scrollbar,
-.pk-row::-webkit-scrollbar,.mq-row::-webkit-scrollbar,.ml-row::-webkit-scrollbar,
-.dt-row::-webkit-scrollbar{display:none!important;width:0!important;height:0!important}
-.street-row.is-drag,.fab-row.is-drag,.craft-row.is-drag,.pk-row.is-drag,
-.mq-row.is-drag,.ml-row.is-drag,.dt-row.is-drag{cursor:grabbing;-webkit-user-select:none;user-select:none}
-.street-row.is-drag img,.fab-row.is-drag img,.craft-row.is-drag img,.pk-row.is-drag img,
-.mq-row.is-drag img,.ml-row.is-drag img,.dt-row.is-drag img{pointer-events:none}
+.fab-row::-webkit-scrollbar,.craft-row::-webkit-scrollbar,
+.pk-row::-webkit-scrollbar{display:none!important;width:0!important;height:0!important}
+.fab-row.is-drag,.craft-row.is-drag,.pk-row.is-drag{cursor:grabbing;-webkit-user-select:none;user-select:none}
+.fab-row.is-drag img,.craft-row.is-drag img,.pk-row.is-drag img{pointer-events:none}
 .fab-track>a{display:block;flex:0 0 auto;line-height:0;text-decoration:none}
-.street-row:focus-visible,.fab-row:focus-visible,.craft-row:focus-visible,
-.pk-row:focus-visible,.mq-row:focus-visible,.ml-row:focus-visible,.dt-row:focus-visible{
+.fab-row:focus-visible,.craft-row:focus-visible,.pk-row:focus-visible{
   outline:2px solid #8A6410}
 </style>
 <script id="drag-scroll-js">
 (function(){
-  var SEL='.street-row,.fab-row,.craft-row,.pk-row,.mq-row,.ml-row,.dt-row';
+  var SEL='.fab-row,.craft-row,.pk-row';
   var rows=[].slice.call(document.querySelectorAll(SEL));
   if(!rows.length)return;
   var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;

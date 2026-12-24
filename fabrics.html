@@ -158,6 +158,16 @@ img{max-width:100%}
 .fcard__rows dt{flex:0 0 108px;margin:0;font-family:var(--ff-m);font-size:.6875rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 .fcard__rows dd{margin:0;font-size:.9375rem;line-height:1.45}
 
+/* ---------- clickable spec card / B6 ---------- */
+.fcard{position:relative}
+.fcard__hit{position:absolute;inset:0;z-index:1}
+.fcard__hit:focus-visible{outline:2px solid var(--gold);outline-offset:-2px}
+.fcard .copy{position:relative;z-index:2}
+.fcard__more{display:flex;align-items:center;gap:9px;margin-top:18px;padding-top:14px;border-top:1px solid var(--line);font-family:var(--ff-m);font-size:.6875rem;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
+.fcard__more i{font-style:normal;transition:transform var(--t)}
+.fcard:hover .fcard__more i{transform:translateX(4px)}
+.cta .cta__links{margin:22px 0 0}
+
 /* ---------- how to read ---------- */
 .how{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(28px,4vw,72px)}
 .how h2{margin:14px 0 0;font-family:var(--ff-d);font-weight:900;font-size:clamp(1.75rem,3vw,2.5rem);line-height:1.06;letter-spacing:-.02em}
@@ -255,7 +265,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offse
   header nav{gap:12px!important}
   header nav a[href="fabrics.html"],header nav a[href="index.html#craftsmanship"]{display:none!important}
   header nav a[href="catalog.html"]{font-size:0.875rem!important;white-space:nowrap}
-  header nav a[href*="forms.gle"]{padding:7px 11px!important;font-size:0.75rem!important;white-space:nowrap}
+  header nav a[href*="wa.me"]{padding:7px 11px!important;font-size:0.75rem!important;white-space:nowrap}
   .wa-container{left:14px!important;bottom:16px!important;width:52px!important;height:48px!important}
   .whatsapp-float{width:48px!important;height:48px!important}
   .whatsapp-float svg{width:26px!important;height:26px!important}
@@ -342,7 +352,6 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offse
 </script>
 </head>
 <body>
-<body>
 <header style="position:fixed;top:0;left:0;width:100%;z-index:1000;background:rgba(255,255,255,0.9);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(0,0,0,.07);font-family:var(--font-body);">
     <div style="max-width:1200px;margin:0 auto;padding:15px 5%;display:flex;justify-content:space-between;align-items:center;">
         <a href="index.html" style="font-size:1.5rem;font-weight:900;color:#111;letter-spacing:-0.5px;text-decoration:none;display:inline-block;">JYG<span style="color:#8A6410;">garment</span></a>
@@ -350,7 +359,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offse
             <a href="fabrics.html" style="color:#8A6410;text-decoration:none;font-size:1rem;font-weight:700;transition:0.3s;" onmouseover="this.style.color='#8A6410'" onmouseout="this.style.color='#8A6410'">Fabrics</a>
             <a href="index.html#craftsmanship" style="color:#111;text-decoration:none;font-size:1rem;font-weight:700;transition:0.3s;" onmouseover="this.style.color='#8A6410'" onmouseout="this.style.color='#111'">Crafts</a>
             <a href="catalog.html" style="color:#111;text-decoration:none;font-size:1rem;font-weight:700;transition:0.3s;" onmouseover="this.style.color='#8A6410'" onmouseout="this.style.color='#111'">Catalog</a>
-            <a href="https://forms.gle/3CfexRc11pb5HynY6" target="_blank" rel="noopener" style="background:#D4A843;color:#000;padding:8px 18px;border-radius:4px;text-decoration:none;font-size:0.875rem;font-weight:800;text-transform:uppercase;">Contact Us</a>
+            <a href="https://wa.me/8613922181466?text=Hi%20JYG%2C%20I%27d%20like%20a%20quote%20for%20custom%20apparel.%20Quantity%3A%20___%20pcs.%20If%20WhatsApp%20isn%27t%20convenient%2C%20our%20quote%20form%3A%20https%3A%2F%2Fforms.gle%2F3CfexRc11pb5HynY6" target="_blank" rel="noopener" style="background:#D4A843;color:#000;padding:8px 18px;border-radius:4px;text-decoration:none;font-size:0.875rem;font-weight:800;text-transform:uppercase;">Contact Us</a>
         </nav>
     </div>
 </header>
@@ -388,22 +397,22 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offse
   </div>
   <div class="fams">
 <a class="fam" href="fabrics-t-shirt-knits.html">
-  <span class="fam__media"><img src="images/swatches/family-tshirt.webp" width="812" height="1016" alt="T-Shirt Knits fabric shade mosaic — 6 qualities" loading="lazy" decoding="async"><span class="fam__no">01</span></span>
+  <span class="fam__media"><img src="images/swatches/family-tshirt.webp" width="812" height="1016" alt="Dusty-rose compact jersey knit, close-up — T-Shirt Knits family" loading="lazy" decoding="async"><span class="fam__no">01</span></span>
   <span class="fam__row"><span class="fam__name">T-Shirt Knits</span><span class="fam__arrow" aria-hidden="true">&rarr;</span></span>
   <span class="fam__meta">6 fabrics &middot; 175–385 gsm</span>
 </a>
 <a class="fam" href="fabrics-french-terry.html">
-  <span class="fam__media"><img src="images/swatches/family-terry.webp" width="812" height="1016" alt="French Terry fabric shade mosaic — 3 qualities" loading="lazy" decoding="async"><span class="fam__no">02</span></span>
+  <span class="fam__media"><img src="images/swatches/family-terry.webp" width="812" height="1016" alt="Royal-blue loopback terry, close-up — French Terry family" loading="lazy" decoding="async"><span class="fam__no">02</span></span>
   <span class="fam__row"><span class="fam__name">French Terry</span><span class="fam__arrow" aria-hidden="true">&rarr;</span></span>
   <span class="fam__meta">3 fabrics &middot; 350–435 gsm</span>
 </a>
 <a class="fam" href="fabrics-fleece.html">
-  <span class="fam__media"><img src="images/swatches/family-fleece.webp" width="812" height="1016" alt="Fleece fabric shade mosaic — 4 qualities" loading="lazy" decoding="async"><span class="fam__no">03</span></span>
+  <span class="fam__media"><img src="images/swatches/family-fleece.webp" width="812" height="1016" alt="Grey-green brushed fleece, close-up — Fleece family" loading="lazy" decoding="async"><span class="fam__no">03</span></span>
   <span class="fam__row"><span class="fam__name">Fleece</span><span class="fam__arrow" aria-hidden="true">&rarr;</span></span>
   <span class="fam__meta">4 fabrics &middot; 330–485 gsm</span>
 </a>
 <a class="fam" href="fabrics-washed.html">
-  <span class="fam__media"><img src="images/swatches/family-washed.webp" width="812" height="1016" alt="Washed fabric shade mosaic — 6 qualities" loading="lazy" decoding="async"><span class="fam__no">04</span></span>
+  <span class="fam__media"><img src="images/swatches/family-washed.webp" width="812" height="1016" alt="Indigo washed cotton jersey, close-up — Washed family" loading="lazy" decoding="async"><span class="fam__no">04</span></span>
   <span class="fam__row"><span class="fam__name">Washed</span><span class="fam__arrow" aria-hidden="true">&rarr;</span></span>
   <span class="fam__meta">6 fabrics &middot; 230–425 gsm</span>
 </a>
@@ -415,29 +424,29 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offse
  <div class="wrap">
   <div class="sec-head">
    <div><p class="label label--inv">All 19 qualities</p><h2>The full ledger</h2></div>
-   <p class="sec-note">Sorted by weight inside each family. Open a code for its colour band and spec card.</p>
+   <p class="sec-note">Sorted by weight inside each family. Open a code for its full shade card and complete spec sheet.</p>
   </div>
   <div class="lhead" aria-hidden="true"><span>Code</span><span>Fabric</span><span>Weight</span><span>Composition</span><span>Width</span><span>Season</span></div>
   <div class="ledger">
-<a class="lrow" href="fabrics-t-shirt-knits.html#jyg1788"><span class="lrow__code">JYG1788</span><span class="lrow__name">Featherweight Compact Jersey</span><span class="lrow__gsm">175</span><span class="lrow__comp">100% cotton</span><span class="lrow__width">181 / 172 cm</span><span class="lrow__season">Summer</span></a>
-<a class="lrow" href="fabrics-t-shirt-knits.html#jyg1831"><span class="lrow__code">JYG1831</span><span class="lrow__name">Double-Face Interlock</span><span class="lrow__gsm">225</span><span class="lrow__comp">100% cotton</span><span class="lrow__width">185 / 176 cm</span><span class="lrow__season">Summer</span></a>
-<a class="lrow" href="fabrics-t-shirt-knits.html#jyg1708"><span class="lrow__code">JYG1708</span><span class="lrow__name">Washed Double-Yarn Jersey</span><span class="lrow__gsm">235</span><span class="lrow__comp">100% cotton</span><span class="lrow__width">183 / 178 cm</span><span class="lrow__season">Summer</span></a>
-<a class="lrow" href="fabrics-t-shirt-knits.html#jyg1781"><span class="lrow__code">JYG1781</span><span class="lrow__name">Washed Original Cotton</span><span class="lrow__gsm">270</span><span class="lrow__comp">100% cotton</span><span class="lrow__width">190 / 182 cm</span><span class="lrow__season">Summer</span></a>
-<a class="lrow" href="fabrics-t-shirt-knits.html#jyg1704"><span class="lrow__code">JYG1704</span><span class="lrow__name">Heavy Washed Double-Yarn Jersey</span><span class="lrow__gsm">305</span><span class="lrow__comp">100% cotton</span><span class="lrow__width">184 / 178 cm</span><span class="lrow__season">Summer</span></a>
-<a class="lrow" href="fabrics-t-shirt-knits.html#jyg1720"><span class="lrow__code">JYG1720</span><span class="lrow__name">Compact Double-Yarn Jersey</span><span class="lrow__gsm">385</span><span class="lrow__comp">100% cotton</span><span class="lrow__width">184 / 175 cm</span><span class="lrow__season">Spring / Autumn</span></a>
-<a class="lrow" href="fabrics-french-terry.html#jyg1758"><span class="lrow__code">JYG1758</span><span class="lrow__name">Mocha Loopback Terry</span><span class="lrow__gsm">350</span><span class="lrow__comp">100% cotton</span><span class="lrow__width">185 / 176 cm</span><span class="lrow__season">Winter</span></a>
-<a class="lrow" href="fabrics-french-terry.html#jyg1827"><span class="lrow__code">JYG1827</span><span class="lrow__name">Washed Loopback Terry</span><span class="lrow__gsm">390</span><span class="lrow__comp">79.71% cotton / 20.29% polyester</span><span class="lrow__width">190 / 184 cm</span><span class="lrow__season">Winter</span></a>
-<a class="lrow" href="fabrics-french-terry.html#jyg1711"><span class="lrow__code">JYG1711</span><span class="lrow__name">Heavyweight Loopback Terry</span><span class="lrow__gsm">435</span><span class="lrow__comp">100% cotton</span><span class="lrow__width">183 / 174 cm</span><span class="lrow__season">Winter</span></a>
-<a class="lrow" href="fabrics-fleece.html#jyg1959"><span class="lrow__code">JYG1959</span><span class="lrow__name">Alpine Poly Fleece</span><span class="lrow__gsm">330</span><span class="lrow__comp">68.44% polyester / 31.56% cotton</span><span class="lrow__width">177 / 168 cm</span><span class="lrow__season">Winter</span></a>
-<a class="lrow" href="fabrics-fleece.html#jyg1721"><span class="lrow__code">JYG1721</span><span class="lrow__name">Precision Cotton Fleece</span><span class="lrow__gsm">365</span><span class="lrow__comp">84.4% cotton / 15.6% polyester</span><span class="lrow__width">185 / 176 cm</span><span class="lrow__season">Winter</span></a>
-<a class="lrow" href="fabrics-fleece.html#jyg1703"><span class="lrow__code">JYG1703</span><span class="lrow__name">Dense Brushed Fleece</span><span class="lrow__gsm">410</span><span class="lrow__comp">49.45% cotton / 50.55% polyester</span><span class="lrow__width">180 / 171 cm</span><span class="lrow__season">Winter</span></a>
-<a class="lrow" href="fabrics-fleece.html#jyg1828"><span class="lrow__code">JYG1828</span><span class="lrow__name">Heavy Brushed Fleece</span><span class="lrow__gsm">485</span><span class="lrow__comp">74.18% cotton / 25.82% polyester</span><span class="lrow__width">184 / 172 cm</span><span class="lrow__season">Winter</span></a>
-<a class="lrow" href="fabrics-washed.html#jyg1715"><span class="lrow__code">JYG1715</span><span class="lrow__name">32s Snow-Washed Jersey</span><span class="lrow__gsm">230</span><span class="lrow__comp">100% cotton</span><span class="lrow__width">183 / 174 cm</span><span class="lrow__season">Summer</span></a>
-<a class="lrow" href="fabrics-washed.html#jyg1837"><span class="lrow__code">JYG1837</span><span class="lrow__name">Snow-Washed Original Cotton</span><span class="lrow__gsm">270</span><span class="lrow__comp">100% cotton</span><span class="lrow__width">192 / 182 cm</span><span class="lrow__season">Summer</span></a>
-<a class="lrow" href="fabrics-washed.html#jyg1717"><span class="lrow__code">JYG1717</span><span class="lrow__name">20s Snow-Washed Jersey</span><span class="lrow__gsm">305</span><span class="lrow__comp">100% cotton</span><span class="lrow__width">184 / 175 cm</span><span class="lrow__season">Spring / Autumn</span></a>
-<a class="lrow" href="fabrics-washed.html#jyg1750"><span class="lrow__code">JYG1750</span><span class="lrow__name">Snow-Washed Classic Fleece</span><span class="lrow__gsm">380</span><span class="lrow__comp">100% cotton</span><span class="lrow__width">180 / 171 cm</span><span class="lrow__season">Winter</span></a>
-<a class="lrow" href="fabrics-washed.html#jyg1870"><span class="lrow__code">JYG1870</span><span class="lrow__name">Snow-Washed Twill Fleece</span><span class="lrow__gsm">420</span><span class="lrow__comp">56.44% cotton / 43.56% polyester</span><span class="lrow__width">190 / 181 cm</span><span class="lrow__season">Winter</span></a>
-<a class="lrow" href="fabrics-washed.html#jyg1752"><span class="lrow__code">JYG1752</span><span class="lrow__name">Snow-Washed Heavy Hoodie Fleece</span><span class="lrow__gsm">425</span><span class="lrow__comp">100% cotton</span><span class="lrow__width">187 / 178 cm</span><span class="lrow__season">Winter</span></a>
+<a class="lrow" href="fabric-jyg1788.html"><span class="lrow__code">JYG1788</span><span class="lrow__name">Featherweight Compact Jersey</span><span class="lrow__gsm">175</span><span class="lrow__comp">100% cotton</span><span class="lrow__width">181 / 172 cm</span><span class="lrow__season">Summer</span></a>
+<a class="lrow" href="fabric-jyg1831.html"><span class="lrow__code">JYG1831</span><span class="lrow__name">Double-Face Interlock</span><span class="lrow__gsm">225</span><span class="lrow__comp">100% cotton</span><span class="lrow__width">185 / 176 cm</span><span class="lrow__season">Summer</span></a>
+<a class="lrow" href="fabric-jyg1708.html"><span class="lrow__code">JYG1708</span><span class="lrow__name">Washed Double-Yarn Jersey</span><span class="lrow__gsm">235</span><span class="lrow__comp">100% cotton</span><span class="lrow__width">183 / 178 cm</span><span class="lrow__season">Summer</span></a>
+<a class="lrow" href="fabric-jyg1781.html"><span class="lrow__code">JYG1781</span><span class="lrow__name">Washed Original Cotton</span><span class="lrow__gsm">270</span><span class="lrow__comp">100% cotton</span><span class="lrow__width">190 / 182 cm</span><span class="lrow__season">Summer</span></a>
+<a class="lrow" href="fabric-jyg1704.html"><span class="lrow__code">JYG1704</span><span class="lrow__name">Heavy Washed Double-Yarn Jersey</span><span class="lrow__gsm">305</span><span class="lrow__comp">100% cotton</span><span class="lrow__width">184 / 178 cm</span><span class="lrow__season">Summer</span></a>
+<a class="lrow" href="fabric-jyg1720.html"><span class="lrow__code">JYG1720</span><span class="lrow__name">Compact Double-Yarn Jersey</span><span class="lrow__gsm">385</span><span class="lrow__comp">100% cotton</span><span class="lrow__width">184 / 175 cm</span><span class="lrow__season">Spring / Autumn</span></a>
+<a class="lrow" href="fabric-jyg1758.html"><span class="lrow__code">JYG1758</span><span class="lrow__name">Mocha Loopback Terry</span><span class="lrow__gsm">350</span><span class="lrow__comp">100% cotton</span><span class="lrow__width">185 / 176 cm</span><span class="lrow__season">Winter</span></a>
+<a class="lrow" href="fabric-jyg1827.html"><span class="lrow__code">JYG1827</span><span class="lrow__name">Washed Loopback Terry</span><span class="lrow__gsm">390</span><span class="lrow__comp">79.71% cotton / 20.29% polyester</span><span class="lrow__width">190 / 184 cm</span><span class="lrow__season">Winter</span></a>
+<a class="lrow" href="fabric-jyg1711.html"><span class="lrow__code">JYG1711</span><span class="lrow__name">Heavyweight Loopback Terry</span><span class="lrow__gsm">435</span><span class="lrow__comp">100% cotton</span><span class="lrow__width">183 / 174 cm</span><span class="lrow__season">Winter</span></a>
+<a class="lrow" href="fabric-jyg1959.html"><span class="lrow__code">JYG1959</span><span class="lrow__name">Alpine Poly Fleece</span><span class="lrow__gsm">330</span><span class="lrow__comp">68.44% polyester / 31.56% cotton</span><span class="lrow__width">177 / 168 cm</span><span class="lrow__season">Winter</span></a>
+<a class="lrow" href="fabric-jyg1721.html"><span class="lrow__code">JYG1721</span><span class="lrow__name">Precision Cotton Fleece</span><span class="lrow__gsm">365</span><span class="lrow__comp">84.4% cotton / 15.6% polyester</span><span class="lrow__width">185 / 176 cm</span><span class="lrow__season">Winter</span></a>
+<a class="lrow" href="fabric-jyg1703.html"><span class="lrow__code">JYG1703</span><span class="lrow__name">Dense Brushed Fleece</span><span class="lrow__gsm">410</span><span class="lrow__comp">49.45% cotton / 50.55% polyester</span><span class="lrow__width">180 / 171 cm</span><span class="lrow__season">Winter</span></a>
+<a class="lrow" href="fabric-jyg1828.html"><span class="lrow__code">JYG1828</span><span class="lrow__name">Heavy Brushed Fleece</span><span class="lrow__gsm">485</span><span class="lrow__comp">74.18% cotton / 25.82% polyester</span><span class="lrow__width">184 / 172 cm</span><span class="lrow__season">Winter</span></a>
+<a class="lrow" href="fabric-jyg1715.html"><span class="lrow__code">JYG1715</span><span class="lrow__name">32s Snow-Washed Jersey</span><span class="lrow__gsm">230</span><span class="lrow__comp">100% cotton</span><span class="lrow__width">183 / 174 cm</span><span class="lrow__season">Summer</span></a>
+<a class="lrow" href="fabric-jyg1837.html"><span class="lrow__code">JYG1837</span><span class="lrow__name">Snow-Washed Original Cotton</span><span class="lrow__gsm">270</span><span class="lrow__comp">100% cotton</span><span class="lrow__width">192 / 182 cm</span><span class="lrow__season">Summer</span></a>
+<a class="lrow" href="fabric-jyg1717.html"><span class="lrow__code">JYG1717</span><span class="lrow__name">20s Snow-Washed Jersey</span><span class="lrow__gsm">305</span><span class="lrow__comp">100% cotton</span><span class="lrow__width">184 / 175 cm</span><span class="lrow__season">Spring / Autumn</span></a>
+<a class="lrow" href="fabric-jyg1750.html"><span class="lrow__code">JYG1750</span><span class="lrow__name">Snow-Washed Classic Fleece</span><span class="lrow__gsm">380</span><span class="lrow__comp">100% cotton</span><span class="lrow__width">180 / 171 cm</span><span class="lrow__season">Winter</span></a>
+<a class="lrow" href="fabric-jyg1870.html"><span class="lrow__code">JYG1870</span><span class="lrow__name">Snow-Washed Twill Fleece</span><span class="lrow__gsm">420</span><span class="lrow__comp">56.44% cotton / 43.56% polyester</span><span class="lrow__width">190 / 181 cm</span><span class="lrow__season">Winter</span></a>
+<a class="lrow" href="fabric-jyg1752.html"><span class="lrow__code">JYG1752</span><span class="lrow__name">Snow-Washed Heavy Hoodie Fleece</span><span class="lrow__gsm">425</span><span class="lrow__comp">100% cotton</span><span class="lrow__width">187 / 178 cm</span><span class="lrow__season">Winter</span></a>
   </div>
  </div>
 </section>
@@ -517,7 +526,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offse
  <div class="wrap">
   <h2>Which weight do you need?</h2>
   <p>Send the tech pack &mdash; or the garment, the season and the hand-feel you are after &mdash; and we will match the weight, composition and finish.</p>
-  <a class="btn" href="https://forms.gle/3CfexRc11pb5HynY6" target="_blank" rel="noopener">Start your project</a>
+  <a class="btn" href="https://wa.me/8613922181466?text=Hi%20JYG%2C%20I%27d%20like%20a%20quote%20for%20custom%20apparel.%20Quantity%3A%20___%20pcs.%20If%20WhatsApp%20isn%27t%20convenient%2C%20our%20quote%20form%3A%20https%3A%2F%2Fforms.gle%2F3CfexRc11pb5HynY6" target="_blank" rel="noopener">Start your project</a>
   <p class="cta__links">Read next: <a href="blog/what-does-gsm-mean-fabric.html">What GSM means in fabric</a> &middot; <a href="blog/why-cotton-fleece-pills.html">Why cotton fleece pills</a></p>
  </div>
 </section>

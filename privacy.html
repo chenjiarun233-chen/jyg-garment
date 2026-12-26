@@ -52,7 +52,7 @@ footer{border-top:1px solid rgba(0,0,0,.07);margin-top:20px}
 <main>
 <a class="back" href="index.html">&larr; Back to JYG Garment</a>
 <h1>Privacy Policy</h1>
-<p class="meta">Last updated: 15 October 2026</p>
+<p class="meta">Last updated: 26 December 2026</p>
 
 <p>This page explains what happens to the information you send us, and what this website stores in your browser. Short version: we use two measurement tools &mdash; Google Analytics 4 and Microsoft Clarity &mdash; to see which pages and products attract genuine buyer interest. We only use what you send us to answer your enquiry, and we never sell it.</p>
 
@@ -84,7 +84,7 @@ footer{border-top:1px solid rgba(0,0,0,.07);margin-top:20px}
 <h2>5. Third-party services this site relies on</h2>
 <ul>
 <li><b>GitHub Pages</b> hosts the files for this website. Like any web host, it records standard server logs (which include your IP address) in order to deliver the pages and protect against abuse.</li>
-<li><b>Google Forms</b> processes the message you send through the &ldquo;Get a Free Quote&rdquo; button. That submission is handled under Google's own privacy policy.</li>
+<li><b>Tally</b> (Tally BV) hosts our quote form at <a href="quote.html">/quote.html</a> and processes the answers you submit there. That submission is handled under Tally's own privacy policy.</li>
 <li><b>WhatsApp</b> (Meta) carries the messages you send us when you use the WhatsApp button.</li>
 <li><b>Google Analytics 4</b> (Google LLC) measures how this website is used. What it records, and how to opt out, is set out in section 4 above.</li>
 <li><b>Microsoft Clarity</b> (Microsoft Corporation) records anonymised heatmaps and session replays. What it records, and how to opt out, is set out in section 4 above.</li>
@@ -122,7 +122,7 @@ Copyright &copy; 2026 JYG Garment. All Rights Reserved. &middot; <a href="index.
     var href = a.getAttribute('href') || '';
     var label = (a.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 100);
     var page = location.pathname;
-    if (href.indexOf('forms.gle') !== -1) {
+    if (href.indexOf('quote.html') !== -1) {
       send('generate_lead', { form_destination: href, link_text: label, page_path: page, lead_source: 'quote_form' });
     } else if (href.indexOf('api.whatsapp.com') !== -1 || href.indexOf('wa.me') !== -1 || href.indexOf('whatsapp://') !== -1) {
       send('whatsapp_click', { link_url: href, page_path: page, contact_channel: 'whatsapp' });

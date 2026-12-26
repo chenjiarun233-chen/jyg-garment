@@ -299,7 +299,7 @@ footer{padding:42px 5% 24px!important}
             <a href="index.html#craftsmanship" style="color:#111;text-decoration:none;font-size:1rem;font-weight:700;transition:0.3s;" onmouseover="this.style.color='#8A6410'" onmouseout="this.style.color='#111'">Crafts</a>
             <a href="catalog.html" style="color:#8A6410;text-decoration:none;font-size:1rem;font-weight:700;transition:0.3s;" onmouseover="this.style.color='#8A6410'" onmouseout="this.style.color='#8A6410'">Catalog</a>
             <a href="blog/index.html" style="color:#111;text-decoration:none;font-size:1rem;font-weight:700;transition:0.3s;" onmouseover="this.style.color='#8A6410'" onmouseout="this.style.color='#111'">Blog</a>
-            <a href="https://wa.me/8613922181466?text=Hi%20JYG%2C%20I%27d%20like%20a%20quote%20for%20custom%20apparel.%20Quantity%3A%20___%20pcs.%20If%20WhatsApp%20isn%27t%20convenient%2C%20our%20quote%20form%3A%20https%3A%2F%2Fforms.gle%2F3CfexRc11pb5HynY6" target="_blank" rel="noopener" style="background:#D4A843;color:#000;padding:8px 18px;border-radius:4px;text-decoration:none;font-size:0.875rem;font-weight:800;text-transform:uppercase;">Contact Us</a>
+            <a href="https://wa.me/8613922181466?text=Hi%20JYG%2C%20I%27d%20like%20a%20quote%20for%20custom%20apparel.%20Quantity%3A%20___%20pcs.%20If%20WhatsApp%20isn%27t%20convenient%2C%20our%20quote%20form%3A%20https%3A%2F%2Fjyggarment.com%2Fquote.html" target="_blank" rel="noopener" style="background:#D4A843;color:#000;padding:8px 18px;border-radius:4px;text-decoration:none;font-size:0.875rem;font-weight:800;text-transform:uppercase;">Contact Us</a>
         </nav>
     </div>
 </header>
@@ -396,7 +396,7 @@ footer{padding:42px 5% 24px!important}
         </a>
     </div>
 
-    <a href="https://forms.gle/3CfexRc11pb5HynY6" target="_blank" rel="noopener" class="quote-float">
+    <a href="quote.html" class="quote-float">
         <span>Get a Free Quote</span>
         <svg class="quote-icon" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12.893 2.13a2.998 2.998 0 0 0-1.846.81l-8.242 8.242a3 3 0 0 0 0 4.242l4.773 4.773a3 3 0 0 0 4.242 0l8.242-8.242c.45-.45.717-1.047.76-1.674l.173-2.61a5.006 5.006 0 0 0-4.664-5.328l-2.61-.173a3.036 3.036 0 0 0-.828 0ZM16 7a2 2 0 1 1 4 0 2 2 0 0 1-4 0Z"/></svg>
     </a>
@@ -414,7 +414,7 @@ footer{padding:42px 5% 24px!important}
     var href = a.getAttribute('href') || '';
     var label = (a.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 100);
     var page = location.pathname;
-    if (href.indexOf('forms.gle') !== -1) {
+    if (href.indexOf('quote.html') !== -1) {
       send('generate_lead', { form_destination: href, link_text: label, page_path: page, lead_source: 'quote_form' });
     } else if (href.indexOf('api.whatsapp.com') !== -1 || href.indexOf('wa.me') !== -1 || href.indexOf('whatsapp://') !== -1) {
       send('whatsapp_click', { link_url: href, page_path: page, contact_channel: 'whatsapp' });

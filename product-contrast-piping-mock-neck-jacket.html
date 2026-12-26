@@ -154,7 +154,7 @@ table.size tbody tr:nth-child(even){background:#fafafa}
             <a href="fabrics.html" style="color:#111;text-decoration:none;font-size:1rem;font-weight:700;transition:0.3s;" onmouseover="this.style.color='#8A6410'" onmouseout="this.style.color='#111'">Fabrics</a>
             <a href="index.html#craftsmanship" style="color:#111;text-decoration:none;font-size:1rem;font-weight:700;transition:0.3s;" onmouseover="this.style.color='#8A6410'" onmouseout="this.style.color='#111'">Crafts</a>
             <a href="catalog.html" style="color:#8A6410;text-decoration:none;font-size:1rem;font-weight:700;transition:0.3s;" onmouseover="this.style.color='#8A6410'" onmouseout="this.style.color='#8A6410'">Catalog</a>
-            <a href="https://wa.me/8613922181466?text=Hi%20JYG%2C%20I%27m%20interested%20in%20Contrast%20Piping%20Mock%20Neck%20Jacket.%20Quantity%3A%20___%20pcs.%20If%20WhatsApp%20isn%27t%20convenient%2C%20our%20quote%20form%3A%20https%3A%2F%2Fforms.gle%2F3CfexRc11pb5HynY6" target="_blank" rel="noopener" style="background:#D4A843;color:#000;padding:8px 18px;border-radius:4px;text-decoration:none;font-size:0.875rem;font-weight:800;text-transform:uppercase;">Contact Us</a>
+            <a href="https://wa.me/8613922181466?text=Hi%20JYG%2C%20I%27m%20interested%20in%20Contrast%20Piping%20Mock%20Neck%20Jacket.%20Quantity%3A%20___%20pcs.%20If%20WhatsApp%20isn%27t%20convenient%2C%20our%20quote%20form%3A%20https%3A%2F%2Fjyggarment.com%2Fquote.html" target="_blank" rel="noopener" style="background:#D4A843;color:#000;padding:8px 18px;border-radius:4px;text-decoration:none;font-size:0.875rem;font-weight:800;text-transform:uppercase;">Contact Us</a>
         </nav>
     </div>
 </header>
@@ -237,7 +237,7 @@ table.size tbody tr:nth-child(even){background:#fafafa}
 
   <div class="craft-cta">
     <p>Want this piece with your own label, colour and decoration? Send us the style, quantity and your artwork &mdash; we will come back with a costed quote and a lead time.</p>
-    <a href="https://wa.me/8613922181466?text=Hi%20JYG%2C%20I%27m%20interested%20in%20Contrast%20Piping%20Mock%20Neck%20Jacket.%20Quantity%3A%20___%20pcs.%20If%20WhatsApp%20isn%27t%20convenient%2C%20our%20quote%20form%3A%20https%3A%2F%2Fforms.gle%2F3CfexRc11pb5HynY6" target="_blank" rel="noopener">Request a quote</a>
+    <a href="https://wa.me/8613922181466?text=Hi%20JYG%2C%20I%27m%20interested%20in%20Contrast%20Piping%20Mock%20Neck%20Jacket.%20Quantity%3A%20___%20pcs.%20If%20WhatsApp%20isn%27t%20convenient%2C%20our%20quote%20form%3A%20https%3A%2F%2Fjyggarment.com%2Fquote.html" target="_blank" rel="noopener">Request a quote</a>
   </div>
   <div class="craft-nav">
     <a href="index.html#products">&larr; All products</a>
@@ -325,7 +325,7 @@ table.size tbody tr:nth-child(even){background:#fafafa}
     var href = a.getAttribute('href') || '';
     var label = (a.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 100);
     var page = location.pathname;
-    if (href.indexOf('forms.gle') !== -1) {
+    if (href.indexOf('quote.html') !== -1) {
       send('generate_lead', { form_destination: href, link_text: label, page_path: page, lead_source: 'quote_form' });
     } else if (href.indexOf('api.whatsapp.com') !== -1 || href.indexOf('wa.me') !== -1 || href.indexOf('whatsapp://') !== -1) {
       send('whatsapp_click', { link_url: href, page_path: page, contact_channel: 'whatsapp' });
